@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-11-28T04:51:45+00:00",
+ "updated": "2026-11-28T22:28:41+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -968,7 +968,7 @@ window.PBL_DATA = {
        {
         "player": "saii (@ittlya)",
         "team": "BEASTCOAST",
-        "avatar": "https://cdn.discordapp.com/avatars/254486321572085762/e7bd82e94c7f9f9bb75922cddf75c4af.png?size=1024",
+        "avatar": "https://cdn.discordapp.com/avatars/254486321572085762/a5f419bc13327b8d9e3c1649fceb2d70.png?size=1024",
         "pts": 23,
         "fg2m": 2,
         "fg2a": 2,
@@ -1273,7 +1273,7 @@ window.PBL_DATA = {
    {
     "player": "saii (@ittlya)",
     "team": "BEASTCOAST",
-    "avatar": "https://cdn.discordapp.com/avatars/254486321572085762/e7bd82e94c7f9f9bb75922cddf75c4af.png?size=1024",
+    "avatar": "https://cdn.discordapp.com/avatars/254486321572085762/a5f419bc13327b8d9e3c1649fceb2d70.png?size=1024",
     "gp": 1,
     "pts": 23,
     "fg2m": 2,
@@ -1516,7 +1516,7 @@ window.PBL_DATA = {
    {
     "player": "saii (@ittlya)",
     "team": "BEASTCOAST",
-    "avatar": "https://cdn.discordapp.com/avatars/254486321572085762/e7bd82e94c7f9f9bb75922cddf75c4af.png?size=1024",
+    "avatar": "https://cdn.discordapp.com/avatars/254486321572085762/a5f419bc13327b8d9e3c1649fceb2d70.png?size=1024",
     "gp": 1,
     "pts": 23,
     "fg2m": 2,
@@ -1724,7 +1724,7 @@ window.PBL_DATA = {
    "name": "BippinInCali (@uufaailen)",
    "rbx": "@uufaailen",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1323088433874473063/4a6ea32373f2ece56513188465db75ef.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1323088433874473063/bc84bba4b360d94cb61b74105c551369.png?size=1024",
    "pos": "SF",
    "team": "336FN",
    "role": "",
@@ -2169,10 +2169,24 @@ window.PBL_DATA = {
    "activity": null
   },
   {
+   "name": "Sae (@zxjustinchzx)",
+   "rbx": "@zxjustinchzx",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/813590298252541973/a_d9b7dd5babb0fbe83ddabf8733d0619d.gif?size=1024",
+   "pos": "SF",
+   "team": null,
+   "role": "",
+   "fa": true,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
    "name": "saii (@ittlya)",
    "rbx": "@ittlya",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/254486321572085762/e7bd82e94c7f9f9bb75922cddf75c4af.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/254486321572085762/a5f419bc13327b8d9e3c1649fceb2d70.png?size=1024",
    "pos": "SG",
    "team": "BEASTCOAST",
    "role": "",
@@ -2298,7 +2312,7 @@ window.PBL_DATA = {
    "name": "sunny (@dummy_fresh)",
    "rbx": "@dummy_fresh",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/301769769907126272/f8112aeb37988456bb8b2418796641e3.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/301769769907126272/c8bad4d862b623c3802b07ebbda1ebda.png?size=1024",
    "pos": "PG",
    "team": "BEASTCOAST",
    "role": "",

@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-11-28T22:28:41+00:00",
+ "updated": "2026-11-28T22:30:31+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -2178,9 +2178,9 @@ window.PBL_DATA = {
    "role": "",
    "fa": true,
    "suspended": false,
-   "build": null,
-   "ovr": null,
-   "activity": null
+   "build": "2- way scoring point foward",
+   "ovr": 99,
+   "activity": 8
   },
   {
    "name": "saii (@ittlya)",

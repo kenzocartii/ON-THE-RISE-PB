@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-11-29T23:37:55+00:00",
+ "updated": "2026-11-29T23:42:38+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -78,7 +78,7 @@ window.PBL_DATA = {
    "name": "Christ Hoops Elite",
    "complete": false,
    "size": 1,
-   "logo": "logos/c3e25d2e7d01.png",
+   "logo": "logos/767729d5f21b.png",
    "captain": "KingArian (@Arofisher3) \u00b7 SF",
    "players": [],
    "points": 0,
@@ -424,7 +424,7 @@ window.PBL_DATA = {
    ]
   },
   "Christ Hoops Elite": {
-   "logo": "logos/c3e25d2e7d01.png",
+   "logo": "logos/767729d5f21b.png",
    "points": 0,
    "complete": false,
    "qualified": false,

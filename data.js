@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-11-29T23:33:44+00:00",
+ "updated": "2026-11-29T23:37:55+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -1270,7 +1270,7 @@ window.PBL_DATA = {
    "id": 14,
    "head": "MAIN DRAW \u00b7 WINNERS R1 \u00b7 GAME M14",
    "a": "BEASTCOAST",
-   "b": "DemBoyz Elite",
+   "b": "Nightrydas Elite",
    "time": "2026-11-30T02:30:00+00:00",
    "stream": null,
    "link": null,
@@ -2770,7 +2770,7 @@ window.PBL_DATA = {
     "a": "BEASTCOAST",
     "b": "Nightrydas Elite",
     "time": "2026-11-30T02:30:00+00:00",
-    "deadline": "2026-11-30T11:33:18+00:00",
+    "deadline": "2026-11-30T11:34:30+00:00",
     "stream": null,
     "link": null,
     "tracked": false,

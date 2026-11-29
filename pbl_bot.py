@@ -408,7 +408,9 @@ RULE_CARDS = [
         "**3 losses** = eliminated. Byes count as a win.",
         "**Group stage:** teams are drawn into groups (size set by staff), everyone plays everyone in their group once. "
         "The top teams in each group advance (staff announce how many). "
-        "Tiebreakers: wins, then head-to-head, then point difference.",
+        "Tiebreakers: wins, then head-to-head, then point difference. A forfeit counts as a 50-point win for the "
+        "other team. If a team that advanced has to be replaced, its spot goes to the best team from any group "
+        "that didn't advance and has no forfeits.",
         "**Main draw:** always double elimination. Lose once and you drop to the losers bracket; lose twice "
         "and you're out. If the losers-bracket team wins the Grand Final, it **resets** for one deciding game.",
         "Every match is a single game unless staff announce otherwise for that round.",
@@ -749,13 +751,52 @@ def groups_finished(gs: dict) -> bool:
     return all(m["winner"] for m in gs["matches"])
 
 
+FF_NO_ADVANCE = False  # True = a team that lost a group game by forfeit can never advance (off: use /replaceteam)
+
+
+def group_forfeiters(gs: dict) -> dict:
+    """team -> the group games it lost by forfeit."""
+    out: dict = {}
+    for m in gs.get("matches", []):
+        if m.get("forfeit") and m.get("winner") and m.get("a") is not None and m.get("b") is not None:
+            lo = m["b"] if m["winner"] == m["a"] else m["a"]
+            out.setdefault(lo, []).append(m["id"])
+    return out
+
+
+def group_qualifiers(gs: dict, dq=()) -> tuple[list, list[str]]:
+    """Who advances from the group stage, and a note for every spot that changed hands because of a forfeit.
+    Top `advance` per group, skipping disqualified teams and (FF_NO_ADVANCE) teams that forfeited a game.
+    If a group runs out of clean teams, the best remaining forfeiting team still fills the spot."""
+    ffs = group_forfeiters(gs) if FF_NO_ADVANCE else {}
+    qualified, notes = [], []
+    for gi in range(len(gs["groups"])):
+        order, _st = group_table(gs, gi)
+        order = [t for t in order if t not in dq]
+        clean = [t for t in order if t not in ffs]
+        picks = clean[:gs["advance"]]
+        picks += [t for t in order if t not in picks][:gs["advance"] - len(picks)]
+        top = order[:gs["advance"]]
+        for out_, in_ in zip([t for t in top if t not in picks], [t for t in picks if t not in top]):
+            notes.append(f"{tag(in_)} advance from Group {group_letter(gi)} in place of {tag(out_)}, who forfeited "
+                         + ", ".join(f"M{x}" for x in ffs[out_]) + " (teams with a forfeit can't advance).")
+        qualified += [t for t in order if t in picks]  # keep table order
+    for r in gs.get("replaced", []):  # staff swaps (/replaceteam) stay in place
+        if r["out"] in qualified and r["in"] not in qualified:
+            qualified[qualified.index(r["out"])] = r["in"]
+    return qualified, notes
+
+
 def groups_seeds(gs: dict) -> list[int]:
     """Group winners first, then runners-up, etc. Teams from the same group avoid each other in round 1."""
     tables = [group_table(gs, gi) for gi in range(len(gs["groups"]))]
+    if gs.get("qualified"):  # only the teams that actually advance (forfeit rule / disqualifications)
+        q = set(gs["qualified"])
+        tables = [([t for t in order if t in q], st) for order, st in tables]
     home = {t: gi for gi, g in enumerate(gs["groups"]) for t in g}
     stats = {t: st[t] for _order, st in tables for t in st}
     tiers = []
-    for pos in range(gs["advance"]):
+    for pos in range(max([gs["advance"]] + [len(o) for o, _st in tables])):
         tier = [order[pos] for order, _st in tables if pos < len(order)]
         tier.sort(key=lambda t: (-stats[t]["w"], -stats[t]["pd"]))  # best record in each tier seeds higher
         tiers.append(tier)
@@ -8470,8 +8511,11 @@ def sched(s: dict) -> dict:
     return sc
 
 
-STAGE_DAYS = 3          # group stages under 16 teams, and every main draw, are played inside 3 days
-FAST_GROUP_MAX = 16     # group stages with FEWER teams than this get the 3-day clock
+STAGE_DAYS = 3          # the main draw (and consolation) is played inside 3 days
+GROUP_DAYS = 4          # every group stage is played inside 4 days
+FAST_GROUP_MAX = 16     # (old setting, no longer used: every group stage gets GROUP_DAYS)
+OPEN_PRESET = True      # every group / main draw game gets a preset time the moment it opens
+PRESET_NOTICE = {"group": timedelta(hours=6), "main": timedelta(hours=2)}  # at least this long before a preset game
 PRESET_SLOTS = 8        # evening preset slots every 30 minutes: 8:00 PM ... 11:30 PM ET
 SLOT_STEP = timedelta(minutes=30)
 
@@ -8512,16 +8556,13 @@ def evening_slot(sc: dict, start: datetime, busy: list[datetime] | None = None,
 
 def stage_clock(s: dict, label: str, now: datetime) -> tuple[int, datetime | None]:
     """(hours captains get to agree a time, when the whole stage has to be finished or None).
-    Group stages under 16 teams and main draws get a 3-day clock that starts when their first game opens."""
+    Group stages get a 4-day clock and main draws a 3-day clock, starting when their first game opens."""
     ev = s.get("event") or {}
     lab = (label or "").lower()
     clock = ev.setdefault("clock", {})
     if lab.startswith("group"):
-        n = sum(len(g) for g in (ev.get("groups") or {}).get("groups", []))
-        if n and n < FAST_GROUP_MAX:
-            clock.setdefault("group", (now + timedelta(days=STAGE_DAYS)).isoformat(timespec="seconds"))
-            return 24, datetime.fromisoformat(clock["group"])
-        return AGREE_HOURS, None
+        clock.setdefault("group", (now + timedelta(days=GROUP_DAYS)).isoformat(timespec="seconds"))
+        return 24, datetime.fromisoformat(clock["group"])
     if lab.startswith(("winners", "losers", "grand", "consolation")):
         clock.setdefault("main", (now + timedelta(days=STAGE_DAYS)).isoformat(timespec="seconds"))
         return 12, datetime.fromisoformat(clock["main"])
@@ -8699,6 +8740,23 @@ async def match_opened(guild: discord.Guild, s: dict, m: dict):
                           "window_end": (stage_end or now + timedelta(hours=SCHED_HOURS)).isoformat(timespec="seconds"),
                           "stage_end": stage_end.isoformat(timespec="seconds") if stage_end else None,
                           "time": None, "preset": False, "reminded": [], "done": False}
+    e_ = sc["matches"][mid]
+    if OPEN_PRESET and stage_end:  # group stage / main draw: a time straight away, captains can still move it
+        kind = "group" if m["label"].lower().startswith("group") else "main"
+        pick = pick_preset(sc, mid, e_, now + PRESET_NOTICE[kind], one_a_night=(kind == "group"),
+                           before=stage_end - timedelta(hours=6))
+        e_["time"], e_["preset"], e_["reminded"] = pick.isoformat(timespec="seconds"), True, passed_reminders(pick)
+        await dm_teams(guild, s, [m["a"], m["b"]], lambda tid: next_match_card(s, mid, tid))
+        await scheduling_post(guild, s, mid,
+                              f"**M{mid}** · {m['label']}\n**{team_name(s, m['a'])}** vs **{team_name(s, m['b'])}**\n\n"
+                              f"**Preset time: {ts(pick)}** ({ts(pick, 'R')}).\n"
+                              f"Want a different time? Run `/gametime match:{mid}`; it changes if the other captain "
+                              f"confirms. If you can't agree, the preset stands.\n"
+                              f"This stage has to be finished by {ts(stage_end, 'f')}.",
+                              f"📅 M{mid} is scheduled", INFO, pings=False)
+        await post_game_card(guild, s, mid)  # pick'ems follow in one batch with a single @here
+        redo_schedule_soon(guild)
+        return
     await dm_teams(guild, s, [m["a"], m["b"]], lambda tid: next_match_card(s, mid, tid))
     dl = datetime.fromisoformat(sc["matches"][mid]["deadline"])
     p_ = sc["preset"]
@@ -8724,9 +8782,24 @@ AUTO_PRESET = False       # False = the bot picks the time and staff confirm it;
 NAG_EVERY = timedelta(hours=6)
 
 
-def pick_preset(sc: dict, mid: str, e_: dict, after: datetime) -> datetime:
+def pick_preset(sc: dict, mid: str, e_: dict, after: datetime, one_a_night: bool = False,
+                before: datetime | None = None) -> datetime:
     """The bot's pick: first evening slot (8 PM ET on, every 30 min) after `after` that fits both teams and is
-    spread out from other games, including other picks still waiting for staff."""
+    spread out from other games, including other picks still waiting for staff. one_a_night: first try evenings
+    where neither team plays yet (group stages), as long as that still lands before `before`."""
+    if one_a_night:
+        tz = tzinfo(sc["preset"]["tz"])
+        hh, mm = (int(x) for x in sc["preset"]["time"].split(":"))
+        block = []
+        for t in team_busy(sc, (e_["a"], e_["b"]), mid):  # fill every slot of the evenings they already play
+            first = t.astimezone(tz).replace(hour=hh, minute=mm, second=0, microsecond=0)
+            block += [(first + SLOT_STEP * k).astimezone(timezone.utc) for k in range(PRESET_SLOTS)]
+        if block:
+            pick = evening_slot(sc, after, team_busy(sc, (e_["a"], e_["b"]), mid) + block,
+                                [(datetime.fromisoformat(x["time"]), not x.get("preset")) for k, x in sc["matches"].items()
+                                 if k != mid and not x.get("done") and x.get("time")])
+            if before is None or pick <= before:
+                return pick
     busy = team_busy(sc, (e_["a"], e_["b"]), mid)
     busy += [datetime.fromtimestamp(x["pending_preset"], timezone.utc) for k, x in sc["matches"].items()
              if k != mid and not x.get("done") and not x.get("time") and x.get("pending_preset")
@@ -8818,6 +8891,260 @@ async def preset_buttons(interaction: discord.Interaction):
     if e2:
         e2["preset"] = True  # still movable if both captains agree (or the priority team asks)
         save_data(d2)
+
+
+# ---------------------------------------------------------------- DEADLINES
+# A game is OVERDUE when its time passed 3 hours ago with no result, or the stage has ended and it was never
+# played. Staff get one card per overdue game in #staff-chat: give the win to either team by forfeit (+50 PD),
+# or give 24 more hours. Both teams are told. /deadlines shows every open game and can push this by hand.
+OVERDUE_AFTER = timedelta(hours=3)
+
+
+def overdue_reason(e_: dict, now: datetime) -> str | None:
+    if e_.get("done"):
+        return None
+    grace = datetime.fromisoformat(e_["grace"]) if e_.get("grace") else None
+    if grace and now < grace:
+        return None
+    if e_.get("time") and now >= datetime.fromisoformat(e_["time"]) + OVERDUE_AFTER:
+        return f"its game time ({ts(datetime.fromisoformat(e_['time']), 'f')}) passed with no result"
+    end = datetime.fromisoformat(e_["stage_end"]) if e_.get("stage_end") else None
+    if end and now >= end:
+        return f"the stage ended {ts(end, 'R')} and it was never played"
+    return None
+
+
+def deadline_view(gid: int, mid: str, s: dict, e_: dict) -> discord.ui.View:
+    v = discord.ui.View(timeout=None)
+    for side in ("a", "b"):
+        v.add_item(discord.ui.Button(label=f"{team_name(s, e_[side])} win by forfeit"[:80], emoji="🏳️",
+                                     style=discord.ButtonStyle.danger, custom_id=f"dl:ff:{gid}:{mid}:{e_[side]}"))
+    v.add_item(discord.ui.Button(label="Give 24 more hours", emoji="⏳", style=discord.ButtonStyle.secondary,
+                                 custom_id=f"dl:ext:{gid}:{mid}:0"))
+    return v
+
+
+async def flag_overdue(guild: discord.Guild, s: dict, mid: str, e_: dict, why: str):
+    """Staff card + a heads-up to both teams (and their captains in DMs)."""
+    ch = chan(guild, "staff-chat") or chan(guild, "mod-log")
+    a, b = team_name(s, e_["a"]), team_name(s, e_["b"])
+    if ch:
+        msg = await ch.send(embed=brand_embed(
+            f"**M{mid}** · {e_.get('label', '')}\n**{a}** vs **{b}** is overdue: {why}.\n\n"
+            "Ask the teams what happened, then give the win to the team that showed up (forfeit, +50 PD), or give "
+            "them 24 more hours to play it. If they did play, have them report it with `/game_score` "
+            f"(or record it with `/result match:{mid}`).", f"⛔ Overdue · M{mid}", BRAND),
+            view=deadline_view(guild.id, mid, s, e_), allowed_mentions=NO_PINGS)
+        e_["overdue_card"] = [ch.id, msg.id]
+    for t in (e_["a"], e_["b"]):
+        tc = guild.get_channel(int(s["teams"].get(str(t), {}).get("channel") or 0))
+        if tc:
+            try:
+                await tc.send(embed=brand_embed(
+                    f"**M{mid}** vs **{b if str(t) == str(e_['a']) else a}** is overdue: {why}.\n"
+                    "If you played it, report the score now with `/game_score`. If not, staff will decide the game, "
+                    "and a team that didn't show up loses it by forfeit.", f"⛔ M{mid} is overdue", BRAND),
+                    allowed_mentions=NO_PINGS)
+            except discord.HTTPException:
+                pass
+
+
+async def overdue_watch(guild: discord.Guild, s: dict, now: datetime) -> bool:
+    sc = sched(s)
+    live = {str(m["id"]) for m in open_matches(s.get("event"))}
+    changed = False
+    for mid, e_ in sc["matches"].items():
+        if mid not in live or e_.get("overdue_card"):
+            continue
+        if str(e_["a"]) not in s["teams"] or str(e_["b"]) not in s["teams"]:
+            continue
+        why = overdue_reason(e_, now)
+        if why:
+            await flag_overdue(guild, s, mid, e_, why)
+            changed = True
+    return changed
+
+
+@bot.listen("on_interaction")
+async def deadline_buttons(interaction: discord.Interaction):
+    if interaction.type != discord.InteractionType.component:
+        return
+    cid = (interaction.data or {}).get("custom_id", "")
+    if not cid.startswith("dl:"):
+        return
+    _, action, gid, mid, tid = cid.split(":", 4)
+    guild = bot.get_guild(int(gid))
+    if guild is None or not is_staff(interaction.user):
+        return await interaction.response.send_message("Only league staff can decide overdue games.", ephemeral=True)
+    data = load_data()
+    s = guild_signups(data, guild.id)
+    e_ = sched(s)["matches"].get(mid)
+    if not e_ or e_.get("done"):
+        return await interaction.response.edit_message(content="That game already has a result.", view=None)
+    if action == "ext":
+        until = datetime.now(timezone.utc) + timedelta(hours=24)
+        e_["grace"] = until.isoformat(timespec="seconds")
+        e_.pop("overdue_card", None)
+        ev = s.get("event") or {}
+        if e_.get("stage_end") and datetime.fromisoformat(e_["stage_end"]) < until:
+            e_["stage_end"] = until.isoformat(timespec="seconds")
+            e_["window_end"] = max(datetime.fromisoformat(e_.get("window_end") or e_["stage_end"]), until).isoformat(timespec="seconds")
+        save_data(data)
+        await interaction.response.edit_message(
+            content=f"⏳ {interaction.user.mention} gave M{mid} until {ts(until)}.", view=None, allowed_mentions=NO_PINGS)
+        for t in (e_["a"], e_["b"]):
+            tc = guild.get_channel(int(s["teams"].get(str(t), {}).get("channel") or 0))
+            if tc:
+                try:
+                    await tc.send(embed=brand_embed(
+                        f"Staff gave **M{mid}** 24 more hours: play it and report the score by {ts(until)} "
+                        f"({ts(until, 'R')}). Set a time with `/gametime match:{mid}`.", f"⏳ M{mid} extended", GOLD),
+                        allowed_mentions=NO_PINGS)
+                except discord.HTTPException:
+                    pass
+        return
+    await interaction.response.defer()
+    ok, msg = await record_result(guild, int(mid), int(tid), None, interaction.user.id, forfeit=True)
+    if not ok:
+        return await interaction.followup.send(msg, ephemeral=True, allowed_mentions=NO_PINGS)
+    try:
+        await interaction.message.edit(content=f"🏳️ {interaction.user.mention}: **{team_name(s, tid)}** win M{mid} "
+                                               "by forfeit.", view=None, allowed_mentions=NO_PINGS)
+    except discord.HTTPException:
+        pass
+    if ok:
+        log = chan(guild, "mod-log")
+        if log:
+            await post(log, f"{interaction.user.mention} gave overdue **M{mid}** to **{team_name(s, tid)}** by forfeit.",
+                       title="Forfeit (deadline)", color=MUTED, allowed_mentions=NO_PINGS)
+
+
+@bot.tree.command(name="deadlines", description="Staff: every open game and its deadline; flag overdue ones, remind teams, or extend.")
+@app_commands.describe(action="What to do (default: show the list)",
+                       match="For extend: just this match (blank = the whole stage)",
+                       hours="For extend: how many more hours (default 24)")
+@app_commands.choices(action=[app_commands.Choice(name="Show every open game and its status", value="show"),
+                              app_commands.Choice(name="Flag overdue games for staff now", value="enforce"),
+                              app_commands.Choice(name="Remind teams with overdue or soon-due games", value="remind"),
+                              app_commands.Choice(name="Extend the stage (or one game)", value="extend"),
+                              app_commands.Choice(name="Give every game with no time a preset time now", value="preset")])
+@app_commands.default_permissions(manage_messages=True)
+async def deadlines(interaction: discord.Interaction, action: str = "show", match: int | None = None,
+                    hours: app_commands.Range[int, 1, 168] = 24):
+    guild = interaction.guild
+    if not is_staff(interaction.user):
+        return await interaction.response.send_message("Only league staff can do that.", ephemeral=True)
+    data = load_data()
+    s = guild_signups(data, guild.id)
+    sc = sched(s)
+    now = datetime.now(timezone.utc)
+    live = {str(m["id"]) for m in open_matches(s.get("event"))}
+    games = sorted(((mid, e_) for mid, e_ in sc["matches"].items() if mid in live and not e_.get("done")),
+                   key=lambda x: (x[1].get("time") or "9", int(x[0])))
+    if action == "extend":
+        targets = [(mid, e_) for mid, e_ in games if match is None or mid == str(match)]
+        if not targets:
+            return await interaction.response.send_message("No open game to extend." if match is None else
+                                                           f"M{match} isn't an open game.", ephemeral=True)
+        for mid, e_ in targets:
+            base = max(now, datetime.fromisoformat(e_["stage_end"])) if e_.get("stage_end") else now
+            new_end = base + timedelta(hours=hours)
+            e_["stage_end"] = new_end.isoformat(timespec="seconds")
+            e_["window_end"] = max(datetime.fromisoformat(e_.get("window_end") or e_["stage_end"]), new_end).isoformat(timespec="seconds")
+            e_["grace"] = (now + timedelta(hours=hours)).isoformat(timespec="seconds")
+            e_.pop("overdue_card", None)
+        if match is None:  # the stage clock itself, so games that open later get it too
+            ev = s.get("event") or {}
+            for k in list((ev.get("clock") or {})):
+                ev["clock"][k] = (max(now, datetime.fromisoformat(ev["clock"][k])) + timedelta(hours=hours)).isoformat(timespec="seconds")
+        save_data(data)
+        schedule_publish(guild)
+        return await interaction.response.send_message(
+            f"Extended {('M' + str(match)) if match else f'the stage ({len(targets)} open game(s))'} by {hours} hour(s).",
+            ephemeral=True)
+    if action == "preset":
+        todo = [(mid, e_) for mid, e_ in games if not e_.get("time")]
+        if not todo:
+            return await interaction.response.send_message("Every open game already has a time.", ephemeral=True)
+        await interaction.response.defer(ephemeral=True)
+        done_ = []
+        for mid, e_ in sorted(todo, key=lambda x: int(x[0])):
+            group = str(e_.get("label", "")).lower().startswith("group")
+            end = datetime.fromisoformat(e_["stage_end"]) if e_.get("stage_end") else None
+            pick = pick_preset(sc, mid, e_, now + PRESET_NOTICE["group" if group else "main"], one_a_night=group,
+                               before=end - timedelta(hours=6) if end else None)
+            e_["time"], e_["preset"], e_["reminded"] = pick.isoformat(timespec="seconds"), True, passed_reminders(pick)
+            e_.pop("pending_preset", None)
+            done_.append(f"M{mid} {ts(pick, 'f')}")
+            await scheduling_post(guild, s, mid, f"**M{mid}** {team_name(s, e_['a'])} vs {team_name(s, e_['b'])} is "
+                                                 f"set for **{ts(pick)}** ({ts(pick, 'R')}).\nWant a different time? "
+                                                 f"`/gametime match:{mid}` (the other captain has to confirm).",
+                                  f"🕕 M{mid} preset time", GOLD, pings=False)
+            await post_game_card(guild, s, mid)
+            await dm_teams(guild, s, [e_["a"], e_["b"]], lambda tid, mm=mid: next_match_card(s, mm, tid))
+        save_data(data)
+        redo_schedule_soon(guild)
+        schedule_publish(guild)
+        return await interaction.followup.send(f"Preset {len(done_)} game(s):\n" + "\n".join(done_[:30]), ephemeral=True)
+    if action == "enforce":
+        await interaction.response.defer(ephemeral=True)
+        flagged = []
+        for mid, e_ in games:
+            why = overdue_reason(e_, now)
+            if why and not e_.get("overdue_card"):
+                await flag_overdue(guild, s, mid, e_, why)
+                flagged.append(mid)
+        save_data(data)
+        return await interaction.followup.send(
+            f"Flagged {len(flagged)} overdue game(s) in #staff-chat: " + ", ".join(f"M{x}" for x in flagged) + "."
+            if flagged else "Nothing new is overdue. (Games already flagged have a card in #staff-chat.)", ephemeral=True)
+    if action == "remind":
+        await interaction.response.defer(ephemeral=True)
+        told = 0
+        for mid, e_ in games:
+            why = overdue_reason(e_, now)
+            t = datetime.fromisoformat(e_["time"]) if e_.get("time") else None
+            end = datetime.fromisoformat(e_["stage_end"]) if e_.get("stage_end") else None
+            soon = end and now >= end - timedelta(hours=24)
+            if not (why or soon or not t):
+                continue
+            text = (f"**M{mid}** vs **{{opp}}**: " + (f"overdue, {why}. Report it now with `/game_score`."
+                    if why else f"no game time yet. Set one now with `/gametime match:{mid}`." if not t else
+                    f"plays {ts(t)} ({ts(t, 'R')})."))
+            if end:
+                text += f"\nThe stage ends {ts(end)} ({ts(end, 'R')}). Games not played by then are decided by staff."
+            for tid in (e_["a"], e_["b"]):
+                tc = guild.get_channel(int(s["teams"].get(str(tid), {}).get("channel") or 0))
+                if tc:
+                    opp = team_name(s, e_["b"] if str(tid) == str(e_["a"]) else e_["a"])
+                    caps = " ".join(f"<@{u}>" for u in captains_of(s, tid))
+                    try:
+                        await tc.send(content=caps or None, embed=brand_embed(text.replace("{opp}", opp),
+                                                                              "⏰ Deadline reminder", GOLD),
+                                      allowed_mentions=discord.AllowedMentions(users=True))
+                        told += 1
+                    except discord.HTTPException:
+                        pass
+        return await interaction.followup.send(f"Reminded {told} team channel(s)." if told else
+                                               "No team needs a reminder right now.", ephemeral=True)
+    # show
+    if not games:
+        return await interaction.response.send_message("No open games right now.", ephemeral=True)
+    lines = []
+    for mid, e_ in games[:40]:
+        t = datetime.fromisoformat(e_["time"]) if e_.get("time") else None
+        why = overdue_reason(e_, now)
+        state = ("⛔ OVERDUE" + (" (card in #staff-chat)" if e_.get("overdue_card") else "")) if why else \
+            (f"{'🕗 preset' if e_.get('preset') else '✅ set'} {ts(t, 'f')} ({ts(t, 'R')})" if t else "❔ no time")
+        lines.append(f"**M{mid}** {team_name(s, e_['a'])} vs {team_name(s, e_['b'])} · {state}")
+    ends = sorted({e_["stage_end"] for _m, e_ in games if e_.get("stage_end")})
+    head = (f"Stage ends {ts(datetime.fromisoformat(ends[0]), 'f')} ({ts(datetime.fromisoformat(ends[0]), 'R')})\n\n"
+            if ends else "")
+    over = sum(1 for _m, e_ in games if overdue_reason(e_, now))
+    embeds = [brand_embed(pg, f"Deadlines · {len(games)} open game(s), {over} overdue" if i == 0 else None,
+                          BRAND if over else INFO)
+              for i, pg in enumerate(pack([head] + lines if head else lines, 3800))]
+    await interaction.response.send_message(embeds=embeds[:10], ephemeral=True, allowed_mentions=NO_PINGS)
 
 
 def unscheduled_by_team(s: dict) -> dict[int, list]:
@@ -9660,6 +9987,194 @@ async def postpickem(interaction: discord.Interaction, match: int | None = None,
                                     + ", ".join(f"M{m_}" for m_ in todo) + ".", ephemeral=True)
 
 
+def replacement_pool(ev: dict) -> list:
+    """Teams that could be brought up: in the group stage, didn't advance, never forfeited a group game,
+    not disqualified. Best first across every group: win %, then point difference per game, then wins."""
+    gs = ev.get("groups") or {}
+    ffs = group_forfeiters(gs)
+    q, dq = set(gs.get("qualified", [])), set(ev.get("dq", []))
+    out = []
+    for gi in range(len(gs.get("groups", []))):
+        order, st = group_table(gs, gi)
+        for pos, t in enumerate(order):
+            if t in q or t in dq or t in ffs or t in ev.get("byes", []):
+                continue
+            r = st[t]
+            gp = max(1, r["w"] + r["l"])
+            out.append((t, gi, pos, r["w"] / gp, r["pd"] / gp, r["w"], r["l"]))
+    out.sort(key=lambda x: (-x[3], -x[4], -x[5], x[2]))
+    return out
+
+
+@bot.tree.command(name="replaceteam", description="Staff: take a team out of the main draw and bring up the best team that didn't advance (no forfeits).")
+@app_commands.describe(team="The team that's out (dropped, can't play, forfeited too much...)",
+                       replacement="Pick the replacement yourself (blank = the bot picks the best eligible team)",
+                       reason="Why (shown in the announcement)")
+@app_commands.default_permissions(manage_roles=True)
+async def replaceteam(interaction: discord.Interaction, team: discord.Role, replacement: discord.Role | None = None,
+                      reason: str | None = None):
+    guild = interaction.guild
+    if not is_staff(interaction.user):
+        return await interaction.response.send_message("Only league staff can do that.", ephemeral=True)
+    data = load_data()
+    s = guild_signups(data, guild.id)
+    ev = s.get("event") or {}
+    gs = ev.get("groups")
+    if not gs or ev.get("stage") not in ("groups_done", "main"):
+        return await interaction.response.send_message(
+            "This works once the group stage is finished (before or during the main draw).", ephemeral=True)
+    out_ = team.id
+    if out_ not in gs.get("qualified", []):
+        return await interaction.response.send_message(f"{team.mention} didn't advance from the group stage.",
+                                                       ephemeral=True, allowed_mentions=NO_PINGS)
+    main = ev.get("main") or {}
+    if any(m.get("done") and out_ in (m.get("a"), m.get("b")) for m in main.get("matches", [])):
+        return await interaction.response.send_message(
+            f"{team.mention} has already played in the main draw, so they can't be swapped out now. "
+            "Use /result forfeit:True for their next game instead.", ephemeral=True, allowed_mentions=NO_PINGS)
+    pool = replacement_pool(ev)
+    if replacement is not None:
+        in_ = replacement.id
+        if in_ in gs.get("qualified", []) or not any(in_ in g for g in gs["groups"]):
+            return await interaction.response.send_message(
+                f"{replacement.mention} has to be a group stage team that didn't advance.", ephemeral=True,
+                allowed_mentions=NO_PINGS)
+    else:
+        if not pool:
+            return await interaction.response.send_message(
+                "There's no team left that didn't advance and has no forfeits.", ephemeral=True)
+        in_ = pool[0][0]
+    pick = next((x for x in pool if x[0] == in_), None)
+    # swap them everywhere: who advanced, the bracket (games not played yet), the entrants
+    gs["qualified"] = [in_ if t == out_ else t for t in gs["qualified"]]
+    gs.setdefault("replaced", []).append({"out": out_, "in": in_, "by": interaction.user.id, "reason": reason})
+    for m in main.get("matches", []):
+        if m.get("done"):
+            continue
+        for side in ("a", "b"):
+            src = m.get(side + "_src")
+            if src and src[0] == "team" and src[1] == out_:
+                m[side + "_src"] = ["team", in_]
+            if m.get(side) == out_:
+                m[side] = in_
+    if main.get("champion") == out_:
+        main["champion"] = in_
+    tz = s.get("tourney") or {}
+    if str(in_) not in tz.get("entrants", []) and str(in_) in s["teams"]:
+        tz.setdefault("entrants", []).append(str(in_))
+    save_data(data)
+    why = f" ({reason[:200]})" if reason else ""
+    rec = (f" They finished {pick[5]}-{pick[6]} in Group {group_letter(pick[1])} with a "
+           f"{pick[4] * max(1, pick[5] + pick[6]):+.0f} point difference, the best record of the teams that "
+           "didn't advance without a forfeit." if pick and replacement is None else "")
+    text = f"{tag(in_)} replace {tag(out_)} in the main draw{why}.{rec}"
+    for where in ("schedule", "bracket" if main.get("matches") else None):
+        if where:
+            await send_blocks(chan(guild, where), [f"# Main draw change\n{text}"], GOLD)
+    log = chan(guild, "mod-log")
+    if log:
+        await post(log, f"{interaction.user.mention}: {text}", title="Team replaced", color=MUTED,
+                   allowed_mentions=NO_PINGS)
+    for t, msg in ((in_, f"You're **in the main draw**, replacing {team_name(s, out_)}{why}. Check #bracket for "
+                          "your first game."),
+                   (out_, f"You've been **taken out of the main draw**{why}. {team_name(s, in_)} take your spot.")):
+        tc = guild.get_channel(int(s["teams"].get(str(t), {}).get("channel") or 0))
+        if tc:
+            try:
+                await tc.send(embed=brand_embed(msg, "Main draw change", GOLD), allowed_mentions=NO_PINGS)
+            except discord.HTTPException:
+                pass
+    if main.get("matches"):
+        try:
+            await post_bracket_update(guild, s, ev, None)
+            save_data(data)
+        except Exception as ex:
+            print(f"[replaceteam bracket] {ex}")
+    schedule_publish(guild)
+    nxt = ("" if main.get("matches") else " Run /startmain when you're ready; they're seeded where the team they "
+           "replace would have been ranked by record.")
+    await interaction.response.send_message(f"Done: {team_name(s, in_)} replace {team_name(s, out_)}.{nxt}",
+                                            ephemeral=True)
+
+
+# ---------------------------------------------------------------- /commands
+# Every command the person running it can use, grouped by who it's for. Worked out from each command's
+# description ("Staff: ...", "Captains: ...") and its Discord permission, so new commands show up by themselves.
+CMD_TIERS = [("everyone", "🏀 Everyone"), ("captain", "🧢 Captains & co-captains"), ("media", "🎥 Media & streamers"),
+             ("ref", "🦓 Referees & hosts"), ("staff", "🛡️ League Staff"), ("commish", "👑 Commissioner")]
+
+
+def command_tier(cmd) -> str:
+    d = (cmd.description or "").lower()
+    if d.startswith(("commissioner", "commish")):
+        return "commish"
+    if d.startswith(("captains", "captain")):
+        return "captain"
+    if d.startswith(("media", "streamer")):
+        return "media"
+    if d.startswith(("referees", "referee")):
+        return "ref"
+    if d.startswith(("staff", "start ", "delete the current")) or getattr(cmd, "default_permissions", None):
+        return "staff"
+    return "everyone"
+
+
+def can_use_tier(member, tier: str) -> bool:
+    if tier == "everyone":
+        return True
+    if is_commissioner(member):
+        return True
+    if tier == "commish":
+        return False
+    if is_staff(member):
+        return True
+    names = {r.name for r in getattr(member, "roles", [])}
+    return {"captain": bool(names & {"Team Captain", "Co-Captain"}),
+            "media": bool(names & {"Media", "Streamer"}),
+            "ref": bool(names & {"Referee", "Arena Host"}),
+            "staff": False}.get(tier, False)
+
+
+@bot.tree.command(name="commands", description="Every command you can use, grouped by who it's for.")
+@app_commands.describe(everything="Show every command in the bot, not just the ones you can use")
+async def commands_cmd(interaction: discord.Interaction, everything: bool = False):
+    user = interaction.user
+    groups: dict[str, list[str]] = {k: [] for k, _ in CMD_TIERS}
+    for cmd in sorted(bot.tree.get_commands(), key=lambda c: c.name):
+        if not isinstance(cmd, app_commands.Command) or cmd.name == "commands":
+            continue
+        tier = command_tier(cmd)
+        if not everything and not can_use_tier(user, tier):
+            continue
+        desc = cmd.description or ""
+        if ":" in desc[:40]:  # drop the "Staff:" style prefix, the heading already says it
+            desc = desc.split(":", 1)[1].strip()
+        opts = " ".join(f"`{p.name}`" if p.required else f"`[{p.name}]`" for p in cmd.parameters)
+        groups[tier].append(f"**/{cmd.name}** {opts}\n{desc[:150]}")
+    total = sum(len(v) for v in groups.values())
+    if not total:
+        return await interaction.response.send_message("No commands found.", ephemeral=True)
+    head = (f"# {'Every command' if everything else 'Your commands'} · {total}\n"
+            "`option` = required, `[option]` = optional. Type `/` and the name in any channel to use one.")
+    # one card per message (Discord allows about 6000 characters of cards per message); a heading starts a group
+    pages, cur = [], head
+    for k, label in CMD_TIERS:
+        if not groups[k]:
+            continue
+        for i, entry in enumerate(groups[k]):
+            piece = (f"## {label} · {len(groups[k])}\n" if i == 0 else "") + entry
+            if len(cur) + len(piece) + 2 > 3500:
+                pages.append(cur)
+                cur = piece
+            else:
+                cur = f"{cur}\n\n{piece}" if cur else piece
+    pages.append(cur)
+    await interaction.response.send_message(embed=brand_embed(pages[0], None, INFO), ephemeral=True,
+                                            allowed_mentions=NO_PINGS)
+    for pg in pages[1:]:
+        await interaction.followup.send(embed=brand_embed(pg, None, INFO), ephemeral=True, allowed_mentions=NO_PINGS)
+
+
 @bot.tree.command(name="pickems", description="Pick'em leaderboard (and your own record).")
 async def pickems_cmd(interaction: discord.Interaction):
     s = guild_signups(load_data(), interaction.guild.id)
@@ -9685,6 +10200,7 @@ async def confirm_time(guild: discord.Guild, data: dict, mid: str, when: int, by
         return
     e_["time"] = datetime.fromtimestamp(when, timezone.utc).isoformat(timespec="seconds")
     e_["preset"] = False  # agreed (or set by staff): locked
+    e_.pop("overdue_card", None)  # a new time: it can be flagged again if this one passes too
     e_["reminded"] = passed_reminders(datetime.fromtimestamp(when, timezone.utc))
     for r in sc["requests"].values():
         if r["match"] == mid and r["status"] == "open":
@@ -10845,6 +11361,11 @@ async def _match_watch_once(guild: discord.Guild):
                 await dm_teams(guild, s, [e_["a"], e_["b"]], lambda tid, mm=mid: next_match_card(s, mm, tid))
                 await dm_game_rules(guild, s, mid)
                 await grant_priority(guild, s, mid, e_)  # a team that asked and got no answer can move it (staff OK)
+    try:
+        if await overdue_watch(guild, s, now):  # played too late / not played before the stage ends
+            changed = True
+    except Exception as ex:
+        print(f"[deadlines] {ex}")
     try:
         if await nag_unscheduled(guild, s, now):  # every 6 hours: teams with games that still have no time
             changed = True
@@ -15244,10 +15765,12 @@ async def startmain(interaction: discord.Interaction, redraw: bool = False,
             ev["stage"] = "swiss_done"
             note = f"{len(seeds)} teams qualified from the Swiss stage, seeded by record."
         else:
+            ev["groups"]["qualified"], _n = group_qualifiers(ev["groups"], ev.get("dq", []))  # forfeit rule
             seeds = groups_seeds(ev["groups"])
             ev["stage"] = "groups_done"
             note = (f"{len(seeds)} teams qualified from the group stage. Group winners are seeded first, "
-                    "and teams from the same group don't meet in round 1 where possible.")
+                    "and teams from the same group don't meet in round 1 where possible."
+                    + "".join(f"\n{x}" for x in _n))
         if not seeds:
             return await interaction.response.send_message("No teams qualified.", ephemeral=True)
         byes_ = [t for t in ev.get("byes", []) if str(t) in s["teams"]]
@@ -15315,6 +15838,11 @@ async def result(interaction: discord.Interaction, match: int, winner: discord.R
                                                        ephemeral=True)
             was = old.get("score")
             make_forfeit(old)
+            ev_ = s.get("event") or {}
+            if ev_.get("groups") and ev_.get("stage") == "groups_done":  # the forfeit rule may change who advances
+                ev_["groups"]["qualified"], _n = group_qualifiers(ev_["groups"], ev_.get("dq", []))
+                for n_ in _n:
+                    await send_blocks(chan(interaction.guild, "schedule"), [n_])
             save_data(data)
             schedule_publish(interaction.guild)
             log = chan(interaction.guild, "mod-log")
@@ -15431,12 +15959,11 @@ async def record_result(guild: discord.Guild, match: int, winner_id: int, score:
         parts = [result_line + f" (Group {group_letter(gr_match['group'])})"]
         if groups_finished(gs):
             ev["stage"] = "groups_done"
-            for gi in range(len(gs["groups"])):
-                order, _st = group_table(gs, gi)
-                gs["qualified"] += order[:gs["advance"]]
+            gs["qualified"], ff_notes = group_qualifiers(gs, ev.get("dq", []))
             q = ", ".join(tag(t) for t in gs["qualified"])
             parts.append(f"# Group stage complete\n**Into the main draw ({len(gs['qualified'])}):** {q}\n"
-                         "Staff: run /startmain to post the double-elimination bracket.")
+                         + "".join(f"{n}\n" for n in ff_notes)
+                         + "Staff: run /startmain to post the double-elimination bracket.")
             await send_blocks(chan(guild, "standings"),
                               ["# Final group standings"] + [group_blocks(gs, gi) for gi in range(len(gs["groups"]))])
         else:
@@ -16640,10 +17167,7 @@ def dq_apply_event(s: dict, ev: dict, tid: int, rewind: int | None) -> list[str]
                 lines.append(f"M{m['id']}: result flipped, {nm(other)} get the win.")
         if groups_finished(gs) and ev["stage"] in ("groups", "groups_done"):
             ev["stage"] = "groups_done"
-            gs["qualified"] = []
-            for gi in range(len(gs["groups"])):
-                order, _st = group_table(gs, gi)
-                gs["qualified"] += [t for t in order if t not in ev["dq"]][:gs["advance"]]
+            gs["qualified"], _n = group_qualifiers(gs, ev["dq"])
     # swiss
     sw = ev.get("swiss")
     if sw and str(tid) in sw["rec"]:

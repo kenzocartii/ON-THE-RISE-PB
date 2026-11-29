@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-11-28T22:30:31+00:00",
+ "updated": "2026-11-29T21:53:41+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -73,6 +73,17 @@ window.PBL_DATA = {
    "points": 0,
    "qualified": false,
    "registered": true
+  },
+  {
+   "name": "Christ Hoops Elite",
+   "complete": false,
+   "size": 1,
+   "logo": "logos/c3e25d2e7d01.png",
+   "captain": "KingArian (@Arofisher3) \u00b7 SF",
+   "players": [],
+   "points": 0,
+   "qualified": false,
+   "registered": false
   },
   {
    "name": "DEADEND",
@@ -412,6 +423,20 @@ window.PBL_DATA = {
     }
    ]
   },
+  "Christ Hoops Elite": {
+   "logo": "logos/c3e25d2e7d01.png",
+   "points": 0,
+   "complete": false,
+   "qualified": false,
+   "players": [
+    {
+     "name": "KingArian (@Arofisher3)",
+     "pos": "SF",
+     "cap": true,
+     "co": false
+    }
+   ]
+  },
   "DEADEND": {
    "logo": "logos/15c025d25dbf.png",
    "points": 0,
@@ -681,6 +706,11 @@ window.PBL_DATA = {
    },
    {
     "team": "BEASTCOAST",
+    "points": 0,
+    "qualified": false
+   },
+   {
+    "team": "Christ Hoops Elite",
     "points": 0,
     "qualified": false
    },
@@ -1724,7 +1754,7 @@ window.PBL_DATA = {
    "name": "BippinInCali (@uufaailen)",
    "rbx": "@uufaailen",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1323088433874473063/bc84bba4b360d94cb61b74105c551369.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1323088433874473063/4a6ea32373f2ece56513188465db75ef.png?size=1024",
    "pos": "SF",
    "team": "336FN",
    "role": "",
@@ -1752,7 +1782,7 @@ window.PBL_DATA = {
    "name": "BreezyVert (@BalmainSpecialist)",
    "rbx": "@BalmainSpecialist",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1152798151158272020/a_a3854c562164bd2b5e2ad3333f477fa9.gif?size=1024",
+   "img": "https://cdn.discordapp.com/embed/avatars/0.png",
    "pos": "SG",
    "team": "336FN",
    "role": "",
@@ -2029,6 +2059,20 @@ window.PBL_DATA = {
    "activity": null
   },
   {
+   "name": "KingArian (@Arofisher3)",
+   "rbx": "@Arofisher3",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/1115312448371687464/1147395c9bb67a51e2ad6bfe31130d3d.png?size=1024",
+   "pos": "SF",
+   "team": "Christ Hoops Elite",
+   "role": "C",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
    "name": "lil7 (@tweentweenhezipull)",
    "rbx": "@tweentweenhezipull",
    "rbx_id": null,
@@ -2046,7 +2090,7 @@ window.PBL_DATA = {
    "name": "m",
    "rbx": "m",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1317913293020463167/4d9401ba4432c86bf3da2a961a8f322d.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1317913293020463167/8f2a39d9ddc4fb19d3d3b38a6e667f4e.png?size=1024",
    "pos": "PG",
    "team": "VANTA ELITE",
    "role": "",
@@ -2256,7 +2300,7 @@ window.PBL_DATA = {
    "name": "slayr (@DesiredBuiId)",
    "rbx": "@DesiredBuiId",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/896502768775340042/f19fba3534591b5cd8bc9984076f4684.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/896502768775340042/7c6d95a95fd9dcd494a61bbedd3ba32b.png?size=1024",
    "pos": "C",
    "team": "BallHog Elite",
    "role": "",
@@ -2382,7 +2426,7 @@ window.PBL_DATA = {
    "name": "vBudder",
    "rbx": "vBudder",
    "rbx_id": 939990888,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-7273DDE7C916513E21B56919D2674EF6-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E5DB55081A638A2F0C8757930534AD4F-Png/150/150/AvatarHeadshot/Png/noFilter",
    "pos": "PF",
    "team": "BEASTCOAST",
    "role": "",
@@ -2494,7 +2538,7 @@ window.PBL_DATA = {
    "name": "\u30c6\u30a3\u30e2\u30b7\u30fc (@LeTimTimJames)",
    "rbx": "@LeTimTimJames",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1382425241200103424/490748b0653157f9544fbf4bf3e3a945.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1382425241200103424/07acc5fcc5f23036d6a7b3874ef55e32.png?size=1024",
    "pos": "SF",
    "team": "DemBoyz Elite",
    "role": "",
@@ -2584,7 +2628,7 @@ window.PBL_DATA = {
    "tz": "ET"
   },
   "agree_hours": 48,
-  "stage_end": "2026-11-26T21:17:10+00:00"
+  "stage_end": "2026-11-30T21:51:36+00:00"
  },
  "rules": {
   "cards": [
@@ -2614,7 +2658,7 @@ window.PBL_DATA = {
     "items": [
      "Every tournament needs at least **6 teams**. The top teams by RISER POINTS are seeded (one per group), the rest are drawn at random. Invite-only events (LCQ, Majors) are fully random.",
      "**Swiss qualifier:** you play a team with the same record each round. **3 wins** = into the main draw, **3 losses** = eliminated. Byes count as a win.",
-     "**Group stage:** teams are drawn into groups (size set by staff), everyone plays everyone in their group once. The top teams in each group advance (staff announce how many). Tiebreakers: wins, then head-to-head, then point difference.",
+     "**Group stage:** teams are drawn into groups (size set by staff), everyone plays everyone in their group once. The top teams in each group advance (staff announce how many). Tiebreakers: wins, then head-to-head, then point difference. A forfeit counts as a 50-point win for the other team. If a team that advanced has to be replaced, its spot goes to the best team from any group that didn't advance and has no forfeits.",
      "**Main draw:** always double elimination. Lose once and you drop to the losers bracket; lose twice and you're out. If the losers-bracket team wins the Grand Final, it **resets** for one deciding game.",
      "Every match is a single game unless staff announce otherwise for that round."
     ]

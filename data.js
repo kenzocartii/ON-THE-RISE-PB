@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-11-29T23:27:58+00:00",
+ "updated": "2026-11-29T23:28:59+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -785,7 +785,7 @@ window.PBL_DATA = {
    "Arctic Wolves"
   ]
  },
- "stage": "groups",
+ "stage": "groups_done",
  "swiss": null,
  "groups": {
   "advance": 2,
@@ -799,14 +799,14 @@ window.PBL_DATA = {
       "w": 2,
       "l": 0,
       "pd": 100,
-      "qualified": false
+      "qualified": true
      },
      {
       "team": "DemBoyz Elite",
       "w": 1,
       "l": 1,
       "pd": 0,
-      "qualified": false
+      "qualified": true
      },
      {
       "team": "Arctic Wolves",
@@ -851,23 +851,23 @@ window.PBL_DATA = {
     "table": [
      {
       "team": "BEASTCOAST",
-      "w": 1,
+      "w": 2,
       "l": 0,
-      "pd": 23,
-      "qualified": false
+      "pd": 73,
+      "qualified": true
      },
      {
       "team": "BallHog Elite",
       "w": 1,
       "l": 1,
       "pd": 27,
-      "qualified": false
+      "qualified": true
      },
      {
       "team": "Nightrydas Elite",
       "w": 0,
-      "l": 1,
-      "pd": -50,
+      "l": 2,
+      "pd": -100,
       "qualified": false
      }
     ],
@@ -1126,8 +1126,8 @@ window.PBL_DATA = {
       "round": 3,
       "a": "Nightrydas Elite",
       "b": "BEASTCOAST",
-      "winner": null,
-      "score": null,
+      "winner": "BEASTCOAST",
+      "score": "FF",
       "box": []
      }
     ]
@@ -1144,9 +1144,9 @@ window.PBL_DATA = {
   "pd": {
    "BallHog Elite": 27,
    "336FN": 100,
-   "BEASTCOAST": 23,
+   "BEASTCOAST": 73,
    "DemBoyz Elite": 0,
-   "Nightrydas Elite": -50,
+   "Nightrydas Elite": -100,
    "Arctic Wolves": -100
   },
   "rec": {
@@ -1159,7 +1159,7 @@ window.PBL_DATA = {
     0
    ],
    "BEASTCOAST": [
-    1,
+    2,
     0
    ],
    "DemBoyz Elite": [
@@ -1168,7 +1168,7 @@ window.PBL_DATA = {
    ],
    "Nightrydas Elite": [
     0,
-    1
+    2
    ],
    "Arctic Wolves": [
     0,
@@ -2550,28 +2550,102 @@ window.PBL_DATA = {
   }
  ],
  "media": {
-  "rankings": null,
+  "rankings": {
+   "rows": [
+    {
+     "rank": 1,
+     "team": "336FN",
+     "move": "\ud83c\udd95",
+     "record": "2-0",
+     "pd": 50.0,
+     "place": null,
+     "best_win": "best win: Arctic Wolves",
+     "star": null,
+     "story": "Nobody has figured out **336FN** yet. They're 2-0 with a +50.0 point differential. They've won 2 straight. They're into the main draw."
+    },
+    {
+     "rank": 2,
+     "team": "BEASTCOAST",
+     "move": "\u25bc1",
+     "record": "2-0",
+     "pd": 36.5,
+     "place": null,
+     "best_win": "best win: BallHog Elite by 23",
+     "star": {
+      "name": "kenzocartii",
+      "ppg": 35.0,
+      "rpg": 5.0,
+      "apg": 7.0
+     },
+     "story": "Nobody has figured out **BEASTCOAST** yet. They're 2-0 with a +36.5 point differential. They've won 2 straight, including a 23-point blowout. They're into the main draw, with kenzocartii averaging 35.0 PPG."
+    },
+    {
+     "rank": 3,
+     "team": "BallHog Elite",
+     "move": "\u25bc1",
+     "record": "1-1",
+     "pd": 13.5,
+     "place": null,
+     "best_win": "best win: Nightrydas Elite",
+     "star": {
+      "name": "timtastic (@longheadtim)",
+      "ppg": 25.0,
+      "rpg": 5.0,
+      "apg": 0.0
+     },
+     "story": "**BallHog Elite** are hanging around at 1-1. BEASTCOAST beat them by 23, and it showed some holes. They're into the main draw, with timtastic (@longheadtim) averaging 25.0 PPG."
+    },
+    {
+     "rank": 4,
+     "team": "DemBoyz Elite",
+     "move": "\ud83c\udd95",
+     "record": "1-1",
+     "pd": 0.0,
+     "place": null,
+     "best_win": "best win: Arctic Wolves",
+     "star": null,
+     "story": "It's been a coin flip for **DemBoyz Elite** so far (1-1). Losing to 336FN hurt. They're into the main draw."
+    },
+    {
+     "rank": 5,
+     "team": "Arctic Wolves",
+     "move": "\ud83c\udd95",
+     "record": "0-2",
+     "pd": -50.0,
+     "place": null,
+     "best_win": null,
+     "star": null,
+     "story": "It's been a rough run for **Arctic Wolves**: still looking for their first win at 0-2. 2 straight losses have them searching for answers. Their run ends in the qualifier."
+    },
+    {
+     "rank": 6,
+     "team": "Nightrydas Elite",
+     "move": "\ud83c\udd95",
+     "record": "0-2",
+     "pd": -50.0,
+     "place": null,
+     "best_win": null,
+     "star": null,
+     "story": "**Nightrydas Elite** are struggling, sitting at 0-2 and getting outscored by 50.0 a game. They've dropped 2 in a row and need an answer fast. They're out, and it's back to the drawing board."
+    }
+   ],
+   "title": "POWER RANKINGS \u00b7 OTR: TURKEY TAKEOVER \u00b7 after the qualifier",
+   "recap": [
+    "**The group stage** of **OTR: TURKEY TAKEOVER** is done: 6 games played.",
+    "**Biggest upset:** #6 seed 336FN beat #2 seed DemBoyz Elite.",
+    "**Highest-scoring game:** BEASTCOAST vs BallHog Elite, 112-89 (201 total points).",
+    "**Top scorer:** kenzocartii (BEASTCOAST), 35.0 PPG over 1 game."
+   ],
+   "stage": "qual",
+   "tournament": "OTR: TURKEY TAKEOVER",
+   "at": "2026-11-29T23:28:49+00:00"
+  },
   "analysis": [],
   "posts": []
  },
  "events": [],
  "schedule": {
-  "games": [
-   {
-    "id": 6,
-    "head": "GROUP B \u00b7 ROUND 3 \u00b7 GAME M6",
-    "label": "Group B \u00b7 round 3",
-    "a": "Nightrydas Elite",
-    "b": "BEASTCOAST",
-    "time": null,
-    "deadline": "2026-11-24T21:31:27+00:00",
-    "stream": null,
-    "link": null,
-    "tracked": false,
-    "on_air": false,
-    "arena": null
-   }
-  ],
+  "games": [],
   "recent": [
    {
     "id": 4,
@@ -2579,6 +2653,13 @@ window.PBL_DATA = {
     "time": "2026-11-23T03:00:00+00:00",
     "stream": "etomi (@kbmcd)",
     "link": "https://www.twitch.tv/etomi_i"
+   },
+   {
+    "id": 5,
+    "head": "GROUP B \u00b7 ROUND 2 \u00b7 GAME M5",
+    "time": null,
+    "stream": null,
+    "link": null
    },
    {
     "id": 3,

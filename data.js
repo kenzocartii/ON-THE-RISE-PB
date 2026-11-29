@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-11-29T21:53:41+00:00",
+ "updated": "2026-11-29T21:55:25+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -200,7 +200,7 @@ window.PBL_DATA = {
    "name": "VANTA ELITE",
    "complete": false,
    "size": 3,
-   "logo": "logos/75c81cf2ecaf.png",
+   "logo": "logos/8ebeadcf56c2.png",
    "captain": "Mula (@mickbryan03) \u00b7 SF",
    "players": [
     "m \u00b7 PG",
@@ -646,7 +646,7 @@ window.PBL_DATA = {
    ]
   },
   "VANTA ELITE": {
-   "logo": "logos/75c81cf2ecaf.png",
+   "logo": "logos/8ebeadcf56c2.png",
    "points": 0,
    "complete": false,
    "qualified": false,

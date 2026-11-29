@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-11-29T23:22:28+00:00",
+ "updated": "2026-11-29T23:27:58+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -857,17 +857,17 @@ window.PBL_DATA = {
       "qualified": false
      },
      {
-      "team": "Nightrydas Elite",
-      "w": 0,
-      "l": 0,
-      "pd": 0,
+      "team": "BallHog Elite",
+      "w": 1,
+      "l": 1,
+      "pd": 27,
       "qualified": false
      },
      {
-      "team": "BallHog Elite",
+      "team": "Nightrydas Elite",
       "w": 0,
       "l": 1,
-      "pd": -23,
+      "pd": -50,
       "qualified": false
      }
     ],
@@ -1117,8 +1117,8 @@ window.PBL_DATA = {
       "round": 2,
       "a": "Nightrydas Elite",
       "b": "BallHog Elite",
-      "winner": null,
-      "score": null,
+      "winner": "BallHog Elite",
+      "score": "FF",
       "box": []
      },
      {
@@ -1142,16 +1142,16 @@ window.PBL_DATA = {
    "DemBoyz Elite"
   ],
   "pd": {
-   "BallHog Elite": -23,
+   "BallHog Elite": 27,
    "336FN": 100,
    "BEASTCOAST": 23,
    "DemBoyz Elite": 0,
-   "Nightrydas Elite": 0,
+   "Nightrydas Elite": -50,
    "Arctic Wolves": -100
   },
   "rec": {
    "BallHog Elite": [
-    0,
+    1,
     1
    ],
    "336FN": [
@@ -1168,7 +1168,7 @@ window.PBL_DATA = {
    ],
    "Nightrydas Elite": [
     0,
-    0
+    1
    ],
    "Arctic Wolves": [
     0,
@@ -2557,20 +2557,6 @@ window.PBL_DATA = {
  "events": [],
  "schedule": {
   "games": [
-   {
-    "id": 5,
-    "head": "GROUP B \u00b7 ROUND 2 \u00b7 GAME M5",
-    "label": "Group B \u00b7 round 2",
-    "a": "Nightrydas Elite",
-    "b": "BallHog Elite",
-    "time": null,
-    "deadline": "2026-11-24T21:31:20+00:00",
-    "stream": null,
-    "link": null,
-    "tracked": false,
-    "on_air": false,
-    "arena": null
-   },
    {
     "id": 6,
     "head": "GROUP B \u00b7 ROUND 3 \u00b7 GAME M6",

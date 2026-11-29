@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-11-29T23:32:30+00:00",
+ "updated": "2026-11-29T23:33:13+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -785,12 +785,472 @@ window.PBL_DATA = {
    "Arctic Wolves"
   ]
  },
- "stage": "drawing",
+ "stage": "main",
  "swiss": null,
- "groups": null,
- "main": null,
+ "groups": {
+  "advance": 2,
+  "size": 3,
+  "list": [
+   {
+    "name": "Group A",
+    "table": [
+     {
+      "team": "336FN",
+      "w": 2,
+      "l": 0,
+      "pd": 100,
+      "qualified": true
+     },
+     {
+      "team": "DemBoyz Elite",
+      "w": 1,
+      "l": 1,
+      "pd": 0,
+      "qualified": true
+     },
+     {
+      "team": "Arctic Wolves",
+      "w": 0,
+      "l": 2,
+      "pd": -100,
+      "qualified": false
+     }
+    ],
+    "matches": [
+     {
+      "id": 1,
+      "round": 1,
+      "a": "Arctic Wolves",
+      "b": "336FN",
+      "winner": "336FN",
+      "score": "FF",
+      "box": []
+     },
+     {
+      "id": 2,
+      "round": 2,
+      "a": "DemBoyz Elite",
+      "b": "336FN",
+      "winner": "336FN",
+      "score": "FF",
+      "box": []
+     },
+     {
+      "id": 3,
+      "round": 3,
+      "a": "DemBoyz Elite",
+      "b": "Arctic Wolves",
+      "winner": "DemBoyz Elite",
+      "score": "FF",
+      "box": []
+     }
+    ]
+   },
+   {
+    "name": "Group B",
+    "table": [
+     {
+      "team": "BEASTCOAST",
+      "w": 2,
+      "l": 0,
+      "pd": 73,
+      "qualified": true
+     },
+     {
+      "team": "BallHog Elite",
+      "w": 1,
+      "l": 1,
+      "pd": 27,
+      "qualified": true
+     },
+     {
+      "team": "Nightrydas Elite",
+      "w": 0,
+      "l": 2,
+      "pd": -100,
+      "qualified": false
+     }
+    ],
+    "matches": [
+     {
+      "id": 4,
+      "round": 1,
+      "a": "BEASTCOAST",
+      "b": "BallHog Elite",
+      "winner": "BEASTCOAST",
+      "score": "112-89",
+      "box": [
+       {
+        "player": "kenzocartii",
+        "team": "BEASTCOAST",
+        "avatar": "https://cdn.discordapp.com/avatars/247125560592039936/a_2383e3ae22705f13b7d79c8dd5ea3447.gif?size=1024",
+        "pts": 35,
+        "fg2m": 9,
+        "fg2a": 10,
+        "fg3m": 4,
+        "fg3a": 4,
+        "ftm": 5,
+        "fta": 7,
+        "orb": 2,
+        "drb": 3,
+        "reb": 5,
+        "ast": 7,
+        "stl": 0,
+        "blk": 0,
+        "to": 1,
+        "pf": 0,
+        "pm": 23,
+        "min": 0,
+        "pt": 0
+       },
+       {
+        "player": "vBudder",
+        "team": "BEASTCOAST",
+        "avatar": "https://cdn.discordapp.com/avatars/269595479413751811/a489d8caccc0b416b88116c1ce6a2460.png?size=1024",
+        "pts": 11,
+        "fg2m": 1,
+        "fg2a": 4,
+        "fg3m": 3,
+        "fg3a": 6,
+        "ftm": 0,
+        "fta": 1,
+        "orb": 2,
+        "drb": 4,
+        "reb": 6,
+        "ast": 5,
+        "stl": 0,
+        "blk": 0,
+        "to": 4,
+        "pf": 1,
+        "pm": 23,
+        "min": 0,
+        "pt": 0
+       },
+       {
+        "player": "WFRezkin3K",
+        "team": "BallHog Elite",
+        "avatar": "https://cdn.discordapp.com/avatars/759116360298528818/9b7d8e66d3d0b56cb1ae00f5d1a7abfb.png?size=1024",
+        "pts": 21,
+        "fg2m": 3,
+        "fg2a": 6,
+        "fg3m": 5,
+        "fg3a": 5,
+        "ftm": 0,
+        "fta": 1,
+        "orb": 2,
+        "drb": 1,
+        "reb": 3,
+        "ast": 7,
+        "stl": 0,
+        "blk": 1,
+        "to": 4,
+        "pf": 2,
+        "pm": -23,
+        "min": 0,
+        "pt": 0
+       },
+       {
+        "player": "xxix (@RangeIess)",
+        "team": "BEASTCOAST",
+        "avatar": "https://cdn.discordapp.com/avatars/1012527844569645146/08094ee2d5db3640d19a748d307552e1.png?size=1024",
+        "pts": 26,
+        "fg2m": 4,
+        "fg2a": 7,
+        "fg3m": 6,
+        "fg3a": 6,
+        "ftm": 0,
+        "fta": 0,
+        "orb": 2,
+        "drb": 4,
+        "reb": 6,
+        "ast": 3,
+        "stl": 0,
+        "blk": 0,
+        "to": 0,
+        "pf": 0,
+        "pm": 23,
+        "min": 0,
+        "pt": 0
+       },
+       {
+        "player": "offyachest (@vbChief)",
+        "team": "BEASTCOAST",
+        "avatar": "https://cdn.discordapp.com/avatars/1312324370282319903/bc760714c3b281c3e71d5ae0a4c809f3.png?size=1024",
+        "pts": 17,
+        "fg2m": 1,
+        "fg2a": 2,
+        "fg3m": 5,
+        "fg3a": 5,
+        "ftm": 0,
+        "fta": 2,
+        "orb": 1,
+        "drb": 1,
+        "reb": 2,
+        "ast": 5,
+        "stl": 0,
+        "blk": 0,
+        "to": 0,
+        "pf": 3,
+        "pm": 23,
+        "min": 0,
+        "pt": 0
+       },
+       {
+        "player": "saii (@ittlya)",
+        "team": "BEASTCOAST",
+        "avatar": "https://cdn.discordapp.com/avatars/254486321572085762/a5f419bc13327b8d9e3c1649fceb2d70.png?size=1024",
+        "pts": 23,
+        "fg2m": 2,
+        "fg2a": 2,
+        "fg3m": 6,
+        "fg3a": 11,
+        "ftm": 1,
+        "fta": 1,
+        "orb": 1,
+        "drb": 0,
+        "reb": 1,
+        "ast": 10,
+        "stl": 0,
+        "blk": 0,
+        "to": 1,
+        "pf": 2,
+        "pm": 23,
+        "min": 0,
+        "pt": 0
+       },
+       {
+        "player": "jacami (@JaCamii2)",
+        "team": "BallHog Elite",
+        "avatar": "https://cdn.discordapp.com/avatars/1102132964206321704/c7790ab50f13b8976ffd0f488eae9dbf.png?size=1024",
+        "pts": 16,
+        "fg2m": 2,
+        "fg2a": 5,
+        "fg3m": 4,
+        "fg3a": 5,
+        "ftm": 0,
+        "fta": 0,
+        "orb": 1,
+        "drb": 1,
+        "reb": 2,
+        "ast": 12,
+        "stl": 2,
+        "blk": 0,
+        "to": 3,
+        "pf": 4,
+        "pm": -23,
+        "min": 0,
+        "pt": 0
+       },
+       {
+        "player": "timtastic (@longheadtim)",
+        "team": "BallHog Elite",
+        "avatar": "https://cdn.discordapp.com/avatars/1065485182783721482/e77471f56daf35d471a53ed1b0875205.png?size=1024",
+        "pts": 25,
+        "fg2m": 8,
+        "fg2a": 8,
+        "fg3m": 3,
+        "fg3a": 4,
+        "ftm": 0,
+        "fta": 2,
+        "orb": 3,
+        "drb": 2,
+        "reb": 5,
+        "ast": 0,
+        "stl": 0,
+        "blk": 0,
+        "to": 0,
+        "pf": 0,
+        "pm": -23,
+        "min": 0,
+        "pt": 0
+       },
+       {
+        "player": "Skii (@braylen2rd)",
+        "team": "BallHog Elite",
+        "avatar": "https://cdn.discordapp.com/avatars/1566512920907751446/e10d969787878a2137a1b8db4aab307f.png?size=1024",
+        "pts": 6,
+        "fg2m": 0,
+        "fg2a": 1,
+        "fg3m": 2,
+        "fg3a": 7,
+        "ftm": 0,
+        "fta": 1,
+        "orb": 0,
+        "drb": 0,
+        "reb": 0,
+        "ast": 0,
+        "stl": 0,
+        "blk": 1,
+        "to": 0,
+        "pf": 1,
+        "pm": -23,
+        "min": 0,
+        "pt": 0
+       },
+       {
+        "player": "Madallulandrew",
+        "team": "BallHog Elite",
+        "avatar": "https://cdn.discordapp.com/avatars/1069172834938662952/a208b0abd4e34e2ebe666451c304901e.png?size=1024",
+        "pts": 19,
+        "fg2m": 2,
+        "fg2a": 3,
+        "fg3m": 5,
+        "fg3a": 10,
+        "ftm": 0,
+        "fta": 0,
+        "orb": 1,
+        "drb": 1,
+        "reb": 2,
+        "ast": 2,
+        "stl": 0,
+        "blk": 0,
+        "to": 2,
+        "pf": 0,
+        "pm": 0,
+        "min": 0,
+        "pt": 0
+       }
+      ]
+     },
+     {
+      "id": 5,
+      "round": 2,
+      "a": "Nightrydas Elite",
+      "b": "BallHog Elite",
+      "winner": "BallHog Elite",
+      "score": "FF",
+      "box": []
+     },
+     {
+      "id": 6,
+      "round": 3,
+      "a": "Nightrydas Elite",
+      "b": "BEASTCOAST",
+      "winner": "BEASTCOAST",
+      "score": "FF",
+      "box": []
+     }
+    ]
+   }
+  ]
+ },
+ "main": {
+  "matches": [
+   {
+    "id": 13,
+    "label": "Winners R1",
+    "a": "336FN",
+    "b": "BallHog Elite",
+    "winner": null,
+    "score": null,
+    "box": [],
+    "done": false,
+    "bye": false,
+    "ready": true
+   },
+   {
+    "id": 14,
+    "label": "Winners R1",
+    "a": "BEASTCOAST",
+    "b": "DemBoyz Elite",
+    "winner": null,
+    "score": null,
+    "box": [],
+    "done": false,
+    "bye": false,
+    "ready": true
+   },
+   {
+    "id": 15,
+    "label": "Winners Final",
+    "a": "Winner of M13",
+    "b": "Winner of M14",
+    "winner": null,
+    "score": null,
+    "box": [],
+    "done": false,
+    "bye": false,
+    "ready": false
+   },
+   {
+    "id": 16,
+    "label": "Losers R1",
+    "a": "Loser of M13",
+    "b": "Loser of M14",
+    "winner": null,
+    "score": null,
+    "box": [],
+    "done": false,
+    "bye": false,
+    "ready": false
+   },
+   {
+    "id": 17,
+    "label": "Losers Final",
+    "a": "Winner of M16",
+    "b": "Loser of M15",
+    "winner": null,
+    "score": null,
+    "box": [],
+    "done": false,
+    "bye": false,
+    "ready": false
+   },
+   {
+    "id": 18,
+    "label": "Grand Final",
+    "a": "Winner of M15",
+    "b": "Winner of M17",
+    "winner": null,
+    "score": null,
+    "box": [],
+    "done": false,
+    "bye": false,
+    "ready": false
+   }
+  ]
+ },
  "champion": null,
- "draw_at": "2026-11-29T23:32:25+00:00",
+ "draw": {
+  "seeds": [
+   "Nightrydas Elite",
+   "DemBoyz Elite"
+  ],
+  "pd": {
+   "BallHog Elite": 27,
+   "336FN": 100,
+   "BEASTCOAST": 73,
+   "DemBoyz Elite": 0,
+   "Nightrydas Elite": -100,
+   "Arctic Wolves": -100
+  },
+  "rec": {
+   "BallHog Elite": [
+    1,
+    1
+   ],
+   "336FN": [
+    2,
+    0
+   ],
+   "BEASTCOAST": [
+    2,
+    0
+   ],
+   "DemBoyz Elite": [
+    1,
+    1
+   ],
+   "Nightrydas Elite": [
+    0,
+    2
+   ],
+   "Arctic Wolves": [
+    0,
+    2
+   ]
+  }
+ },
  "games": [],
  "stats": {
   "tournament_name": "OTR: TURKEY TAKEOVER",
@@ -2258,17 +2718,38 @@ window.PBL_DATA = {
   "analysis": [],
   "posts": []
  },
- "events": [
-  {
-   "kind": "draw",
-   "label": "Live draw \u00b7 OTR: TURKEY TAKEOVER",
-   "at": "2026-11-29T23:32:25+00:00",
-   "where": "#bracket on Discord",
-   "live": true
-  }
- ],
+ "events": [],
  "schedule": {
-  "games": [],
+  "games": [
+   {
+    "id": 13,
+    "head": "MAIN DRAW \u00b7 WINNERS R1 \u00b7 GAME M13",
+    "label": "Winners R1",
+    "a": "336FN",
+    "b": "BallHog Elite",
+    "time": null,
+    "deadline": null,
+    "stream": null,
+    "link": null,
+    "tracked": false,
+    "on_air": false,
+    "arena": null
+   },
+   {
+    "id": 14,
+    "head": "MAIN DRAW \u00b7 WINNERS R1 \u00b7 GAME M14",
+    "label": "Winners R1",
+    "a": "BEASTCOAST",
+    "b": "DemBoyz Elite",
+    "time": null,
+    "deadline": null,
+    "stream": null,
+    "link": null,
+    "tracked": false,
+    "on_air": false,
+    "arena": null
+   }
+  ],
   "recent": [
    {
     "id": 4,

@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-11-29T23:33:13+00:00",
+ "updated": "2026-11-29T23:33:44+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -806,7 +806,7 @@ window.PBL_DATA = {
       "w": 1,
       "l": 1,
       "pd": 0,
-      "qualified": true
+      "qualified": false
      },
      {
       "team": "Arctic Wolves",
@@ -868,7 +868,7 @@ window.PBL_DATA = {
       "w": 0,
       "l": 2,
       "pd": -100,
-      "qualified": false
+      "qualified": true
      }
     ],
     "matches": [
@@ -1152,7 +1152,7 @@ window.PBL_DATA = {
     "id": 14,
     "label": "Winners R1",
     "a": "BEASTCOAST",
-    "b": "DemBoyz Elite",
+    "b": "Nightrydas Elite",
     "winner": null,
     "score": null,
     "box": [],
@@ -1251,7 +1251,35 @@ window.PBL_DATA = {
    ]
   }
  },
- "games": [],
+ "bracket_img": "bracket.png?v=f4bad9b0aa",
+ "games": [
+  {
+   "id": 13,
+   "head": "MAIN DRAW \u00b7 WINNERS R1 \u00b7 GAME M13",
+   "a": "336FN",
+   "b": "BallHog Elite",
+   "time": "2026-11-30T02:00:00+00:00",
+   "stream": null,
+   "link": null,
+   "host": null,
+   "tracked": false,
+   "on_air": false,
+   "arena": null
+  },
+  {
+   "id": 14,
+   "head": "MAIN DRAW \u00b7 WINNERS R1 \u00b7 GAME M14",
+   "a": "BEASTCOAST",
+   "b": "DemBoyz Elite",
+   "time": "2026-11-30T02:30:00+00:00",
+   "stream": null,
+   "link": null,
+   "host": null,
+   "tracked": false,
+   "on_air": false,
+   "arena": null
+  }
+ ],
  "stats": {
   "tournament_name": "OTR: TURKEY TAKEOVER",
   "tournament": [
@@ -2727,8 +2755,8 @@ window.PBL_DATA = {
     "label": "Winners R1",
     "a": "336FN",
     "b": "BallHog Elite",
-    "time": null,
-    "deadline": null,
+    "time": "2026-11-30T02:00:00+00:00",
+    "deadline": "2026-11-30T11:33:12+00:00",
     "stream": null,
     "link": null,
     "tracked": false,
@@ -2740,9 +2768,9 @@ window.PBL_DATA = {
     "head": "MAIN DRAW \u00b7 WINNERS R1 \u00b7 GAME M14",
     "label": "Winners R1",
     "a": "BEASTCOAST",
-    "b": "DemBoyz Elite",
-    "time": null,
-    "deadline": null,
+    "b": "Nightrydas Elite",
+    "time": "2026-11-30T02:30:00+00:00",
+    "deadline": "2026-11-30T11:33:18+00:00",
     "stream": null,
     "link": null,
     "tracked": false,
@@ -2799,7 +2827,7 @@ window.PBL_DATA = {
    "tz": "ET"
   },
   "agree_hours": 48,
-  "stage_end": null
+  "stage_end": "2026-12-02T23:33:12+00:00"
  },
  "rules": {
   "cards": [

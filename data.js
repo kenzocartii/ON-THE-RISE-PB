@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-11-29T21:55:25+00:00",
+ "updated": "2026-11-29T23:22:28+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -796,16 +796,16 @@ window.PBL_DATA = {
     "table": [
      {
       "team": "336FN",
-      "w": 1,
+      "w": 2,
       "l": 0,
-      "pd": 50,
+      "pd": 100,
       "qualified": false
      },
      {
       "team": "DemBoyz Elite",
       "w": 1,
-      "l": 0,
-      "pd": 50,
+      "l": 1,
+      "pd": 0,
       "qualified": false
      },
      {
@@ -831,8 +831,8 @@ window.PBL_DATA = {
       "round": 2,
       "a": "DemBoyz Elite",
       "b": "336FN",
-      "winner": null,
-      "score": null,
+      "winner": "336FN",
+      "score": "FF",
       "box": []
      },
      {
@@ -1143,9 +1143,9 @@ window.PBL_DATA = {
   ],
   "pd": {
    "BallHog Elite": -23,
-   "336FN": 50,
+   "336FN": 100,
    "BEASTCOAST": 23,
-   "DemBoyz Elite": 50,
+   "DemBoyz Elite": 0,
    "Nightrydas Elite": 0,
    "Arctic Wolves": -100
   },
@@ -1155,7 +1155,7 @@ window.PBL_DATA = {
     1
    ],
    "336FN": [
-    1,
+    2,
     0
    ],
    "BEASTCOAST": [
@@ -1164,7 +1164,7 @@ window.PBL_DATA = {
    ],
    "DemBoyz Elite": [
     1,
-    0
+    1
    ],
    "Nightrydas Elite": [
     0,
@@ -2510,7 +2510,7 @@ window.PBL_DATA = {
    "name": "yuzoo (@SevereDamagess)",
    "rbx": "@SevereDamagess",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/872182943899058248/e6a3ad5d804601884e2c28606c2e3081.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/872182943899058248/6879302276dbe8b1521b7222f2a5ad6e.png?size=1024",
    "pos": "SF",
    "team": "Elevation",
    "role": "",
@@ -2584,20 +2584,6 @@ window.PBL_DATA = {
     "tracked": false,
     "on_air": false,
     "arena": null
-   },
-   {
-    "id": 2,
-    "head": "GROUP A \u00b7 ROUND 2 \u00b7 GAME M2",
-    "label": "Group A \u00b7 round 2",
-    "a": "DemBoyz Elite",
-    "b": "336FN",
-    "time": null,
-    "deadline": "2026-11-26T18:38:56+00:00",
-    "stream": null,
-    "link": null,
-    "tracked": false,
-    "on_air": false,
-    "arena": null
    }
   ],
   "recent": [
@@ -2616,6 +2602,13 @@ window.PBL_DATA = {
     "link": null
    },
    {
+    "id": 2,
+    "head": "GROUP A \u00b7 ROUND 2 \u00b7 GAME M2",
+    "time": null,
+    "stream": null,
+    "link": null
+   },
+   {
     "id": 1,
     "head": "GROUP A \u00b7 ROUND 1 \u00b7 GAME M1",
     "time": null,
@@ -2628,7 +2621,7 @@ window.PBL_DATA = {
    "tz": "ET"
   },
   "agree_hours": 48,
-  "stage_end": "2026-11-30T21:51:36+00:00"
+  "stage_end": null
  },
  "rules": {
   "cards": [

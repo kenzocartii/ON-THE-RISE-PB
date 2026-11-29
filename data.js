@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-11-29T23:32:02+00:00",
+ "updated": "2026-11-29T23:32:30+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -790,7 +790,7 @@ window.PBL_DATA = {
  "groups": null,
  "main": null,
  "champion": null,
- "draw_at": "2026-11-29T23:36:57+00:00",
+ "draw_at": "2026-11-29T23:32:25+00:00",
  "games": [],
  "stats": {
   "tournament_name": "OTR: TURKEY TAKEOVER",
@@ -2262,7 +2262,7 @@ window.PBL_DATA = {
   {
    "kind": "draw",
    "label": "Live draw \u00b7 OTR: TURKEY TAKEOVER",
-   "at": "2026-11-29T23:36:57+00:00",
+   "at": "2026-11-29T23:32:25+00:00",
    "where": "#bracket on Discord",
    "live": true
   }

@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-11-30T04:22:25+00:00",
+ "updated": "2026-11-30T06:30:11+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -147,7 +147,7 @@ window.PBL_DATA = {
    "captain": "vjunior (@BestBoyNugget) \u00b7 C",
    "players": [
     "drxvc \u00b7 PG",
-    "2zmex \u00b7 PF",
+    "2zmex \u00b7 SF",
     "Tiq \u00b7 SG"
    ],
    "points": 0,
@@ -570,7 +570,7 @@ window.PBL_DATA = {
     },
     {
      "name": "2zmex",
-     "pos": "PF",
+     "pos": "SF",
      "cap": false,
      "co": false
     },
@@ -1854,7 +1854,7 @@ window.PBL_DATA = {
    "rbx": "2zmex",
    "rbx_id": 11095796613,
    "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-73BAA9A14B979817F7DF87A4D256E0A5-Png/150/150/AvatarHeadshot/Png/noFilter",
-   "pos": "PF",
+   "pos": "SF",
    "team": "Minnesota Huskies",
    "role": "",
    "fa": false,
@@ -2371,7 +2371,7 @@ window.PBL_DATA = {
    "name": "Pete Maravich (@zendayalover756)",
    "rbx": "@zendayalover756",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/544293323423350784/6c7d44ec6c58efa99bda61ccd208f24e.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/544293323423350784/95f421803a2bad2d21c452ade51cc4fe.png?size=1024",
    "pos": "PF",
    "team": "Nightrydas Elite",
    "role": "",

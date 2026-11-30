@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-11-30T06:30:11+00:00",
+ "updated": "2026-11-30T06:30:25+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -147,7 +147,7 @@ window.PBL_DATA = {
    "captain": "vjunior (@BestBoyNugget) \u00b7 C",
    "players": [
     "drxvc \u00b7 PG",
-    "2zmex \u00b7 SF",
+    "2zmex \u00b7 PF",
     "Tiq \u00b7 SG"
    ],
    "points": 0,
@@ -570,7 +570,7 @@ window.PBL_DATA = {
     },
     {
      "name": "2zmex",
-     "pos": "SF",
+     "pos": "PF",
      "cap": false,
      "co": false
     },
@@ -1854,7 +1854,7 @@ window.PBL_DATA = {
    "rbx": "2zmex",
    "rbx_id": 11095796613,
    "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-73BAA9A14B979817F7DF87A4D256E0A5-Png/150/150/AvatarHeadshot/Png/noFilter",
-   "pos": "SF",
+   "pos": "PF",
    "team": "Minnesota Huskies",
    "role": "",
    "fa": false,

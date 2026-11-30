@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-11-30T04:22:07+00:00",
+ "updated": "2026-11-30T04:22:25+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -142,12 +142,13 @@ window.PBL_DATA = {
   {
    "name": "Minnesota Huskies",
    "complete": false,
-   "size": 3,
+   "size": 4,
    "logo": "logos/973ec8c75a40.png",
    "captain": "vjunior (@BestBoyNugget) \u00b7 C",
    "players": [
     "drxvc \u00b7 PG",
-    "2zmex \u00b7 PF"
+    "2zmex \u00b7 PF",
+    "Tiq \u00b7 SG"
    ],
    "points": 0,
    "qualified": false,
@@ -570,6 +571,12 @@ window.PBL_DATA = {
     {
      "name": "2zmex",
      "pos": "PF",
+     "cap": false,
+     "co": false
+    },
+    {
+     "name": "Tiq",
+     "pos": "SG",
      "cap": false,
      "co": false
     }
@@ -2577,6 +2584,20 @@ window.PBL_DATA = {
    "img": "https://cdn.discordapp.com/avatars/1065485182783721482/e77471f56daf35d471a53ed1b0875205.png?size=1024",
    "pos": "PF",
    "team": "BallHog Elite",
+   "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "Tiq",
+   "rbx": "Tiq",
+   "rbx_id": 5286538,
+   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-22AC1156DA1B126371C6C45A054D531F-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "pos": "SG",
+   "team": "Minnesota Huskies",
    "role": "",
    "fa": false,
    "suspended": false,

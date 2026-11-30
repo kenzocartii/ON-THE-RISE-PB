@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-11-30T02:08:10+00:00",
+ "updated": "2026-11-30T02:08:53+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -1282,21 +1282,7 @@ window.PBL_DATA = {
   }
  },
  "bracket_img": "bracket.png?v=f4bad9b0aa",
- "games": [
-  {
-   "id": 13,
-   "head": "MAIN DRAW \u00b7 WINNERS R1 \u00b7 GAME M13",
-   "a": "336FN",
-   "b": "BallHog Elite",
-   "time": "2026-11-30T03:00:00+00:00",
-   "stream": null,
-   "link": null,
-   "host": null,
-   "tracked": false,
-   "on_air": false,
-   "arena": null
-  }
- ],
+ "games": [],
  "stats": {
   "tournament_name": "OTR: TURKEY TAKEOVER",
   "tournament": [
@@ -2781,20 +2767,6 @@ window.PBL_DATA = {
  "schedule": {
   "games": [
    {
-    "id": 13,
-    "head": "MAIN DRAW \u00b7 WINNERS R1 \u00b7 GAME M13",
-    "label": "Winners R1",
-    "a": "336FN",
-    "b": "BallHog Elite",
-    "time": "2026-11-30T03:00:00+00:00",
-    "deadline": "2026-11-30T11:54:07+00:00",
-    "stream": null,
-    "link": null,
-    "tracked": false,
-    "on_air": false,
-    "arena": null
-   },
-   {
     "id": 14,
     "head": "MAIN DRAW \u00b7 WINNERS R1 \u00b7 GAME M14",
     "label": "Winners R1",
@@ -2802,6 +2774,20 @@ window.PBL_DATA = {
     "b": "Nightrydas Elite",
     "time": null,
     "deadline": "2026-12-01T02:08:03+00:00",
+    "stream": null,
+    "link": null,
+    "tracked": false,
+    "on_air": false,
+    "arena": null
+   },
+   {
+    "id": 13,
+    "head": "MAIN DRAW \u00b7 WINNERS R1 \u00b7 GAME M13",
+    "label": "Winners R1",
+    "a": "336FN",
+    "b": "BallHog Elite",
+    "time": null,
+    "deadline": "2026-12-01T02:08:47+00:00",
     "stream": null,
     "link": null,
     "tracked": false,

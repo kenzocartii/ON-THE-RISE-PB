@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-11-29T23:54:19+00:00",
+ "updated": "2026-11-30T00:25:18+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -134,6 +134,17 @@ window.PBL_DATA = {
    "size": 1,
    "logo": "logos/a04a5a76df12.png",
    "captain": "Mari4life (@Getmosedg) \u00b7 PG",
+   "players": [],
+   "points": 0,
+   "qualified": false,
+   "registered": false
+  },
+  {
+   "name": "Minnesota Huskies",
+   "complete": false,
+   "size": 1,
+   "logo": "logos/973ec8c75a40.png",
+   "captain": "vjunior (@BestBoyNugget) \u00b7 C",
    "players": [],
    "points": 0,
    "qualified": false,
@@ -535,6 +546,20 @@ window.PBL_DATA = {
     }
    ]
   },
+  "Minnesota Huskies": {
+   "logo": "logos/973ec8c75a40.png",
+   "points": 0,
+   "complete": false,
+   "qualified": false,
+   "players": [
+    {
+     "name": "vjunior (@BestBoyNugget)",
+     "pos": "C",
+     "cap": true,
+     "co": false
+    }
+   ]
+  },
   "Nightrydas Elite": {
    "logo": "logos/6a737592ee66.png",
    "points": 0,
@@ -731,6 +756,11 @@ window.PBL_DATA = {
    },
    {
     "team": "K3 PROSPECTS",
+    "points": 0,
+    "qualified": false
+   },
+   {
+    "team": "Minnesota Huskies",
     "points": 0,
     "qualified": false
    },
@@ -2533,6 +2563,20 @@ window.PBL_DATA = {
    "pos": "PF",
    "team": "BEASTCOAST",
    "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "vjunior (@BestBoyNugget)",
+   "rbx": "@BestBoyNugget",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/1556870874941095976/ba3804a7bbc2399cc7967b884e069803.png?size=1024",
+   "pos": "C",
+   "team": "Minnesota Huskies",
+   "role": "C",
    "fa": false,
    "suspended": false,
    "build": null,

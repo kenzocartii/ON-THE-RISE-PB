@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-11-30T04:20:02+00:00",
+ "updated": "2026-11-30T04:20:14+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -142,10 +142,12 @@ window.PBL_DATA = {
   {
    "name": "Minnesota Huskies",
    "complete": false,
-   "size": 1,
+   "size": 2,
    "logo": "logos/973ec8c75a40.png",
    "captain": "vjunior (@BestBoyNugget) \u00b7 C",
-   "players": [],
+   "players": [
+    "drxvc \u00b7 PG"
+   ],
    "points": 0,
    "qualified": false,
    "registered": false
@@ -556,6 +558,12 @@ window.PBL_DATA = {
      "name": "vjunior (@BestBoyNugget)",
      "pos": "C",
      "cap": true,
+     "co": false
+    },
+    {
+     "name": "drxvc",
+     "pos": "PG",
+     "cap": false,
      "co": false
     }
    ]
@@ -1988,6 +1996,20 @@ window.PBL_DATA = {
    "img": "https://cdn.discordapp.com/avatars/455039767868997633/e2310ec29bff63604e74df14c3c8e31f.png?size=1024",
    "pos": "SG",
    "team": "Nightrydas Elite",
+   "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "drxvc",
+   "rbx": "drxvc",
+   "rbx_id": 890362243,
+   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-4F58A4E631DF1DD3A2EC0898D7DEEFB9-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "pos": "PG",
+   "team": "Minnesota Huskies",
    "role": "",
    "fa": false,
    "suspended": false,

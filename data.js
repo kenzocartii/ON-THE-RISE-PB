@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-11-30T02:00:30+00:00",
+ "updated": "2026-11-30T02:08:10+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -1283,19 +1283,6 @@ window.PBL_DATA = {
  },
  "bracket_img": "bracket.png?v=f4bad9b0aa",
  "games": [
-  {
-   "id": 14,
-   "head": "MAIN DRAW \u00b7 WINNERS R1 \u00b7 GAME M14",
-   "a": "BEASTCOAST",
-   "b": "Nightrydas Elite",
-   "time": "2026-11-30T02:00:00+00:00",
-   "stream": null,
-   "link": null,
-   "host": null,
-   "tracked": false,
-   "on_air": false,
-   "arena": null
-  },
   {
    "id": 13,
    "head": "MAIN DRAW \u00b7 WINNERS R1 \u00b7 GAME M13",
@@ -2794,20 +2781,6 @@ window.PBL_DATA = {
  "schedule": {
   "games": [
    {
-    "id": 14,
-    "head": "MAIN DRAW \u00b7 WINNERS R1 \u00b7 GAME M14",
-    "label": "Winners R1",
-    "a": "BEASTCOAST",
-    "b": "Nightrydas Elite",
-    "time": "2026-11-30T02:00:00+00:00",
-    "deadline": "2026-11-30T11:54:09+00:00",
-    "stream": null,
-    "link": null,
-    "tracked": false,
-    "on_air": false,
-    "arena": null
-   },
-   {
     "id": 13,
     "head": "MAIN DRAW \u00b7 WINNERS R1 \u00b7 GAME M13",
     "label": "Winners R1",
@@ -2815,6 +2788,20 @@ window.PBL_DATA = {
     "b": "BallHog Elite",
     "time": "2026-11-30T03:00:00+00:00",
     "deadline": "2026-11-30T11:54:07+00:00",
+    "stream": null,
+    "link": null,
+    "tracked": false,
+    "on_air": false,
+    "arena": null
+   },
+   {
+    "id": 14,
+    "head": "MAIN DRAW \u00b7 WINNERS R1 \u00b7 GAME M14",
+    "label": "Winners R1",
+    "a": "BEASTCOAST",
+    "b": "Nightrydas Elite",
+    "time": null,
+    "deadline": "2026-12-01T02:08:03+00:00",
     "stream": null,
     "link": null,
     "tracked": false,

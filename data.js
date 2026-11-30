@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-11-30T02:08:53+00:00",
+ "updated": "2026-11-30T02:38:28+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -1170,7 +1170,7 @@ window.PBL_DATA = {
     "id": 13,
     "label": "Winners R1",
     "a": "336FN",
-    "b": "BallHog Elite",
+    "b": "Nightrydas Elite",
     "winner": null,
     "score": null,
     "box": [],
@@ -1182,7 +1182,7 @@ window.PBL_DATA = {
     "id": 14,
     "label": "Winners R1",
     "a": "BEASTCOAST",
-    "b": "Nightrydas Elite",
+    "b": "BallHog Elite",
     "winner": null,
     "score": null,
     "box": [],
@@ -1281,8 +1281,35 @@ window.PBL_DATA = {
    ]
   }
  },
- "bracket_img": "bracket.png?v=f4bad9b0aa",
- "games": [],
+ "bracket_img": "bracket.png?v=b7126d8092",
+ "games": [
+  {
+   "id": 13,
+   "head": "MAIN DRAW \u00b7 WINNERS R1 \u00b7 GAME M13",
+   "a": "336FN",
+   "b": "Nightrydas Elite",
+   "time": "2026-12-01T01:00:00+00:00",
+   "stream": null,
+   "link": null,
+   "host": null,
+   "tracked": false,
+   "on_air": false,
+   "arena": null
+  },
+  {
+   "id": 14,
+   "head": "MAIN DRAW \u00b7 WINNERS R1 \u00b7 GAME M14",
+   "a": "BEASTCOAST",
+   "b": "BallHog Elite",
+   "time": "2026-12-01T01:30:00+00:00",
+   "stream": null,
+   "link": null,
+   "host": null,
+   "tracked": false,
+   "on_air": false,
+   "arena": null
+  }
+ ],
  "stats": {
   "tournament_name": "OTR: TURKEY TAKEOVER",
   "tournament": [
@@ -2767,13 +2794,13 @@ window.PBL_DATA = {
  "schedule": {
   "games": [
    {
-    "id": 14,
-    "head": "MAIN DRAW \u00b7 WINNERS R1 \u00b7 GAME M14",
+    "id": 13,
+    "head": "MAIN DRAW \u00b7 WINNERS R1 \u00b7 GAME M13",
     "label": "Winners R1",
-    "a": "BEASTCOAST",
+    "a": "336FN",
     "b": "Nightrydas Elite",
-    "time": null,
-    "deadline": "2026-12-01T02:08:03+00:00",
+    "time": "2026-12-01T01:00:00+00:00",
+    "deadline": "2026-11-30T14:38:19+00:00",
     "stream": null,
     "link": null,
     "tracked": false,
@@ -2781,13 +2808,13 @@ window.PBL_DATA = {
     "arena": null
    },
    {
-    "id": 13,
-    "head": "MAIN DRAW \u00b7 WINNERS R1 \u00b7 GAME M13",
+    "id": 14,
+    "head": "MAIN DRAW \u00b7 WINNERS R1 \u00b7 GAME M14",
     "label": "Winners R1",
-    "a": "336FN",
+    "a": "BEASTCOAST",
     "b": "BallHog Elite",
-    "time": null,
-    "deadline": "2026-12-01T02:08:47+00:00",
+    "time": "2026-12-01T01:30:00+00:00",
+    "deadline": "2026-11-30T14:38:21+00:00",
     "stream": null,
     "link": null,
     "tracked": false,

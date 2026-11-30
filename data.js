@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-11-30T04:20:14+00:00",
+ "updated": "2026-11-30T04:20:31+00:00",
  "teams": [
   {
    "name": "336FN",

@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-11-30T04:20:31+00:00",
+ "updated": "2026-11-30T04:20:56+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -142,11 +142,12 @@ window.PBL_DATA = {
   {
    "name": "Minnesota Huskies",
    "complete": false,
-   "size": 2,
+   "size": 3,
    "logo": "logos/973ec8c75a40.png",
    "captain": "vjunior (@BestBoyNugget) \u00b7 C",
    "players": [
-    "drxvc \u00b7 PG"
+    "drxvc \u00b7 PG",
+    "2zmex \u00b7 PF"
    ],
    "points": 0,
    "qualified": false,
@@ -563,6 +564,12 @@ window.PBL_DATA = {
     {
      "name": "drxvc",
      "pos": "PG",
+     "cap": false,
+     "co": false
+    },
+    {
+     "name": "2zmex",
+     "pos": "PF",
      "cap": false,
      "co": false
     }
@@ -1829,6 +1836,20 @@ window.PBL_DATA = {
    "pos": "SF",
    "team": "DEADEND",
    "role": "C",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "2zmex",
+   "rbx": "2zmex",
+   "rbx_id": 11095796613,
+   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-73BAA9A14B979817F7DF87A4D256E0A5-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "pos": "PF",
+   "team": "Minnesota Huskies",
+   "role": "",
    "fa": false,
    "suspended": false,
    "build": null,

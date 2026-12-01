@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-01T21:18:05+00:00",
+ "updated": "2026-12-01T21:18:21+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -220,11 +220,12 @@ window.PBL_DATA = {
   {
    "name": "United Elite",
    "complete": false,
-   "size": 2,
+   "size": 3,
    "logo": "logos/01635b5dee08.png",
    "captain": "Teggy (@teggyrocks1374) \u00b7 SG",
    "players": [
-    "Sae (@zxjustinchzx) \u00b7 SF"
+    "Sae (@zxjustinchzx) \u00b7 SF",
+    "VIVID_BENNY (@bennytootuff) \u00b7 PF"
    ],
    "points": 0,
    "qualified": false,
@@ -710,6 +711,12 @@ window.PBL_DATA = {
     {
      "name": "Sae (@zxjustinchzx)",
      "pos": "SF",
+     "cap": false,
+     "co": false
+    },
+    {
+     "name": "VIVID_BENNY (@bennytootuff)",
+     "pos": "PF",
      "cap": false,
      "co": false
     }
@@ -2603,6 +2610,20 @@ window.PBL_DATA = {
    "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E5DB55081A638A2F0C8757930534AD4F-Png/150/150/AvatarHeadshot/Png/noFilter",
    "pos": "PF",
    "team": "BEASTCOAST",
+   "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "VIVID_BENNY (@bennytootuff)",
+   "rbx": "@bennytootuff",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/guilds/1570538028974215199/users/1349289664841777152/avatars/a_30f7f503ea3fd8dae5979c0aa69c28b0.gif?size=1024",
+   "pos": "PF",
+   "team": "United Elite",
    "role": "",
    "fa": false,
    "suspended": false,

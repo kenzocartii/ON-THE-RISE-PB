@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-01T21:28:47+00:00",
+ "updated": "2026-12-01T21:29:04+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -220,12 +220,13 @@ window.PBL_DATA = {
   {
    "name": "United Elite",
    "complete": false,
-   "size": 3,
+   "size": 4,
    "logo": "logos/01635b5dee08.png",
    "captain": "Teggy (@teggyrocks1374) \u00b7 SG",
    "players": [
     "Sae (@zxjustinchzx) \u00b7 SF",
-    "VIVID_BENNY (@bennytootuff) \u00b7 PF"
+    "VIVID_BENNY (@bennytootuff) \u00b7 PF",
+    "tojivictim3 (@bigbird_chicken) \u00b7 C"
    ],
    "points": 0,
    "qualified": false,
@@ -717,6 +718,12 @@ window.PBL_DATA = {
     {
      "name": "VIVID_BENNY (@bennytootuff)",
      "pos": "PF",
+     "cap": false,
+     "co": false
+    },
+    {
+     "name": "tojivictim3 (@bigbird_chicken)",
+     "pos": "C",
      "cap": false,
      "co": false
     }
@@ -2582,6 +2589,20 @@ window.PBL_DATA = {
    "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-22AC1156DA1B126371C6C45A054D531F-Png/150/150/AvatarHeadshot/Png/noFilter",
    "pos": "SG",
    "team": "Minnesota Huskies",
+   "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "tojivictim3 (@bigbird_chicken)",
+   "rbx": "@bigbird_chicken",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/938264330732986438/ee48e4ea0cf9475c715b66364f145377.png?size=1024",
+   "pos": "C",
+   "team": "United Elite",
    "role": "",
    "fa": false,
    "suspended": false,

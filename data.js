@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-01T07:10:21+00:00",
+ "updated": "2026-12-01T07:42:20+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -123,6 +123,17 @@ window.PBL_DATA = {
     "ChunkY (@Chunkythebigboiman) \u00b7 SF",
     "Sae (@zxjustinchzx) \u00b7 SF"
    ],
+   "points": 0,
+   "qualified": false,
+   "registered": false
+  },
+  {
+   "name": "Dynamic Elite",
+   "complete": false,
+   "size": 1,
+   "logo": "logos/c610d8e475e8.png",
+   "captain": "LutherJames (@Sxnhood) \u00b7 PF",
+   "players": [],
    "points": 0,
    "qualified": false,
    "registered": false
@@ -541,6 +552,20 @@ window.PBL_DATA = {
     }
    ]
   },
+  "Dynamic Elite": {
+   "logo": "logos/c610d8e475e8.png",
+   "points": 0,
+   "complete": false,
+   "qualified": false,
+   "players": [
+    {
+     "name": "LutherJames (@Sxnhood)",
+     "pos": "PF",
+     "cap": true,
+     "co": false
+    }
+   ]
+  },
   "Elevation": {
    "logo": "logos/824c0d888428.png",
    "points": 0,
@@ -792,6 +817,11 @@ window.PBL_DATA = {
    },
    {
     "team": "Drive Nation",
+    "points": 0,
+    "qualified": false
+   },
+   {
+    "team": "Dynamic Elite",
     "points": 0,
     "qualified": false
    },
@@ -1920,7 +1950,7 @@ window.PBL_DATA = {
    "name": "BippinInCali (@uufaailen)",
    "rbx": "@uufaailen",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1323088433874473063/4a6ea32373f2ece56513188465db75ef.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1323088433874473063/a17cf30b7b6a9d26d61a1f01812f1623.png?size=1024",
    "pos": "SF",
    "team": "336FN",
    "role": "",
@@ -2265,6 +2295,20 @@ window.PBL_DATA = {
    "build": "2-Way Scoring Combo Guard",
    "ovr": 99,
    "activity": 8
+  },
+  {
+   "name": "LutherJames (@Sxnhood)",
+   "rbx": "@Sxnhood",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/1092134178440613999/f20337274c49d6e147c6682e4d075e70.png?size=1024",
+   "pos": "PF",
+   "team": "Dynamic Elite",
+   "role": "C",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
   },
   {
    "name": "m",

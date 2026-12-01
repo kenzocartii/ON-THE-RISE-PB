@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-01T01:30:58+00:00",
+ "updated": "2026-12-01T03:06:44+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -1890,8 +1890,8 @@ window.PBL_DATA = {
   {
    "name": "2zmex",
    "rbx": "2zmex",
-   "rbx_id": 11095796613,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-73BAA9A14B979817F7DF87A4D256E0A5-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/embed/avatars/1.png",
    "pos": "PF",
    "team": "Minnesota Huskies",
    "role": "",
@@ -2002,8 +2002,8 @@ window.PBL_DATA = {
   {
    "name": "bulldawglover",
    "rbx": "bulldawglover",
-   "rbx_id": 5506518,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-9369B92960889E484D173AFF2ADCE2F2-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/89117792518832128/fb52f78bda0f5ffba2e88c7e7beabb3c.png?size=1024",
    "pos": "PF",
    "team": "TWEAKERS",
    "role": "",
@@ -2086,8 +2086,8 @@ window.PBL_DATA = {
   {
    "name": "drxvc",
    "rbx": "drxvc",
-   "rbx_id": 890362243,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-4F58A4E631DF1DD3A2EC0898D7DEEFB9-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/1477078289163227247/5b561c682190d05d79ded813b92f6183.png?size=1024",
    "pos": "PG",
    "team": "Minnesota Huskies",
    "role": "",
@@ -2114,8 +2114,8 @@ window.PBL_DATA = {
   {
    "name": "egoVoltic",
    "rbx": "egoVoltic",
-   "rbx_id": 446503640,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-7CB503960DC02A12C783305D42DD8A7E-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/725442060005539900/3cb99636916b904f90f776db48a7c2e8.png?size=1024",
    "pos": "C",
    "team": "Team Ego",
    "role": "C",
@@ -2142,8 +2142,8 @@ window.PBL_DATA = {
   {
    "name": "fhwz",
    "rbx": "fhwz",
-   "rbx_id": 417697080,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-14C4711229EE9E833B3B27C93CBA1379-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/1233852344802738347/3133b3639c2430ebc7ed088aebbf8f0d.png?size=1024",
    "pos": "PF",
    "team": "336FN",
    "role": "",
@@ -2268,8 +2268,8 @@ window.PBL_DATA = {
   {
    "name": "JustOneIsaiah",
    "rbx": "JustOneIsaiah",
-   "rbx_id": 1650150670,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-C83AFCD9CC8434E29520A7C6F04B2A44-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/792103211770052648/f41ddf0c66faf996a216b6d69e30a1bd.png?size=1024",
    "pos": "SF",
    "team": "BallHog Elite",
    "role": "",
@@ -2282,8 +2282,8 @@ window.PBL_DATA = {
   {
    "name": "kenzocartii",
    "rbx": "kenzocartii",
-   "rbx_id": 70087751,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-B7F1C566743BEA387212C3A80725E361-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/247125560592039936/a_2383e3ae22705f13b7d79c8dd5ea3447.gif?size=1024",
    "pos": "PG",
    "team": "BEASTCOAST",
    "role": "C",
@@ -2366,8 +2366,8 @@ window.PBL_DATA = {
   {
    "name": "MDG_CLIPZ",
    "rbx": "MDG_CLIPZ",
-   "rbx_id": 8127998206,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-19F6EB627A565DF5ABC0B82925B2C760-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/1274171366106468353/0f95dd458f0b14a630beb0e416b291af.png?size=1024",
    "pos": "PG",
    "team": "VANTA ELITE",
    "role": "",
@@ -2492,8 +2492,8 @@ window.PBL_DATA = {
   {
    "name": "Shxfty",
    "rbx": "Shxfty",
-   "rbx_id": 66293113,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-F91DAFE4D516EB9F7203B0F9B5E12375-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/1460780219110785119/31c622d9b7e16684d81aa7e9c15e2353.png?size=1024",
    "pos": "PG",
    "team": "Arctic Wolves",
    "role": "C",
@@ -2590,8 +2590,8 @@ window.PBL_DATA = {
   {
    "name": "Splashman2konYT",
    "rbx": "Splashman2konYT",
-   "rbx_id": 2265224855,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-898A900BA75B07FA2D0C66C75E2A843C-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/773348053532278784/9472cbd58611327e0f6c7e71b9f54344.png?size=1024",
    "pos": "C",
    "team": "DemBoyz Elite",
    "role": "C",
@@ -2660,8 +2660,8 @@ window.PBL_DATA = {
   {
    "name": "Tiq",
    "rbx": "Tiq",
-   "rbx_id": 5286538,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-22AC1156DA1B126371C6C45A054D531F-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/1460125518761431213/6c5996770c985bcd6e5b68131ff2ba04.png?size=1024",
    "pos": "SG",
    "team": "Minnesota Huskies",
    "role": "",
@@ -2688,8 +2688,8 @@ window.PBL_DATA = {
   {
    "name": "vBudder",
    "rbx": "vBudder",
-   "rbx_id": 939990888,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E5DB55081A638A2F0C8757930534AD4F-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/269595479413751811/a489d8caccc0b416b88116c1ce6a2460.png?size=1024",
    "pos": "PF",
    "team": "BEASTCOAST",
    "role": "",
@@ -2716,8 +2716,8 @@ window.PBL_DATA = {
   {
    "name": "wazzabi",
    "rbx": "wazzabi",
-   "rbx_id": 965664,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-C3C5D38ABDD4B075B3508527F832A1D3-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/961492330064527411/4375aa5d0c1ea8d54941024cb433edc1.png?size=1024",
    "pos": "PG",
    "team": "336FN",
    "role": "",
@@ -2744,8 +2744,8 @@ window.PBL_DATA = {
   {
    "name": "WFRezkin3K",
    "rbx": "WFRezkin3K",
-   "rbx_id": 8622420125,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-9556129AD246036A743CB535AD9DCC51-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/759116360298528818/9b7d8e66d3d0b56cb1ae00f5d1a7abfb.png?size=1024",
    "pos": "SF",
    "team": "BallHog Elite",
    "role": "",
@@ -3026,8 +3026,9 @@ window.PBL_DATA = {
     "title": "\ud83d\udcc5 Scheduling and match day",
     "items": [
      "When your match is posted, captains and co-captains get a DM (game times and reminders too), and both captains are pinged in #scheduling.",
-     "Captains agree a game time with `/gametime` (or `/confirmtime`); the other captain confirms in DMs. You get **24 hours** in group stages under 16 teams, **12 hours** per game in the main draw, and 48 hours otherwise. Group stages under 16 teams and the main draw are played inside **3 days**.",
-     "No time agreed? **The bot picks one and staff confirm it** (evenings from 8 PM ET, every 30 minutes), spread out so games don't start at the same time. It can still be moved, but **both captains must confirm** the new time.",
+     "Captains agree a game time with `/gametime` (or `/confirmtime`); the other captain confirms in DMs.",
+     "**Stage length:** the group stage lasts one day per team in your group (groups of 4 = **4 days**, groups of 5 = **5 days**). The main draw lasts **5 days**.",
+     "**Preset times:** every game gets a preset time when it opens, in the evening from 8 PM ET (every 30 minutes, spread out so games don't start together). Group stage presets are on the last days of the stage, so the early days are for you to set your own times. A preset is never within 6 hours. Captains can move it with `/gametime`, but **both captains must confirm** the new time.",
      "Once a game time passes, it can't be changed. No-show rules apply.",
      "Be in your team voice channel **10 minutes** before game time. The higher seed hosts the private server and shares the code with the other captain only.",
      "**No-shows:** fewer than 5 players ready **15 minutes** after the set time is a forfeit. Two forfeits in one tournament and your team is removed.",
@@ -3138,21 +3139,8 @@ window.PBL_DATA = {
  },
  "pickups": {
   "size": 10,
-  "queue": 2,
-  "queue_list": [
-   {
-    "player": "WFRezkin3K",
-    "pos": "SF",
-    "rr": "placements 0/3",
-    "rank": "Unranked"
-   },
-   {
-    "player": "egoVoltic",
-    "pos": "C",
-    "rr": "placements 0/3",
-    "rank": "Unranked"
-   }
-  ],
+  "queue": 0,
+  "queue_list": [],
   "ranks": [
    [
     "Iron",

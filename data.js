@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-01T21:29:04+00:00",
+ "updated": "2026-12-01T21:30:03+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -175,7 +175,7 @@ window.PBL_DATA = {
    ],
    "points": 0,
    "qualified": false,
-   "registered": true
+   "registered": false
   },
   {
    "name": "Reapas",
@@ -230,7 +230,7 @@ window.PBL_DATA = {
    ],
    "points": 0,
    "qualified": false,
-   "registered": false
+   "registered": true
   },
   {
    "name": "VANTA ELITE",
@@ -878,7 +878,7 @@ window.PBL_DATA = {
   "entrants": [
    "336FN",
    "DemBoyz Elite",
-   "Nightrydas Elite",
+   "United Elite",
    "BEASTCOAST",
    "BallHog Elite"
   ]
@@ -962,7 +962,7 @@ window.PBL_DATA = {
       "qualified": true
      },
      {
-      "team": "Nightrydas Elite",
+      "team": "United Elite",
       "w": 0,
       "l": 2,
       "pd": -100,
@@ -1213,7 +1213,7 @@ window.PBL_DATA = {
      {
       "id": 5,
       "round": 2,
-      "a": "Nightrydas Elite",
+      "a": "United Elite",
       "b": "BallHog Elite",
       "winner": "BallHog Elite",
       "score": "FF",
@@ -1222,7 +1222,7 @@ window.PBL_DATA = {
      {
       "id": 6,
       "round": 3,
-      "a": "Nightrydas Elite",
+      "a": "United Elite",
       "b": "BEASTCOAST",
       "winner": "BEASTCOAST",
       "score": "FF",
@@ -1238,7 +1238,7 @@ window.PBL_DATA = {
     "id": 13,
     "label": "Winners R1",
     "a": "336FN",
-    "b": "Nightrydas Elite",
+    "b": "United Elite",
     "winner": null,
     "score": null,
     "box": [],
@@ -1311,18 +1311,22 @@ window.PBL_DATA = {
  "champion": null,
  "draw": {
   "seeds": [
-   "Nightrydas Elite",
+   "United Elite",
    "DemBoyz Elite"
   ],
   "pd": {
+   "United Elite": -100,
    "BallHog Elite": 27,
    "336FN": 100,
    "BEASTCOAST": 73,
    "DemBoyz Elite": 0,
-   "Nightrydas Elite": -100,
    "Removed team": -100
   },
   "rec": {
+   "United Elite": [
+    0,
+    2
+   ],
    "BallHog Elite": [
     1,
     1
@@ -1339,18 +1343,28 @@ window.PBL_DATA = {
     1,
     1
    ],
-   "Nightrydas Elite": [
-    0,
-    2
-   ],
    "Removed team": [
     0,
     2
    ]
   }
  },
- "bracket_img": "bracket.png?v=b7126d8092",
- "games": [],
+ "bracket_img": "bracket.png?v=4c568ff073",
+ "games": [
+  {
+   "id": 13,
+   "head": "MAIN DRAW \u00b7 WINNERS R1 \u00b7 GAME M13",
+   "a": "336FN",
+   "b": "United Elite",
+   "time": "2026-12-02T03:30:00+00:00",
+   "stream": null,
+   "link": null,
+   "host": null,
+   "tracked": false,
+   "on_air": false,
+   "arena": null
+  }
+ ],
  "stats": {
   "tournament_name": "OTR: TURKEY TAKEOVER",
   "tournament": [
@@ -2867,9 +2881,9 @@ window.PBL_DATA = {
     "head": "MAIN DRAW \u00b7 WINNERS R1 \u00b7 GAME M13",
     "label": "Winners R1",
     "a": "336FN",
-    "b": "Nightrydas Elite",
-    "time": null,
-    "deadline": "2026-12-02T05:24:30+00:00",
+    "b": "United Elite",
+    "time": "2026-12-02T03:30:00+00:00",
+    "deadline": "2026-12-02T09:29:50+00:00",
     "stream": null,
     "link": null,
     "tracked": false,

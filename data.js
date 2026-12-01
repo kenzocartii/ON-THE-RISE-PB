@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-01T05:24:45+00:00",
+ "updated": "2026-12-01T05:26:06+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -169,14 +169,13 @@ window.PBL_DATA = {
   },
   {
    "name": "Nightrydas Elite",
-   "complete": true,
-   "size": 5,
+   "complete": false,
+   "size": 4,
    "logo": "logos/6a737592ee66.png",
    "captain": "slinger (@bigdr_p) \u00b7 PG",
    "players": [
     "Pete Maravich (@zendayalover756) \u00b7 PF",
     "Dougatron (@TheSkullMaster88) \u00b7 SG",
-    "CJ0 (@PH2NTOMCJ) \u00b7 SF",
     "ace (@acetweakin) \u00b7 SF"
    ],
    "points": 0,
@@ -618,7 +617,7 @@ window.PBL_DATA = {
   "Nightrydas Elite": {
    "logo": "logos/6a737592ee66.png",
    "points": 0,
-   "complete": true,
+   "complete": false,
    "qualified": false,
    "players": [
     {
@@ -636,12 +635,6 @@ window.PBL_DATA = {
     {
      "name": "Dougatron (@TheSkullMaster88)",
      "pos": "SG",
-     "cap": false,
-     "co": false
-    },
-    {
-     "name": "CJ0 (@PH2NTOMCJ)",
-     "pos": "SF",
      "cap": false,
      "co": false
     },
@@ -2007,20 +2000,6 @@ window.PBL_DATA = {
    "img": "https://cdn.discordapp.com/avatars/1360063893703233719/14fb859d63d48a3d6eb05638fae848ca.png?size=1024",
    "pos": "SF",
    "team": "Drive Nation",
-   "role": "",
-   "fa": false,
-   "suspended": false,
-   "build": null,
-   "ovr": null,
-   "activity": null
-  },
-  {
-   "name": "CJ0 (@PH2NTOMCJ)",
-   "rbx": "@PH2NTOMCJ",
-   "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/320388869977538562/347cbe3d54791def54eb44bd1a3e8297.png?size=1024",
-   "pos": "SF",
-   "team": "Nightrydas Elite",
    "role": "",
    "fa": false,
    "suspended": false,

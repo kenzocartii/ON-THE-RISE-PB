@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-11-30T14:00:06+00:00",
+ "updated": "2026-12-01T00:27:16+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -112,6 +112,17 @@ window.PBL_DATA = {
    "points": 0,
    "qualified": false,
    "registered": true
+  },
+  {
+   "name": "Drive Nation",
+   "complete": false,
+   "size": 1,
+   "logo": "logos/0260e54b2f8c.png",
+   "captain": "shmegma (@megamav123123) \u00b7 PG",
+   "players": [],
+   "points": 0,
+   "qualified": false,
+   "registered": false
   },
   {
    "name": "Elevation",
@@ -503,6 +514,20 @@ window.PBL_DATA = {
     }
    ]
   },
+  "Drive Nation": {
+   "logo": "logos/0260e54b2f8c.png",
+   "points": 0,
+   "complete": false,
+   "qualified": false,
+   "players": [
+    {
+     "name": "shmegma (@megamav123123)",
+     "pos": "PG",
+     "cap": true,
+     "co": false
+    }
+   ]
+  },
   "Elevation": {
    "logo": "logos/824c0d888428.png",
    "points": 0,
@@ -761,6 +786,11 @@ window.PBL_DATA = {
    },
    {
     "team": "DemBoyz Elite",
+    "points": 0,
+    "qualified": false
+   },
+   {
+    "team": "Drive Nation",
     "points": 0,
     "qualified": false
    },
@@ -2084,7 +2114,7 @@ window.PBL_DATA = {
    "name": "fhwz",
    "rbx": "fhwz",
    "rbx_id": 417697080,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2369FF83F13F03F472B7DCC191E9A90C-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-14C4711229EE9E833B3B27C93CBA1379-Png/150/150/AvatarHeadshot/Png/noFilter",
    "pos": "PF",
    "team": "336FN",
    "role": "",
@@ -2378,7 +2408,7 @@ window.PBL_DATA = {
    "name": "rory (@comxfi)",
    "rbx": "@comxfi",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/823061979266285588/fb5a108081ae5e99f855795ef1450a34.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/823061979266285588/a1855354a99e1397db483b3dfc6a61a2.png?size=1024",
    "pos": "SG",
    "team": "Arctic Wolves",
    "role": "",
@@ -2410,6 +2440,20 @@ window.PBL_DATA = {
    "pos": "SG",
    "team": "BEASTCOAST",
    "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "shmegma (@megamav123123)",
+   "rbx": "@megamav123123",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/909186885493071883/81d3e163e0d5978d0563bf900c2d94c9.png?size=1024",
+   "pos": "PG",
+   "team": "Drive Nation",
+   "role": "C",
    "fa": false,
    "suspended": false,
    "build": null,

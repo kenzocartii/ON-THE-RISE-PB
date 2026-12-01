@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-01T00:29:27+00:00",
+ "updated": "2026-12-01T00:29:38+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -116,10 +116,12 @@ window.PBL_DATA = {
   {
    "name": "Drive Nation",
    "complete": false,
-   "size": 1,
+   "size": 2,
    "logo": "logos/0260e54b2f8c.png",
    "captain": "shmegma (@megamav123123) \u00b7 PG",
-   "players": [],
+   "players": [
+    "ChunkY (@Chunkythebigboiman) \u00b7 SF"
+   ],
    "points": 0,
    "qualified": false,
    "registered": false
@@ -524,6 +526,12 @@ window.PBL_DATA = {
      "name": "shmegma (@megamav123123)",
      "pos": "PG",
      "cap": true,
+     "co": false
+    },
+    {
+     "name": "ChunkY (@Chunkythebigboiman)",
+     "pos": "SF",
+     "cap": false,
      "co": false
     }
    ]
@@ -2005,6 +2013,20 @@ window.PBL_DATA = {
    "img": "https://cdn.discordapp.com/avatars/1007666677544128594/ee686f89d638bfc1222cddf9b8d39ae9.png?size=1024",
    "pos": "PF",
    "team": "336FN",
+   "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "ChunkY (@Chunkythebigboiman)",
+   "rbx": "@Chunkythebigboiman",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/1360063893703233719/14fb859d63d48a3d6eb05638fae848ca.png?size=1024",
+   "pos": "SF",
+   "team": "Drive Nation",
    "role": "",
    "fa": false,
    "suspended": false,

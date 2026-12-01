@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-01T05:26:06+00:00",
+ "updated": "2026-12-01T07:10:21+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -185,13 +185,12 @@ window.PBL_DATA = {
   {
    "name": "Reapas",
    "complete": false,
-   "size": 4,
+   "size": 3,
    "logo": "logos/ff5187ab624b.jpg",
    "captain": "j_shbrady (@JoshBradyIV) \u00b7 C",
    "players": [
     "bbcbuffet (@rf_hz) \u00b7 SF",
-    "TheGreatestMosser (@3DJohnson) \u00b7 SF",
-    "NIZLE (@Jioquick) \u00b7 SG"
+    "TheGreatestMosser (@3DJohnson) \u00b7 SF"
    ],
    "points": 0,
    "qualified": false,
@@ -667,12 +666,6 @@ window.PBL_DATA = {
     {
      "name": "TheGreatestMosser (@3DJohnson)",
      "pos": "SF",
-     "cap": false,
-     "co": false
-    },
-    {
-     "name": "NIZLE (@Jioquick)",
-     "pos": "SG",
      "cap": false,
      "co": false
     }
@@ -2337,20 +2330,6 @@ window.PBL_DATA = {
    "pos": "SF",
    "team": "VANTA ELITE",
    "role": "C",
-   "fa": false,
-   "suspended": false,
-   "build": null,
-   "ovr": null,
-   "activity": null
-  },
-  {
-   "name": "NIZLE (@Jioquick)",
-   "rbx": "@Jioquick",
-   "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1562874379925200947/4c15884a5b74b7a2772fe6f30c7391c5.png?size=1024",
-   "pos": "SG",
-   "team": "Reapas",
-   "role": "",
    "fa": false,
    "suspended": false,
    "build": null,

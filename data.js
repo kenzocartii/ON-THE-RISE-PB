@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-01T22:19:53+00:00",
+ "updated": "2026-12-01T22:50:00+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -2546,7 +2546,7 @@ window.PBL_DATA = {
    "name": "spiduh (@ontuzo)",
    "rbx": "@ontuzo",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/906184988423245874/0a5168e19b81eeeedd3aa968808ae0d7.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/906184988423245874/c5dbd954aafecf7a5e5514553c2a12a0.png?size=1024",
    "pos": "SG",
    "team": "336FN",
    "role": "",
@@ -3150,15 +3150,8 @@ window.PBL_DATA = {
  },
  "pickups": {
   "size": 10,
-  "queue": 1,
-  "queue_list": [
-   {
-    "player": "731Phantomz (@kdout12)",
-    "pos": "SG",
-    "rr": "placements 0/3",
-    "rank": "Unranked"
-   }
-  ],
+  "queue": 0,
+  "queue_list": [],
   "ranks": [
    [
     "Iron",

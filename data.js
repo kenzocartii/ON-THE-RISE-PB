@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-01T15:13:23+00:00",
+ "updated": "2026-12-01T21:02:35+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -228,6 +228,17 @@ window.PBL_DATA = {
    "players": [
     "bulldawglover \u00b7 PF"
    ],
+   "points": 0,
+   "qualified": false,
+   "registered": false
+  },
+  {
+   "name": "United Elite",
+   "complete": false,
+   "size": 1,
+   "logo": "logos/01635b5dee08.png",
+   "captain": "Teggy (@teggyrocks1374) \u00b7 SG",
+   "players": [],
    "points": 0,
    "qualified": false,
    "registered": false
@@ -729,6 +740,20 @@ window.PBL_DATA = {
     }
    ]
   },
+  "United Elite": {
+   "logo": "logos/01635b5dee08.png",
+   "points": 0,
+   "complete": false,
+   "qualified": false,
+   "players": [
+    {
+     "name": "Teggy (@teggyrocks1374)",
+     "pos": "SG",
+     "cap": true,
+     "co": false
+    }
+   ]
+  },
   "VANTA ELITE": {
    "logo": "logos/8ebeadcf56c2.png",
    "points": 0,
@@ -850,6 +875,11 @@ window.PBL_DATA = {
    },
    {
     "team": "TWEAKERS",
+    "points": 0,
+    "qualified": false
+   },
+   {
+    "team": "United Elite",
     "points": 0,
     "qualified": false
    },
@@ -2576,6 +2606,20 @@ window.PBL_DATA = {
    "img": "https://cdn.discordapp.com/avatars/1004891541694849154/87bee124737e8e129c10a5da4a4c0bbe.png?size=1024",
    "pos": "C",
    "team": "Elevation",
+   "role": "C",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "Teggy (@teggyrocks1374)",
+   "rbx": "@teggyrocks1374",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/992989981918371891/14451f43ad422a1832e0afd91021fbf6.png?size=1024",
+   "pos": "SG",
+   "team": "United Elite",
    "role": "C",
    "fa": false,
    "suspended": false,

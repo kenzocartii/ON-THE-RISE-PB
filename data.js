@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-01T22:08:27+00:00",
+ "updated": "2026-12-01T22:19:53+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -87,7 +87,7 @@ window.PBL_DATA = {
    "complete": false,
    "size": 1,
    "logo": "logos/740a4fdde84f.png",
-   "captain": "731Phantomz (@kdout12) \u00b7 SF",
+   "captain": "731Phantomz (@kdout12) \u00b7 SG",
    "players": [],
    "points": 0,
    "qualified": false,
@@ -474,7 +474,7 @@ window.PBL_DATA = {
    "players": [
     {
      "name": "731Phantomz (@kdout12)",
-     "pos": "SF",
+     "pos": "SG",
      "cap": true,
      "co": false
     }
@@ -1931,7 +1931,7 @@ window.PBL_DATA = {
    "rbx": "@kdout12",
    "rbx_id": null,
    "img": "https://cdn.discordapp.com/avatars/1535688013219233875/2110de7067523c1a78575da734d10b1f.png?size=1024",
-   "pos": "SF",
+   "pos": "SG",
    "team": "DEATH SQUAD",
    "role": "C",
    "fa": false,
@@ -3150,8 +3150,15 @@ window.PBL_DATA = {
  },
  "pickups": {
   "size": 10,
-  "queue": 0,
-  "queue_list": [],
+  "queue": 1,
+  "queue_list": [
+   {
+    "player": "731Phantomz (@kdout12)",
+    "pos": "SG",
+    "rr": "placements 0/3",
+    "rank": "Unranked"
+   }
+  ],
   "ranks": [
    [
     "Iron",
@@ -3238,6 +3245,20 @@ window.PBL_DATA = {
     "player": "egoVoltic",
     "pos": "C",
     "avatar": "https://cdn.discordapp.com/avatars/725442060005539900/3cb99636916b904f90f776db48a7c2e8.png?size=1024",
+    "rr": 900,
+    "placed": false,
+    "games": 0,
+    "streak": 0,
+    "rank": "Gold",
+    "div": 1,
+    "inside": 0,
+    "w": 0,
+    "l": 0
+   },
+   {
+    "player": "731Phantomz (@kdout12)",
+    "pos": "SG",
+    "avatar": "https://cdn.discordapp.com/avatars/1535688013219233875/2110de7067523c1a78575da734d10b1f.png?size=1024",
     "rr": 900,
     "placed": false,
     "games": 0,

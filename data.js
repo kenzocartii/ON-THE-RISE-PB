@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-01T21:30:03+00:00",
+ "updated": "2026-12-01T22:08:27+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -78,6 +78,17 @@ window.PBL_DATA = {
    "players": [
     "Ayy3 (@elvis7788) \u00b7 PF"
    ],
+   "points": 0,
+   "qualified": false,
+   "registered": false
+  },
+  {
+   "name": "DEATH SQUAD",
+   "complete": false,
+   "size": 1,
+   "logo": "logos/740a4fdde84f.png",
+   "captain": "731Phantomz (@kdout12) \u00b7 SF",
+   "players": [],
    "points": 0,
    "qualified": false,
    "registered": false
@@ -455,6 +466,20 @@ window.PBL_DATA = {
     }
    ]
   },
+  "DEATH SQUAD": {
+   "logo": "logos/740a4fdde84f.png",
+   "points": 0,
+   "complete": false,
+   "qualified": false,
+   "players": [
+    {
+     "name": "731Phantomz (@kdout12)",
+     "pos": "SF",
+     "cap": true,
+     "co": false
+    }
+   ]
+  },
   "DemBoyz Elite": {
    "logo": "logos/19583417ae15.png",
    "points": 0,
@@ -795,6 +820,11 @@ window.PBL_DATA = {
    },
    {
     "team": "DEADEND",
+    "points": 0,
+    "qualified": false
+   },
+   {
+    "team": "DEATH SQUAD",
     "points": 0,
     "qualified": false
    },
@@ -1890,6 +1920,20 @@ window.PBL_DATA = {
    "pos": "PF",
    "team": "Minnesota Huskies",
    "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "731Phantomz (@kdout12)",
+   "rbx": "@kdout12",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/1535688013219233875/2110de7067523c1a78575da734d10b1f.png?size=1024",
+   "pos": "SF",
+   "team": "DEATH SQUAD",
+   "role": "C",
    "fa": false,
    "suspended": false,
    "build": null,

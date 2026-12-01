@@ -1665,7 +1665,8 @@ async def post_game_final(guild: discord.Guild, s: dict, ev: dict, m: dict, edit
         mem = guild.get_member(int(k)) if str(k).isdigit() else None
         return mem.display_name if mem else str(k)
     tz = s.get("tourney") or {}
-    e = brand_embed(game_synopsis(s, ev, m, pname),
+    _te = tourney_emoji(s)
+    e = brand_embed((f"{_te}**{tz.get('name', '')}**\n" if _te else "") + game_synopsis(s, ev, m, pname),
                     f"FINAL · {stage_heading(match_heading(ev, m), m['id']).title()}", GOOD)
     e.set_author(name=f"{LEAGUE_NAME}: {tz.get('name', 'Tournament')}")
     _se = sched(s)["matches"].get(str(m["id"]), {})
@@ -1859,7 +1860,9 @@ async def post_game_analysis(guild: discord.Guild, s: dict, ev: dict, m: dict):
     text = game_analysis_text(s, ev, m, pname)
     if not text:
         return
-    e = brand_embed(text, f"🧠 Game analysis · {team_name(s, m['a'])} vs {team_name(s, m['b'])}", INFO)
+    te_ = tourney_emoji(s)
+    e = brand_embed((f"{te_}**{(s.get('tourney') or {}).get('name', '')}**\n\n" if te_ else "") + text,
+                    f"🧠 Game analysis · {team_name(s, m['a'])} vs {team_name(s, m['b'])}", INFO)
     e.set_author(name=stage_heading(match_heading(ev, m), m["id"]).title())
     e.set_footer(text="Written automatically from the box score · full stats on the website")
     try:
@@ -3349,6 +3352,7 @@ async def tournamentlogo(interaction: discord.Interaction, logo: discord.Attachm
     tz = guild_signups(data, interaction.guild.id)["tourney"]
     tz["logo"] = logo_name
     save_data(data)
+    asyncio.create_task(sync_tourney_emoji(interaction.guild))  # its logo emoji follows the new logo
     schedule_publish(interaction.guild)
     await interaction.followup.send(f"Updated the logo for **{tz['name']}**.", file=logo_file(tz), ephemeral=True)
 
@@ -9948,7 +9952,8 @@ async def drop_game_announcement(guild: discord.Guild, e_: dict):
 
 def announcement_text(s: dict, mid: str, e_: dict) -> str:
     when = datetime.fromisoformat(e_["time"])
-    text = (f"### {stage_heading(e_.get('label', ''), mid)}\n**{team_name(s, e_['a'])}** vs **{team_name(s, e_['b'])}**\n"
+    text = (f"### {tourney_emoji(s)}{stage_heading(e_.get('label', ''), mid)}\n"
+            f"**{team_emoji(s, e_['a'])}{team_name(s, e_['a'])}** vs **{team_emoji(s, e_['b'])}{team_name(s, e_['b'])}**\n"
             f"{ts(when)} ({ts(when, 'R')})")
     if e_.get("stream"):
         text += (f"\n📺 Streamed by **{e_.get('stream_name') or 'a streamer'}** (<@{e_['stream']}>)"
@@ -10191,7 +10196,7 @@ def pickem_embed(s: dict, mid: str, e_: dict, pk: dict) -> discord.Embed:
         body = f"Who wins? Tap a button. You can change your pick until tip-off: {when}."
         color = GOLD
     pct = lambda n: f"{round(100 * n / tot)}%" if tot else "0%"
-    e = brand_embed(f"### {head}\n## {a_name} vs {b_name}\n{body}\n\n"
+    e = brand_embed(f"### {tourney_emoji(s)}{head}\n## {team_emoji(s, e_['a'])}{a_name} vs {team_emoji(s, e_['b'])}{b_name}\n{body}\n\n"
                     f"**{a_name}:** {na} pick(s) · {pct(na)}\n**{b_name}:** {nb} pick(s) · {pct(nb)}",
                     "Pick'em", color)
     e.set_image(url="attachment://lineups.png")
@@ -16830,6 +16835,89 @@ def team_emoji(s: dict, tid) -> str:
     return f"<:{e[1]}:{e[0]}> " if e and t.get("emoji_ok", True) else ""  # new ones wait for a Commissioner's OK
 
 
+def tourney_emoji(s: dict, tz: dict | None = None) -> str:
+    """The tournament's logo emoji followed by a space, or "" (none yet, or waiting for a Commissioner's OK)."""
+    tz = tz if tz is not None else (s.get("tourney") or {})
+    e = tz.get("emoji")
+    return f"<:{e[1]}:{e[0]}> " if e and tz.get("emoji_ok", True) else ""
+
+
+async def sync_tourney_emoji(guild: discord.Guild) -> list:
+    """A logo emoji for the current tournament and the next one (when they have a logo). Old tournaments' emojis
+    are deleted to free the slot. New ones go to Commissioner+ to confirm, like team emojis."""
+    data = load_data()
+    s = guild_signups(data, guild.id)
+    live, new_imgs, changed = set(), [], False
+    for key in ("tourney", "upcoming"):
+        tz = s.get(key)
+        if not tz:
+            continue
+        e = tz.get("emoji")
+        have = guild.get_emoji(int(e[0])) if e else None
+        if have and tz.get("emoji_logo") == tz.get("logo") and tz.get("emoji_v") == EMOJI_STYLE:
+            live.add(have.id)
+            continue
+        if have:  # the logo changed: replace it
+            try:
+                await have.delete(reason="Tournament logo changed")
+            except discord.HTTPException:
+                pass
+        if tz.get("emoji_logo") and tz.get("emoji_logo") != tz.get("logo"):
+            tz.pop("emoji_nocut", None)
+            tz.pop("emoji_denied", None)
+        if tz.get("emoji_denied"):
+            continue
+        tz["emoji"] = tz["emoji_logo"] = None
+        changed = True
+        path = LOGO_DIR / tz["logo"] if tz.get("logo") else None
+        if not path or not path.exists():
+            continue
+        if len([x for x in guild.emojis if not x.animated]) >= guild.emoji_limit:
+            print(f"[tournament emoji] no free emoji slots for {tz.get('name')}")
+            continue
+        img = await asyncio.to_thread(_emoji_png, path, not tz.get("emoji_nocut"))
+        if not img:
+            continue
+        nm = ("otr_" + re.sub(r"[^A-Za-z0-9_]", "", tz.get("name", "tournament").replace(" ", "_")))[:32]
+        if len(nm) < 5:
+            nm = "otr_tournament"
+        try:
+            em = await guild.create_custom_emoji(name=nm, image=img, reason=f"Logo for {tz.get('name')}")
+        except Exception as ex:  # noqa: BLE001
+            if rate_limit_wait(ex) is not None or isinstance(ex, discord.HTTPException):
+                print(f"[tournament emoji] {tz.get('name')}: {ex}")
+                continue
+            raise
+        tz["emoji"], tz["emoji_logo"], tz["emoji_v"], tz["emoji_ok"] = [em.id, em.name], tz.get("logo"), EMOJI_STYLE, False
+        live.add(em.id)
+        new_imgs.append((key, tz.get("name", "Tournament"), img))
+    for old in set(s.get("tourney_emoji_ids", [])) - live:  # tournaments that are over
+        em = guild.get_emoji(int(old))
+        if em:
+            try:
+                await em.delete(reason="Tournament is over")
+            except discord.HTTPException:
+                pass
+    if changed or set(s.get("tourney_emoji_ids", [])) != live:
+        d2 = load_data()  # merge into fresh data
+        s2 = guild_signups(d2, guild.id)
+        for key in ("tourney", "upcoming"):
+            if s.get(key) and s2.get(key) and s2[key].get("name") == s[key].get("name"):
+                for f_ in ("emoji", "emoji_logo", "emoji_v", "emoji_ok", "emoji_nocut", "emoji_denied"):
+                    if f_ in s[key]:
+                        s2[key][f_] = s[key][f_]
+                    else:
+                        s2[key].pop(f_, None)
+        s2["tourney_emoji_ids"] = sorted(live)
+        save_data(d2)
+    if new_imgs:
+        try:
+            await send_emoji_preview(guild, new_imgs)
+        except Exception as ex:
+            print(f"[emoji preview] {ex}")
+    return new_imgs
+
+
 def emoji_by_team_name(s: dict) -> dict:
     return {t["name"]: team_emoji(s, k) for k, t in s["teams"].items()}
 
@@ -17040,7 +17128,11 @@ async def sync_team_emojis(guild: discord.Guild) -> int:
                 await send_emoji_preview(guild, new_imgs)  # Commissioner+ check the cut-outs
             except Exception as ex:
                 print(f"[emoji preview] {ex}")
-        return made
+    try:
+        await sync_tourney_emoji(guild)  # the tournament's logo emoji too
+    except Exception as ex:
+        print(f"[tournament emoji] {ex}")
+    return made
 
 
 def emoji_preview_png(items: list) -> bytes:
@@ -17113,6 +17205,24 @@ async def emoji_preview_buttons(interaction: discord.Interaction):
         return await interaction.response.send_message("Only the Commissioner or an admin can do that.", ephemeral=True)
     data = load_data()
     s = guild_signups(data, gid)
+    if len(parts) > 3 and parts[3] in ("tourney", "upcoming"):  # a tournament's logo emoji
+        tz = s.get(parts[3])
+        if not tz:
+            return await interaction.response.edit_message(content="That tournament is gone.", view=None)
+        if action == "no":
+            if not tz.get("emoji_nocut"):
+                tz["emoji_nocut"], tz["emoji_v"] = True, None
+                note = " Remaking it from the original logo (background kept) for you to check."
+            else:
+                tz["emoji_denied"], note = True, " The tournament shows without a logo emoji."
+            save_data(data)
+            await interaction.response.edit_message(content=f"✖ Denied by {member.display_name}.{note}", view=None)
+            if tz.get("emoji_nocut") and not tz.get("emoji_denied"):
+                asyncio.create_task(sync_tourney_emoji(guild))
+            return
+        tz["emoji_ok"] = True
+        save_data(data)
+        return await interaction.response.edit_message(content=f"✅ Confirmed by {member.display_name}.", view=None)
     if len(parts) > 3 and parts[3] in s["teams"]:
         keys = [parts[3]]  # this one team
     else:
@@ -17158,8 +17268,9 @@ async def teamemojis(interaction: discord.Interaction):
     perms = guild.me.guild_permissions
     can = getattr(perms, "manage_expressions", False) or getattr(perms, "manage_emojis", False) or perms.administrator
     data = load_data()
-    for t in guild_signups(data, guild.id)["teams"].values():  # start over: background removal for every team
-        t.pop("emoji_nocut", None)
+    s_ = guild_signups(data, guild.id)
+    for t in list(s_["teams"].values()) + [x for x in (s_.get("tourney"), s_.get("upcoming")) if x]:
+        t.pop("emoji_nocut", None)  # start over: background removal for every team and the tournament
         t.pop("emoji_denied", None)
         t["emoji_v"] = None
     save_data(data)
@@ -17537,8 +17648,9 @@ def power_rankings_embeds(guild: discord.Guild, s: dict, ev: dict, stage: str,
     played = len(games)
     stage_txt = {"qual": "the " + ("group stage" if ev.get("groups") else "Swiss stage" if ev.get("swiss") else "qualifier"),
                  "final": "the tournament", "now": "the latest results"}[stage]
-    recap.append(f"{played} games into {stage_txt} of **{tname}**." if stage == "now" else
-                 f"**{stage_txt[0].upper() + stage_txt[1:]}** of **{tname}** is done: {played} games played.")
+    te_ = tourney_emoji(s)
+    recap.append(f"{played} games into {stage_txt} of {te_}**{tname}**." if stage == "now" else
+                 f"**{stage_txt[0].upper() + stage_txt[1:]}** of {te_}**{tname}** is done: {played} games played.")
     if final and (ev.get("main") or {}).get("champion"):
         recap.append(f"🏆 **{nm(ev['main']['champion'])}** are the champions.")
     ups = []

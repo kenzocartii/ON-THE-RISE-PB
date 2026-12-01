@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-01T07:42:20+00:00",
+ "updated": "2026-12-01T15:13:23+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -24,11 +24,10 @@ window.PBL_DATA = {
   {
    "name": "Arctic Wolves",
    "complete": false,
-   "size": 4,
+   "size": 3,
    "logo": "logos/314d2a06ad77.jpg",
    "captain": "Shxfty \u00b7 PG",
    "players": [
-    "eagle (@EagleTakeTheWheel) \u00b7 C",
     "juls (@oottaah) \u00b7 PG",
     "rory (@comxfi) \u00b7 SG"
    ],
@@ -326,12 +325,6 @@ window.PBL_DATA = {
      "name": "Shxfty",
      "pos": "PG",
      "cap": true,
-     "co": false
-    },
-    {
-     "name": "eagle (@EagleTakeTheWheel)",
-     "pos": "C",
-     "cap": false,
      "co": false
     },
     {
@@ -2073,20 +2066,6 @@ window.PBL_DATA = {
    "activity": null
   },
   {
-   "name": "eagle (@EagleTakeTheWheel)",
-   "rbx": "@EagleTakeTheWheel",
-   "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/391426015223873538/06e094808c20108f2d7d71a44b86ab26.png?size=1024",
-   "pos": "C",
-   "team": "Arctic Wolves",
-   "role": "",
-   "fa": false,
-   "suspended": false,
-   "build": null,
-   "ovr": null,
-   "activity": null
-  },
-  {
    "name": "egoVoltic",
    "rbx": "egoVoltic",
    "rbx_id": 446503640,
@@ -2118,7 +2097,7 @@ window.PBL_DATA = {
    "name": "fhwz",
    "rbx": "fhwz",
    "rbx_id": 417697080,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-14C4711229EE9E833B3B27C93CBA1379-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-730D3C46ED003F148CB15F073B78A462-Png/150/150/AvatarHeadshot/Png/noFilter",
    "pos": "PF",
    "team": "336FN",
    "role": "",

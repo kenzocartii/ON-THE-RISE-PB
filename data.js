@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-01T21:16:22+00:00",
+ "updated": "2026-12-01T21:17:15+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -220,10 +220,12 @@ window.PBL_DATA = {
   {
    "name": "United Elite",
    "complete": false,
-   "size": 1,
+   "size": 2,
    "logo": "logos/01635b5dee08.png",
    "captain": "Teggy (@teggyrocks1374) \u00b7 SG",
-   "players": [],
+   "players": [
+    "Sae (@zxjustinchzx) \u00b7 SF"
+   ],
    "points": 0,
    "qualified": false,
    "registered": false
@@ -703,6 +705,12 @@ window.PBL_DATA = {
      "name": "Teggy (@teggyrocks1374)",
      "pos": "SG",
      "cap": true,
+     "co": false
+    },
+    {
+     "name": "Sae (@zxjustinchzx)",
+     "pos": "SF",
+     "cap": false,
      "co": false
     }
    ]
@@ -2356,7 +2364,7 @@ window.PBL_DATA = {
    "rbx_id": null,
    "img": "https://cdn.discordapp.com/avatars/813590298252541973/a_d9b7dd5babb0fbe83ddabf8733d0619d.gif?size=1024",
    "pos": "SF",
-   "team": null,
+   "team": "United Elite",
    "role": "",
    "fa": false,
    "suspended": false,

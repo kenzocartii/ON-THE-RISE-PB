@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-01T21:02:35+00:00",
+ "updated": "2026-12-01T21:08:41+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -16,20 +16,6 @@ window.PBL_DATA = {
     "wazzabi \u00b7 PG",
     "Cheonsoundcld (@Lurqqy) \u00b7 PF",
     "BippinInCali (@uufaailen) \u00b7 SF"
-   ],
-   "points": 0,
-   "qualified": false,
-   "registered": true
-  },
-  {
-   "name": "Arctic Wolves",
-   "complete": false,
-   "size": 3,
-   "logo": "logos/314d2a06ad77.jpg",
-   "captain": "Shxfty \u00b7 PG",
-   "players": [
-    "juls (@oottaah) \u00b7 PG",
-    "rory (@comxfi) \u00b7 SG"
    ],
    "points": 0,
    "qualified": false,
@@ -321,32 +307,6 @@ window.PBL_DATA = {
     {
      "name": "BippinInCali (@uufaailen)",
      "pos": "SF",
-     "cap": false,
-     "co": false
-    }
-   ]
-  },
-  "Arctic Wolves": {
-   "logo": "logos/314d2a06ad77.jpg",
-   "points": 0,
-   "complete": false,
-   "qualified": false,
-   "players": [
-    {
-     "name": "Shxfty",
-     "pos": "PG",
-     "cap": true,
-     "co": false
-    },
-    {
-     "name": "juls (@oottaah)",
-     "pos": "PG",
-     "cap": false,
-     "co": false
-    },
-    {
-     "name": "rory (@comxfi)",
-     "pos": "SG",
      "cap": false,
      "co": false
     }
@@ -804,11 +764,6 @@ window.PBL_DATA = {
     "qualified": false
    },
    {
-    "team": "Arctic Wolves",
-    "points": 0,
-    "qualified": false
-   },
-   {
     "team": "BallHog Elite",
     "points": 0,
     "qualified": false
@@ -910,8 +865,7 @@ window.PBL_DATA = {
    "DemBoyz Elite",
    "Nightrydas Elite",
    "BEASTCOAST",
-   "BallHog Elite",
-   "Arctic Wolves"
+   "BallHog Elite"
   ]
  },
  "stage": "main",
@@ -938,7 +892,7 @@ window.PBL_DATA = {
       "qualified": false
      },
      {
-      "team": "Arctic Wolves",
+      "team": "Removed team",
       "w": 0,
       "l": 2,
       "pd": -100,
@@ -949,7 +903,7 @@ window.PBL_DATA = {
      {
       "id": 1,
       "round": 1,
-      "a": "Arctic Wolves",
+      "a": "Removed team",
       "b": "336FN",
       "winner": "336FN",
       "score": "FF",
@@ -968,7 +922,7 @@ window.PBL_DATA = {
       "id": 3,
       "round": 3,
       "a": "DemBoyz Elite",
-      "b": "Arctic Wolves",
+      "b": "Removed team",
       "winner": "DemBoyz Elite",
       "score": "FF",
       "box": []
@@ -1351,7 +1305,7 @@ window.PBL_DATA = {
    "BEASTCOAST": 73,
    "DemBoyz Elite": 0,
    "Nightrydas Elite": -100,
-   "Arctic Wolves": -100
+   "Removed team": -100
   },
   "rec": {
    "BallHog Elite": [
@@ -1374,7 +1328,7 @@ window.PBL_DATA = {
     0,
     2
    ],
-   "Arctic Wolves": [
+   "Removed team": [
     0,
     2
    ]
@@ -2222,20 +2176,6 @@ window.PBL_DATA = {
    "activity": null
   },
   {
-   "name": "juls (@oottaah)",
-   "rbx": "@oottaah",
-   "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/789615862352445461/b23aaece90604bee50a2a4c45287c3de.png?size=1024",
-   "pos": "PG",
-   "team": "Arctic Wolves",
-   "role": "",
-   "fa": false,
-   "suspended": false,
-   "build": null,
-   "ovr": null,
-   "activity": null
-  },
-  {
    "name": "JusticeFor336 (@banbliqky)",
    "rbx": "@banbliqky",
    "rbx_id": null,
@@ -2418,20 +2358,6 @@ window.PBL_DATA = {
    "activity": null
   },
   {
-   "name": "rory (@comxfi)",
-   "rbx": "@comxfi",
-   "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/823061979266285588/a1855354a99e1397db483b3dfc6a61a2.png?size=1024",
-   "pos": "SG",
-   "team": "Arctic Wolves",
-   "role": "",
-   "fa": false,
-   "suspended": false,
-   "build": null,
-   "ovr": null,
-   "activity": null
-  },
-  {
    "name": "Sae (@zxjustinchzx)",
    "rbx": "@zxjustinchzx",
    "rbx_id": null,
@@ -2466,20 +2392,6 @@ window.PBL_DATA = {
    "img": "https://cdn.discordapp.com/avatars/909186885493071883/81d3e163e0d5978d0563bf900c2d94c9.png?size=1024",
    "pos": "PG",
    "team": "Drive Nation",
-   "role": "C",
-   "fa": false,
-   "suspended": false,
-   "build": null,
-   "ovr": null,
-   "activity": null
-  },
-  {
-   "name": "Shxfty",
-   "rbx": "Shxfty",
-   "rbx_id": 66293113,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-F91DAFE4D516EB9F7203B0F9B5E12375-Png/150/150/AvatarHeadshot/Png/noFilter",
-   "pos": "PG",
-   "team": "Arctic Wolves",
    "role": "C",
    "fa": false,
    "suspended": false,
@@ -3247,7 +3159,7 @@ window.PBL_DATA = {
    "logo": "logos/170d683d7317.png",
    "date": null,
    "champion": null,
-   "teams": 6,
+   "teams": 5,
    "current": true
   }
  ]

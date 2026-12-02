@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-02T02:50:17+00:00",
+ "updated": "2026-12-02T02:50:51+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -85,10 +85,12 @@ window.PBL_DATA = {
   {
    "name": "DEATH SQUAD",
    "complete": false,
-   "size": 1,
+   "size": 2,
    "logo": "logos/740a4fdde84f.png",
    "captain": "731Phantomz (@kdout12) \u00b7 SG",
-   "players": [],
+   "players": [
+    "Treytoofunny (@David_thegoat05) \u00b7 SG"
+   ],
    "points": 0,
    "qualified": false,
    "registered": false
@@ -476,6 +478,12 @@ window.PBL_DATA = {
      "name": "731Phantomz (@kdout12)",
      "pos": "SG",
      "cap": true,
+     "co": false
+    },
+    {
+     "name": "Treytoofunny (@David_thegoat05)",
+     "pos": "SG",
+     "cap": false,
      "co": false
     }
    ]
@@ -2675,6 +2683,20 @@ window.PBL_DATA = {
    "img": "https://cdn.discordapp.com/avatars/432337593682755584/ba01721aa5aee10a3d058c600a57a4eb.png?size=1024",
    "pos": "SG",
    "team": "BEASTCOAST",
+   "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "Treytoofunny (@David_thegoat05)",
+   "rbx": "@David_thegoat05",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/1410761302779101245/9130c1150ab1e87664974fa554fc17d5.png?size=1024",
+   "pos": "SG",
+   "team": "DEATH SQUAD",
    "role": "",
    "fa": false,
    "suspended": false,

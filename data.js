@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-02T02:53:47+00:00",
+ "updated": "2026-12-02T02:54:16+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -85,12 +85,13 @@ window.PBL_DATA = {
   {
    "name": "DEATH SQUAD",
    "complete": false,
-   "size": 3,
+   "size": 4,
    "logo": "logos/740a4fdde84f.png",
    "captain": "731Phantomz (@kdout12) \u00b7 SG",
    "players": [
     "Treytoofunny (@David_thegoat05) \u00b7 SG",
-    "Empty (@Empty1236777) \u00b7 SG"
+    "Empty (@Empty1236777) \u00b7 SG",
+    "green12345113 \u00b7 PG"
    ],
    "points": 0,
    "qualified": false,
@@ -490,6 +491,12 @@ window.PBL_DATA = {
     {
      "name": "Empty (@Empty1236777)",
      "pos": "SG",
+     "cap": false,
+     "co": false
+    },
+    {
+     "name": "green12345113",
+     "pos": "PG",
      "cap": false,
      "co": false
     }
@@ -2214,6 +2221,20 @@ window.PBL_DATA = {
    "img": "https://cdn.discordapp.com/avatars/1546705313804189770/905bdade6b3f63b19aeea068ff1ac4f7.png?size=1024",
    "pos": "SF",
    "team": "DemBoyz Elite",
+   "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "green12345113",
+   "rbx": "green12345113",
+   "rbx_id": 11932503511,
+   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-A4FD331E7796D73F463E5E0614CCBB83-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "pos": "PG",
+   "team": "DEATH SQUAD",
    "role": "",
    "fa": false,
    "suspended": false,

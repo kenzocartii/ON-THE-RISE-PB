@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-02T02:54:45+00:00",
+ "updated": "2026-12-02T02:55:03+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -84,14 +84,16 @@ window.PBL_DATA = {
   },
   {
    "name": "DEATH SQUAD",
-   "complete": false,
-   "size": 4,
+   "complete": true,
+   "size": 6,
    "logo": "logos/740a4fdde84f.png",
    "captain": "731Phantomz (@kdout12) \u00b7 SG",
    "players": [
     "Treytoofunny (@David_thegoat05) \u00b7 SG",
     "Empty (@Empty1236777) \u00b7 SG",
-    "green12345113 \u00b7 PG"
+    "green12345113 \u00b7 PG",
+    "Mell (@J1nx3x) \u00b7 PG",
+    "xim (@ximishacking) \u00b7 PF"
    ],
    "points": 0,
    "qualified": false,
@@ -473,7 +475,7 @@ window.PBL_DATA = {
   "DEATH SQUAD": {
    "logo": "logos/740a4fdde84f.png",
    "points": 0,
-   "complete": false,
+   "complete": true,
    "qualified": false,
    "players": [
     {
@@ -497,6 +499,18 @@ window.PBL_DATA = {
     {
      "name": "green12345113",
      "pos": "PG",
+     "cap": false,
+     "co": false
+    },
+    {
+     "name": "Mell (@J1nx3x)",
+     "pos": "PG",
+     "cap": false,
+     "co": false
+    },
+    {
+     "name": "xim (@ximishacking)",
+     "pos": "PF",
      "cap": false,
      "co": false
     }
@@ -2439,6 +2453,20 @@ window.PBL_DATA = {
    "activity": null
   },
   {
+   "name": "Mell (@J1nx3x)",
+   "rbx": "@J1nx3x",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/1170857717724885065/085f2c3518581d369abcb20516f7a557.png?size=1024",
+   "pos": "PG",
+   "team": "DEATH SQUAD",
+   "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
    "name": "Mula (@mickbryan03)",
    "rbx": "@mickbryan03",
    "rbx_id": null,
@@ -2823,6 +2851,20 @@ window.PBL_DATA = {
    "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-9556129AD246036A743CB535AD9DCC51-Png/150/150/AvatarHeadshot/Png/noFilter",
    "pos": "SF",
    "team": "BallHog Elite",
+   "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "xim (@ximishacking)",
+   "rbx": "@ximishacking",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/924007246650810448/8700341dae3e27ceccf13dcb71b03fa1.png?size=1024",
+   "pos": "PF",
+   "team": "DEATH SQUAD",
    "role": "",
    "fa": false,
    "suspended": false,

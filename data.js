@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-02T04:48:13+00:00",
+ "updated": "2026-12-02T04:57:39+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -174,20 +174,6 @@ window.PBL_DATA = {
     "drxvc \u00b7 PG",
     "2zmex \u00b7 PF",
     "Tiq \u00b7 SG"
-   ],
-   "points": 0,
-   "qualified": false,
-   "registered": false
-  },
-  {
-   "name": "Nightrydas Elite",
-   "complete": false,
-   "size": 3,
-   "logo": "logos/6a737592ee66.png",
-   "captain": "Pete Maravich (@zendayalover756) \u00b7 PF",
-   "players": [
-    "Dougatron (@TheSkullMaster88) \u00b7 SG",
-    "ace (@acetweakin) \u00b7 SF"
    ],
    "points": 0,
    "qualified": false,
@@ -659,32 +645,6 @@ window.PBL_DATA = {
     }
    ]
   },
-  "Nightrydas Elite": {
-   "logo": "logos/6a737592ee66.png",
-   "points": 0,
-   "complete": false,
-   "qualified": false,
-   "players": [
-    {
-     "name": "Pete Maravich (@zendayalover756)",
-     "pos": "PF",
-     "cap": true,
-     "co": false
-    },
-    {
-     "name": "Dougatron (@TheSkullMaster88)",
-     "pos": "SG",
-     "cap": false,
-     "co": false
-    },
-    {
-     "name": "ace (@acetweakin)",
-     "pos": "SF",
-     "cap": false,
-     "co": false
-    }
-   ]
-  },
   "Reapas": {
    "logo": "logos/ff5187ab624b.jpg",
    "points": 0,
@@ -884,11 +844,6 @@ window.PBL_DATA = {
    },
    {
     "team": "Minnesota Huskies",
-    "points": 0,
-    "qualified": false
-   },
-   {
-    "team": "Nightrydas Elite",
     "points": 0,
     "qualified": false
    },
@@ -1970,20 +1925,6 @@ window.PBL_DATA = {
    "activity": null
   },
   {
-   "name": "ace (@acetweakin)",
-   "rbx": "@acetweakin",
-   "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/670839744326008833/75a7b6ece7153b0ecf97b79023f82fe5.png?size=1024",
-   "pos": "SF",
-   "team": "Nightrydas Elite",
-   "role": "",
-   "fa": false,
-   "suspended": false,
-   "build": null,
-   "ovr": null,
-   "activity": null
-  },
-  {
    "name": "Attorney (@attorney)",
    "rbx": "@attorney",
    "rbx_id": null,
@@ -2122,20 +2063,6 @@ window.PBL_DATA = {
    "build": "2 way no fun build",
    "ovr": 89,
    "activity": 8
-  },
-  {
-   "name": "Dougatron (@TheSkullMaster88)",
-   "rbx": "@TheSkullMaster88",
-   "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/455039767868997633/e2310ec29bff63604e74df14c3c8e31f.png?size=1024",
-   "pos": "SG",
-   "team": "Nightrydas Elite",
-   "role": "",
-   "fa": false,
-   "suspended": false,
-   "build": null,
-   "ovr": null,
-   "activity": null
   },
   {
    "name": "drxvc",
@@ -2481,20 +2408,6 @@ window.PBL_DATA = {
    "pos": "C",
    "team": "BEASTCOAST",
    "role": "",
-   "fa": false,
-   "suspended": false,
-   "build": null,
-   "ovr": null,
-   "activity": null
-  },
-  {
-   "name": "Pete Maravich (@zendayalover756)",
-   "rbx": "@zendayalover756",
-   "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/544293323423350784/95f421803a2bad2d21c452ade51cc4fe.png?size=1024",
-   "pos": "PF",
-   "team": "Nightrydas Elite",
-   "role": "C",
    "fa": false,
    "suspended": false,
    "build": null,

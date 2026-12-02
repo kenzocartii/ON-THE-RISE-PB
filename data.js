@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-02T03:30:22+00:00",
+ "updated": "2026-12-02T04:16:19+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -182,11 +182,10 @@ window.PBL_DATA = {
   {
    "name": "Nightrydas Elite",
    "complete": false,
-   "size": 4,
+   "size": 3,
    "logo": "logos/6a737592ee66.png",
-   "captain": "slinger (@bigdr_p) \u00b7 PG",
+   "captain": "Pete Maravich (@zendayalover756) \u00b7 PF",
    "players": [
-    "Pete Maravich (@zendayalover756) \u00b7 PF",
     "Dougatron (@TheSkullMaster88) \u00b7 SG",
     "ace (@acetweakin) \u00b7 SF"
    ],
@@ -667,15 +666,9 @@ window.PBL_DATA = {
    "qualified": false,
    "players": [
     {
-     "name": "slinger (@bigdr_p)",
-     "pos": "PG",
-     "cap": true,
-     "co": false
-    },
-    {
      "name": "Pete Maravich (@zendayalover756)",
      "pos": "PF",
-     "cap": false,
+     "cap": true,
      "co": false
     },
     {
@@ -2204,7 +2197,7 @@ window.PBL_DATA = {
    "name": "fhwz",
    "rbx": "fhwz",
    "rbx_id": 417697080,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-730D3C46ED003F148CB15F073B78A462-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-BA8A37D3BFDC3EDFDD5532A052DF9E38-Png/150/150/AvatarHeadshot/Png/noFilter",
    "pos": "PF",
    "team": "336FN",
    "role": "",
@@ -2501,7 +2494,7 @@ window.PBL_DATA = {
    "img": "https://cdn.discordapp.com/avatars/544293323423350784/95f421803a2bad2d21c452ade51cc4fe.png?size=1024",
    "pos": "PF",
    "team": "Nightrydas Elite",
-   "role": "",
+   "role": "C",
    "fa": false,
    "suspended": false,
    "build": null,
@@ -2600,20 +2593,6 @@ window.PBL_DATA = {
    "pos": "C",
    "team": "BallHog Elite",
    "role": "",
-   "fa": false,
-   "suspended": false,
-   "build": null,
-   "ovr": null,
-   "activity": null
-  },
-  {
-   "name": "slinger (@bigdr_p)",
-   "rbx": "@bigdr_p",
-   "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1311930449207230557/8ea19538c97a4041f17621441f0d7ddc.png?size=1024",
-   "pos": "PG",
-   "team": "Nightrydas Elite",
-   "role": "C",
    "fa": false,
    "suspended": false,
    "build": null,

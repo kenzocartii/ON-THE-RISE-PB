@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-02T02:51:01+00:00",
+ "updated": "2026-12-02T02:51:15+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -85,11 +85,12 @@ window.PBL_DATA = {
   {
    "name": "DEATH SQUAD",
    "complete": false,
-   "size": 2,
+   "size": 3,
    "logo": "logos/740a4fdde84f.png",
    "captain": "731Phantomz (@kdout12) \u00b7 SG",
    "players": [
-    "Treytoofunny (@David_thegoat05) \u00b7 SG"
+    "Treytoofunny (@David_thegoat05) \u00b7 SG",
+    "Empty (@Empty1236777) \u00b7 SG"
    ],
    "points": 0,
    "qualified": false,
@@ -482,6 +483,12 @@ window.PBL_DATA = {
     },
     {
      "name": "Treytoofunny (@David_thegoat05)",
+     "pos": "SG",
+     "cap": false,
+     "co": false
+    },
+    {
+     "name": "Empty (@Empty1236777)",
      "pos": "SG",
      "cap": false,
      "co": false
@@ -2138,6 +2145,20 @@ window.PBL_DATA = {
    "pos": "C",
    "team": "Team Ego",
    "role": "C",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "Empty (@Empty1236777)",
+   "rbx": "@Empty1236777",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/1269863449102389299/52aaa4c8c79b447e15908c5edc88b6ed.png?size=1024",
+   "pos": "SG",
+   "team": "DEATH SQUAD",
+   "role": "",
    "fa": false,
    "suspended": false,
    "build": null,

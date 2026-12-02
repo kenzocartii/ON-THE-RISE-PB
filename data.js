@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-02T04:16:19+00:00",
+ "updated": "2026-12-02T04:44:58+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -203,6 +203,17 @@ window.PBL_DATA = {
     "bbcbuffet (@rf_hz) \u00b7 SF",
     "TheGreatestMosser (@3DJohnson) \u00b7 SF"
    ],
+   "points": 0,
+   "qualified": false,
+   "registered": false
+  },
+  {
+   "name": "Sayso Shootas",
+   "complete": false,
+   "size": 1,
+   "logo": "logos/592ecee94c88.jpg",
+   "captain": "leo (@leovsly) \u00b7 SF",
+   "players": [],
    "points": 0,
    "qualified": false,
    "registered": false
@@ -711,6 +722,20 @@ window.PBL_DATA = {
     }
    ]
   },
+  "Sayso Shootas": {
+   "logo": "logos/592ecee94c88.jpg",
+   "points": 0,
+   "complete": false,
+   "qualified": false,
+   "players": [
+    {
+     "name": "leo (@leovsly)",
+     "pos": "SF",
+     "cap": true,
+     "co": false
+    }
+   ]
+  },
   "Team Ego": {
    "logo": "logos/f2612a455514.png",
    "points": 0,
@@ -894,6 +919,11 @@ window.PBL_DATA = {
    },
    {
     "team": "Reapas",
+    "points": 0,
+    "qualified": false
+   },
+   {
+    "team": "Sayso Shootas",
     "points": 0,
     "qualified": false
    },
@@ -2354,6 +2384,20 @@ window.PBL_DATA = {
    "img": "https://cdn.discordapp.com/avatars/1115312448371687464/1147395c9bb67a51e2ad6bfe31130d3d.png?size=1024",
    "pos": "SF",
    "team": "Christ Hoops Elite",
+   "role": "C",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "leo (@leovsly)",
+   "rbx": "@leovsly",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/1274538952665337888/e2ff6d3ebb12544873ec7f67a303e25d.png?size=1024",
+   "pos": "SF",
+   "team": "Sayso Shootas",
    "role": "C",
    "fa": false,
    "suspended": false,

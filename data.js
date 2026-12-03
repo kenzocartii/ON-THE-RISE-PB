@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-03T04:37:15+00:00",
+ "updated": "2026-12-03T04:51:39+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -213,6 +213,17 @@ window.PBL_DATA = {
    "players": [
     "givemeluck (@rqpwlekfjwlwlw) \u00b7 SF"
    ],
+   "points": 0,
+   "qualified": false,
+   "registered": false
+  },
+  {
+   "name": "Toronto Grim Reapers",
+   "complete": false,
+   "size": 1,
+   "logo": "logos/b0e043e8564a.jpg",
+   "captain": "salihouposeidon7 \u00b7 SF",
+   "players": [],
    "points": 0,
    "qualified": false,
    "registered": false
@@ -716,6 +727,20 @@ window.PBL_DATA = {
     }
    ]
   },
+  "Toronto Grim Reapers": {
+   "logo": "logos/b0e043e8564a.jpg",
+   "points": 0,
+   "complete": false,
+   "qualified": false,
+   "players": [
+    {
+     "name": "salihouposeidon7",
+     "pos": "SF",
+     "cap": true,
+     "co": false
+    }
+   ]
+  },
   "TWEAKERS": {
    "logo": "logos/5c279d70c0f4.jpg",
    "points": 0,
@@ -884,6 +909,11 @@ window.PBL_DATA = {
    },
    {
     "team": "Team Ego",
+    "points": 0,
+    "qualified": false
+   },
+   {
+    "team": "Toronto Grim Reapers",
     "points": 0,
     "qualified": false
    },
@@ -2480,6 +2510,20 @@ window.PBL_DATA = {
    "pos": "SG",
    "team": "BEASTCOAST",
    "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "salihouposeidon7",
+   "rbx": "salihouposeidon7",
+   "rbx_id": 1557543039,
+   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-3ACEA26E4BB511D25A9F9B8248212402-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "pos": "SF",
+   "team": "Toronto Grim Reapers",
+   "role": "C",
    "fa": false,
    "suspended": false,
    "build": null,

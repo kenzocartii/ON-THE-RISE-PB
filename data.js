@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-03T16:31:09+00:00",
+ "updated": "2026-12-03T18:43:57+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -56,6 +56,17 @@ window.PBL_DATA = {
    "points": 0,
    "qualified": false,
    "registered": true
+  },
+  {
+   "name": "Bullets",
+   "complete": false,
+   "size": 1,
+   "logo": "logos/3869ee01e95d.jpg",
+   "captain": "22s (@ForgiveGP) \u00b7 PG",
+   "players": [],
+   "points": 0,
+   "qualified": false,
+   "registered": false
   },
   {
    "name": "Christ Hoops Elite",
@@ -434,6 +445,20 @@ window.PBL_DATA = {
      "name": "vBudder",
      "pos": "PF",
      "cap": false,
+     "co": false
+    }
+   ]
+  },
+  "Bullets": {
+   "logo": "logos/3869ee01e95d.jpg",
+   "points": 0,
+   "complete": false,
+   "qualified": false,
+   "players": [
+    {
+     "name": "22s (@ForgiveGP)",
+     "pos": "PG",
+     "cap": true,
      "co": false
     }
    ]
@@ -842,6 +867,11 @@ window.PBL_DATA = {
    },
    {
     "team": "BEASTCOAST",
+    "points": 0,
+    "qualified": false
+   },
+   {
+    "team": "Bullets",
     "points": 0,
     "qualified": false
    },
@@ -1935,6 +1965,20 @@ window.PBL_DATA = {
  },
  "byes": [],
  "players": [
+  {
+   "name": "22s (@ForgiveGP)",
+   "rbx": "@ForgiveGP",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/574076925379870742/ae9626634b6f9bf2837f897d20fab70f.png?size=1024",
+   "pos": "PG",
+   "team": "Bullets",
+   "role": "C",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
   {
    "name": "2BUSYSLIDIN (@LiLLUCIX_BD)",
    "rbx": "@LiLLUCIX_BD",

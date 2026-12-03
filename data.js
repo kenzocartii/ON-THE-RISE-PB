@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-03T22:07:15+00:00",
+ "updated": "2026-12-03T22:51:07+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -2355,7 +2355,7 @@ window.PBL_DATA = {
    "name": "JustOneIsaiah",
    "rbx": "JustOneIsaiah",
    "rbx_id": 1650150670,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-C83AFCD9CC8434E29520A7C6F04B2A44-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-F9E3D0ACA1D123F4854C91D0161FDFFF-Png/150/150/AvatarHeadshot/Png/noFilter",
    "pos": "SF",
    "team": "BallHog Elite",
    "role": "",
@@ -2915,7 +2915,7 @@ window.PBL_DATA = {
    "name": "yuzoo (@SevereDamagess)",
    "rbx": "@SevereDamagess",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/872182943899058248/a7700bbe771fd3bff2a931a54b8576b3.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/872182943899058248/6879302276dbe8b1521b7222f2a5ad6e.png?size=1024",
    "pos": "SF",
    "team": "Elevation",
    "role": "",

@@ -1,18 +1,17 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-03T04:51:39+00:00",
+ "updated": "2026-12-03T16:31:09+00:00",
  "teams": [
   {
    "name": "336FN",
    "complete": true,
-   "size": 8,
+   "size": 7,
    "logo": "logos/287415d3bfe6.png",
    "captain": "Attorney (@attorney) \u00b7 C",
    "players": [
     "BreezyVert (@BalmainSpecialist) \u00b7 SG",
     "JusticeFor336 (@banbliqky) \u00b7 SF",
     "fhwz \u00b7 PF",
-    "spiduh (@ontuzo) \u00b7 SG",
     "wazzabi \u00b7 PG",
     "Cheonsoundcld (@Lurqqy) \u00b7 PF",
     "BippinInCali (@uufaailen) \u00b7 SF"
@@ -310,12 +309,6 @@ window.PBL_DATA = {
     {
      "name": "fhwz",
      "pos": "PF",
-     "cap": false,
-     "co": false
-    },
-    {
-     "name": "spiduh (@ontuzo)",
-     "pos": "SG",
      "cap": false,
      "co": false
     },
@@ -2030,7 +2023,7 @@ window.PBL_DATA = {
    "name": "BippinInCali (@uufaailen)",
    "rbx": "@uufaailen",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1323088433874473063/2ca49f362a79081c58e16e54580b7123.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1323088433874473063/cff8c6d661ab352b83da3053e5f419cb.png?size=1024",
    "pos": "SF",
    "team": "336FN",
    "role": "",
@@ -2593,20 +2586,6 @@ window.PBL_DATA = {
    "img": "https://cdn.discordapp.com/avatars/896502768775340042/7c6d95a95fd9dcd494a61bbedd3ba32b.png?size=1024",
    "pos": "C",
    "team": "BallHog Elite",
-   "role": "",
-   "fa": false,
-   "suspended": false,
-   "build": null,
-   "ovr": null,
-   "activity": null
-  },
-  {
-   "name": "spiduh (@ontuzo)",
-   "rbx": "@ontuzo",
-   "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/906184988423245874/c5dbd954aafecf7a5e5514553c2a12a0.png?size=1024",
-   "pos": "SG",
-   "team": "336FN",
    "role": "",
    "fa": false,
    "suspended": false,

@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-02T04:57:39+00:00",
+ "updated": "2026-12-03T04:37:15+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -189,6 +189,17 @@ window.PBL_DATA = {
     "bbcbuffet (@rf_hz) \u00b7 SF",
     "TheGreatestMosser (@3DJohnson) \u00b7 SF"
    ],
+   "points": 0,
+   "qualified": false,
+   "registered": false
+  },
+  {
+   "name": "Sayso Shooters",
+   "complete": false,
+   "size": 1,
+   "logo": "logos/8862c469d352.jpg",
+   "captain": "leo (@leovsly) \u00b7 SF",
+   "players": [],
    "points": 0,
    "qualified": false,
    "registered": false
@@ -671,6 +682,20 @@ window.PBL_DATA = {
     }
    ]
   },
+  "Sayso Shooters": {
+   "logo": "logos/8862c469d352.jpg",
+   "points": 0,
+   "complete": false,
+   "qualified": false,
+   "players": [
+    {
+     "name": "leo (@leovsly)",
+     "pos": "SF",
+     "cap": true,
+     "co": false
+    }
+   ]
+  },
   "Team Ego": {
    "logo": "logos/f2612a455514.png",
    "points": 0,
@@ -849,6 +874,11 @@ window.PBL_DATA = {
    },
    {
     "team": "Reapas",
+    "points": 0,
+    "qualified": false
+   },
+   {
+    "team": "Sayso Shooters",
     "points": 0,
     "qualified": false
    },
@@ -1970,7 +2000,7 @@ window.PBL_DATA = {
    "name": "BippinInCali (@uufaailen)",
    "rbx": "@uufaailen",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1323088433874473063/a17cf30b7b6a9d26d61a1f01812f1623.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1323088433874473063/2ca49f362a79081c58e16e54580b7123.png?size=1024",
    "pos": "SF",
    "team": "336FN",
    "role": "",
@@ -2096,7 +2126,7 @@ window.PBL_DATA = {
    "name": "Empty (@Empty1236777)",
    "rbx": "@Empty1236777",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1269863449102389299/52aaa4c8c79b447e15908c5edc88b6ed.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1269863449102389299/1b417ae70eb65cf46a79d03bee80f41f.png?size=1024",
    "pos": "SG",
    "team": "DEATH SQUAD",
    "role": "",
@@ -2124,7 +2154,7 @@ window.PBL_DATA = {
    "name": "fhwz",
    "rbx": "fhwz",
    "rbx_id": 417697080,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-BA8A37D3BFDC3EDFDD5532A052DF9E38-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-5A475660C974B49DE6A40AD293D2DC2F-Png/150/150/AvatarHeadshot/Png/noFilter",
    "pos": "PF",
    "team": "336FN",
    "role": "",
@@ -2281,6 +2311,20 @@ window.PBL_DATA = {
    "img": "https://cdn.discordapp.com/avatars/1115312448371687464/1147395c9bb67a51e2ad6bfe31130d3d.png?size=1024",
    "pos": "SF",
    "team": "Christ Hoops Elite",
+   "role": "C",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "leo (@leovsly)",
+   "rbx": "@leovsly",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/1274538952665337888/e2ff6d3ebb12544873ec7f67a303e25d.png?size=1024",
+   "pos": "SF",
+   "team": "Sayso Shooters",
    "role": "C",
    "fa": false,
    "suspended": false,

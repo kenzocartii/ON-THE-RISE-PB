@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-03T22:51:07+00:00",
+ "updated": "2026-12-03T22:51:25+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -60,11 +60,12 @@ window.PBL_DATA = {
   {
    "name": "Bullets",
    "complete": false,
-   "size": 2,
+   "size": 3,
    "logo": "logos/3869ee01e95d.jpg",
    "captain": "22s (@ForgiveGP) \u00b7 PG",
    "players": [
-    "ky \u00b7 SG"
+    "ky \u00b7 SG",
+    "Bramma (@ImBramma) \u00b7 SF"
    ],
    "points": 0,
    "qualified": false,
@@ -466,6 +467,12 @@ window.PBL_DATA = {
     {
      "name": "ky",
      "pos": "SG",
+     "cap": false,
+     "co": false
+    },
+    {
+     "name": "Bramma (@ImBramma)",
+     "pos": "SF",
      "cap": false,
      "co": false
     }
@@ -2100,6 +2107,20 @@ window.PBL_DATA = {
    "activity": 6
   },
   {
+   "name": "Bramma (@ImBramma)",
+   "rbx": "@ImBramma",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/536126683866988544/8c930d5e11c9f458840464b6919c82fe.png?size=1024",
+   "pos": "SF",
+   "team": "Bullets",
+   "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
    "name": "BreezyVert (@BalmainSpecialist)",
    "rbx": "@BalmainSpecialist",
    "rbx_id": null,
@@ -2915,7 +2936,7 @@ window.PBL_DATA = {
    "name": "yuzoo (@SevereDamagess)",
    "rbx": "@SevereDamagess",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/872182943899058248/6879302276dbe8b1521b7222f2a5ad6e.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/872182943899058248/a7700bbe771fd3bff2a931a54b8576b3.png?size=1024",
    "pos": "SF",
    "team": "Elevation",
    "role": "",

@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-03T18:43:57+00:00",
+ "updated": "2026-12-03T22:07:01+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -60,10 +60,12 @@ window.PBL_DATA = {
   {
    "name": "Bullets",
    "complete": false,
-   "size": 1,
+   "size": 2,
    "logo": "logos/3869ee01e95d.jpg",
    "captain": "22s (@ForgiveGP) \u00b7 PG",
-   "players": [],
+   "players": [
+    "ky \u00b7 SG"
+   ],
    "points": 0,
    "qualified": false,
    "registered": false
@@ -459,6 +461,12 @@ window.PBL_DATA = {
      "name": "22s (@ForgiveGP)",
      "pos": "PG",
      "cap": true,
+     "co": false
+    },
+    {
+     "name": "ky",
+     "pos": "SG",
+     "cap": false,
      "co": false
     }
    ]
@@ -2386,6 +2394,20 @@ window.PBL_DATA = {
    "activity": null
   },
   {
+   "name": "ky",
+   "rbx": "ky",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/953504193757466684/39ba3f133c132aefda521b0689912dd0.png?size=1024",
+   "pos": "SG",
+   "team": "Bullets",
+   "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
    "name": "leo (@leovsly)",
    "rbx": "@leovsly",
    "rbx_id": null,
@@ -2893,7 +2915,7 @@ window.PBL_DATA = {
    "name": "yuzoo (@SevereDamagess)",
    "rbx": "@SevereDamagess",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/872182943899058248/6879302276dbe8b1521b7222f2a5ad6e.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/872182943899058248/a7700bbe771fd3bff2a931a54b8576b3.png?size=1024",
    "pos": "SF",
    "team": "Elevation",
    "role": "",

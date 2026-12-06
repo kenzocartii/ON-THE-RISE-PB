@@ -1,18 +1,17 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-04T20:25:14+00:00",
+ "updated": "2026-12-06T09:22:58+00:00",
  "teams": [
   {
    "name": "336FN",
    "complete": true,
-   "size": 6,
+   "size": 5,
    "logo": "logos/287415d3bfe6.png",
    "captain": "Attorney (@attorney) \u00b7 C",
    "players": [
     "BreezyVert (@BalmainSpecialist) \u00b7 SG",
     "JusticeFor336 (@banbliqky) \u00b7 SF",
     "wazzabi \u00b7 PG",
-    "Cheonsoundcld (@Lurqqy) \u00b7 PF",
     "chasedown (@uufaailen) \u00b7 SF"
    ],
    "points": 0,
@@ -63,7 +62,7 @@ window.PBL_DATA = {
    "logo": "logos/3869ee01e95d.jpg",
    "captain": "22s (@ForgiveGP) \u00b7 PG",
    "players": [
-    "ky \u00b7 SG",
+    "trst \u00b7 SG",
     "Bramma (@ImBramma) \u00b7 SF"
    ],
    "points": 0,
@@ -326,12 +325,6 @@ window.PBL_DATA = {
      "co": false
     },
     {
-     "name": "Cheonsoundcld (@Lurqqy)",
-     "pos": "PF",
-     "cap": false,
-     "co": false
-    },
-    {
      "name": "chasedown (@uufaailen)",
      "pos": "SF",
      "cap": false,
@@ -458,7 +451,7 @@ window.PBL_DATA = {
      "co": false
     },
     {
-     "name": "ky",
+     "name": "trst",
      "pos": "SG",
      "cap": false,
      "co": false
@@ -1178,7 +1171,7 @@ window.PBL_DATA = {
        {
         "player": "offyachest (@vbChief)",
         "team": "BEASTCOAST",
-        "avatar": "https://cdn.discordapp.com/avatars/1312324370282319903/bc760714c3b281c3e71d5ae0a4c809f3.png?size=1024",
+        "avatar": "https://cdn.discordapp.com/avatars/1312324370282319903/203216795dab5928b10e48cbf79f8775.png?size=1024",
         "pts": 17,
         "fg2m": 1,
         "fg2a": 2,
@@ -1224,7 +1217,7 @@ window.PBL_DATA = {
        {
         "player": "jacami (@JaCamii2)",
         "team": "BallHog Elite",
-        "avatar": "https://cdn.discordapp.com/avatars/1102132964206321704/c7790ab50f13b8976ffd0f488eae9dbf.png?size=1024",
+        "avatar": "https://cdn.discordapp.com/avatars/1102132964206321704/47aad01aacb73e20dc1b0fae7a8b130e.png?size=1024",
         "pts": 16,
         "fg2m": 2,
         "fg2a": 5,
@@ -1572,7 +1565,7 @@ window.PBL_DATA = {
    {
     "player": "offyachest (@vbChief)",
     "team": "BEASTCOAST",
-    "avatar": "https://cdn.discordapp.com/avatars/1312324370282319903/bc760714c3b281c3e71d5ae0a4c809f3.png?size=1024",
+    "avatar": "https://cdn.discordapp.com/avatars/1312324370282319903/203216795dab5928b10e48cbf79f8775.png?size=1024",
     "gp": 1,
     "pts": 17,
     "fg2m": 1,
@@ -1620,7 +1613,7 @@ window.PBL_DATA = {
    {
     "player": "jacami (@JaCamii2)",
     "team": "BallHog Elite",
-    "avatar": "https://cdn.discordapp.com/avatars/1102132964206321704/c7790ab50f13b8976ffd0f488eae9dbf.png?size=1024",
+    "avatar": "https://cdn.discordapp.com/avatars/1102132964206321704/47aad01aacb73e20dc1b0fae7a8b130e.png?size=1024",
     "gp": 1,
     "pts": 16,
     "fg2m": 2,
@@ -1815,7 +1808,7 @@ window.PBL_DATA = {
    {
     "player": "offyachest (@vbChief)",
     "team": "BEASTCOAST",
-    "avatar": "https://cdn.discordapp.com/avatars/1312324370282319903/bc760714c3b281c3e71d5ae0a4c809f3.png?size=1024",
+    "avatar": "https://cdn.discordapp.com/avatars/1312324370282319903/203216795dab5928b10e48cbf79f8775.png?size=1024",
     "gp": 1,
     "pts": 17,
     "fg2m": 1,
@@ -1863,7 +1856,7 @@ window.PBL_DATA = {
    {
     "player": "jacami (@JaCamii2)",
     "team": "BallHog Elite",
-    "avatar": "https://cdn.discordapp.com/avatars/1102132964206321704/c7790ab50f13b8976ffd0f488eae9dbf.png?size=1024",
+    "avatar": "https://cdn.discordapp.com/avatars/1102132964206321704/47aad01aacb73e20dc1b0fae7a8b130e.png?size=1024",
     "gp": 1,
     "pts": 16,
     "fg2m": 2,
@@ -1977,7 +1970,7 @@ window.PBL_DATA = {
    "name": "22s (@ForgiveGP)",
    "rbx": "@ForgiveGP",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/574076925379870742/ae9626634b6f9bf2837f897d20fab70f.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/574076925379870742/a_3e48cba72ac6c49489fe05cb972395d6.gif?size=1024",
    "pos": "PG",
    "team": "Bullets",
    "role": "C",
@@ -2019,7 +2012,7 @@ window.PBL_DATA = {
    "name": "731Phantomz (@kdout12)",
    "rbx": "@kdout12",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1535688013219233875/d3f97735256a66eeaae33f7a5e365193.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1535688013219233875/8a01ea01645a171057a7bf998df500aa.png?size=1024",
    "pos": "SG",
    "team": "DEATH SQUAD",
    "role": "C",
@@ -2142,20 +2135,6 @@ window.PBL_DATA = {
    "activity": null
   },
   {
-   "name": "Cheonsoundcld (@Lurqqy)",
-   "rbx": "@Lurqqy",
-   "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1007666677544128594/ee686f89d638bfc1222cddf9b8d39ae9.png?size=1024",
-   "pos": "PF",
-   "team": "336FN",
-   "role": "",
-   "fa": false,
-   "suspended": false,
-   "build": null,
-   "ovr": null,
-   "activity": null
-  },
-  {
    "name": "ChunkY (@Chunkythebigboiman)",
    "rbx": "@Chunkythebigboiman",
    "rbx_id": null,
@@ -2215,7 +2194,7 @@ window.PBL_DATA = {
    "name": "Empty (@Empty1236777)",
    "rbx": "@Empty1236777",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1269863449102389299/6c9980c313ffb47eb689472b5a627258.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1269863449102389299/3299954289862687b88181adf7975025.png?size=1024",
    "pos": "SG",
    "team": "DEATH SQUAD",
    "role": "",
@@ -2313,7 +2292,7 @@ window.PBL_DATA = {
    "name": "jacami (@JaCamii2)",
    "rbx": "@JaCamii2",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1102132964206321704/c7790ab50f13b8976ffd0f488eae9dbf.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1102132964206321704/47aad01aacb73e20dc1b0fae7a8b130e.png?size=1024",
    "pos": "",
    "team": "BallHog Elite",
    "role": "C",
@@ -2369,7 +2348,7 @@ window.PBL_DATA = {
    "name": "kenzocartii",
    "rbx": "kenzocartii",
    "rbx_id": 70087751,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-B7F1C566743BEA387212C3A80725E361-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-6CFB67A83390BEC78733502BDA42CE58-Png/150/150/AvatarHeadshot/Png/noFilter",
    "pos": "PG",
    "team": "BEASTCOAST",
    "role": "C",
@@ -2387,20 +2366,6 @@ window.PBL_DATA = {
    "pos": "SF",
    "team": "Christ Hoops Elite",
    "role": "C",
-   "fa": false,
-   "suspended": false,
-   "build": null,
-   "ovr": null,
-   "activity": null
-  },
-  {
-   "name": "ky",
-   "rbx": "ky",
-   "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/953504193757466684/39ba3f133c132aefda521b0689912dd0.png?size=1024",
-   "pos": "SG",
-   "team": "Bullets",
-   "role": "",
    "fa": false,
    "suspended": false,
    "build": null,
@@ -2453,7 +2418,7 @@ window.PBL_DATA = {
    "name": "m",
    "rbx": "m",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1317913293020463167/8f2a39d9ddc4fb19d3d3b38a6e667f4e.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1317913293020463167/0a04dd2a623319d5d79ae6440dbc5917.png?size=1024",
    "pos": "PG",
    "team": "VANTA ELITE",
    "role": "",
@@ -2537,7 +2502,7 @@ window.PBL_DATA = {
    "name": "offyachest (@vbChief)",
    "rbx": "@vbChief",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1312324370282319903/bc760714c3b281c3e71d5ae0a4c809f3.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1312324370282319903/203216795dab5928b10e48cbf79f8775.png?size=1024",
    "pos": "C",
    "team": "BEASTCOAST",
    "role": "",
@@ -2649,7 +2614,7 @@ window.PBL_DATA = {
    "name": "slayr (@DesiredBuiId)",
    "rbx": "@DesiredBuiId",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/896502768775340042/7c6d95a95fd9dcd494a61bbedd3ba32b.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/896502768775340042/9493add04f06cb6415012427411a989a.png?size=1024",
    "pos": "C",
    "team": "BallHog Elite",
    "role": "",
@@ -2792,6 +2757,20 @@ window.PBL_DATA = {
    "img": "https://cdn.discordapp.com/avatars/1410761302779101245/9130c1150ab1e87664974fa554fc17d5.png?size=1024",
    "pos": "SG",
    "team": "DEATH SQUAD",
+   "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "trst",
+   "rbx": "trst",
+   "rbx_id": 2465070,
+   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-1FA0B34D80D4752577EAD7B4CDE8DDA4-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "pos": "SG",
+   "team": "Bullets",
    "role": "",
    "fa": false,
    "suspended": false,
@@ -3368,7 +3347,7 @@ window.PBL_DATA = {
    {
     "player": "egoVoltic",
     "pos": "C",
-    "avatar": "https://cdn.discordapp.com/avatars/725442060005539900/3cb99636916b904f90f776db48a7c2e8.png?size=1024",
+    "avatar": "https://cdn.discordapp.com/avatars/725442060005539900/fa5ee7b41d75e969e7f7885f2319afc7.png?size=1024",
     "rr": 900,
     "placed": false,
     "games": 0,
@@ -3382,7 +3361,7 @@ window.PBL_DATA = {
    {
     "player": "731Phantomz (@kdout12)",
     "pos": "SG",
-    "avatar": "https://cdn.discordapp.com/avatars/1535688013219233875/d3f97735256a66eeaae33f7a5e365193.png?size=1024",
+    "avatar": "https://cdn.discordapp.com/avatars/1535688013219233875/8a01ea01645a171057a7bf998df500aa.png?size=1024",
     "rr": 900,
     "placed": false,
     "games": 0,

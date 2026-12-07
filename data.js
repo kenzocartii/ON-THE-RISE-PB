@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-07T19:56:39+00:00",
+ "updated": "2026-12-07T19:56:54+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -251,14 +251,15 @@ window.PBL_DATA = {
   },
   {
    "name": "United Elite",
-   "complete": false,
-   "size": 4,
+   "complete": true,
+   "size": 5,
    "logo": "logos/01635b5dee08.png",
    "captain": "Teggy (@teggyrocks1374) \u00b7 SG",
    "players": [
     "Sae (@zxjustinchzx) \u00b7 SF",
     "VIVID_BENNY (@bennytootuff) \u00b7 PF",
-    "tojivictim3 (@bigbird_chicken) \u00b7 C"
+    "tojivictim3 (@bigbird_chicken) \u00b7 C",
+    "\u2022No.1 Blitz\u2022 \u00b7 PG"
    ],
    "points": 0,
    "qualified": false,
@@ -768,7 +769,7 @@ window.PBL_DATA = {
   "United Elite": {
    "logo": "logos/01635b5dee08.png",
    "points": 0,
-   "complete": false,
+   "complete": true,
    "qualified": false,
    "players": [
     {
@@ -792,6 +793,12 @@ window.PBL_DATA = {
     {
      "name": "tojivictim3 (@bigbird_chicken)",
      "pos": "C",
+     "cap": false,
+     "co": false
+    },
+    {
+     "name": "\u2022No.1 Blitz\u2022",
+     "pos": "PG",
      "cap": false,
      "co": false
     }
@@ -2137,6 +2144,20 @@ window.PBL_DATA = {
    "img": "https://cdn.discordapp.com/avatars/558505939913670666/4baf2768d359b7309d6907146ed49cef.png?size=1024",
    "pos": "SG",
    "team": "BEASTCOAST",
+   "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "\u2022No.1 Blitz\u2022",
+   "rbx": "\u2022No.1 Blitz\u2022",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/805420087884513291/00fc618715f079364a3928129999c006.png?size=1024",
+   "pos": "PG",
+   "team": "United Elite",
    "role": "",
    "fa": false,
    "suspended": false,

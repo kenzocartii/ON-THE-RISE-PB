@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-07T18:57:15+00:00",
+ "updated": "2026-12-07T19:29:44+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -242,12 +242,10 @@ window.PBL_DATA = {
   {
    "name": "TWEAKERS",
    "complete": false,
-   "size": 2,
+   "size": 1,
    "logo": "logos/5c279d70c0f4.jpg",
-   "captain": "Slattcjx (@SpiritualJacksonII) \u00b7 PG",
-   "players": [
-    "bulldawglover \u00b7 PF"
-   ],
+   "captain": "bulldawglover \u00b7 PF",
+   "players": [],
    "points": 0,
    "qualified": false,
    "registered": false
@@ -767,15 +765,9 @@ window.PBL_DATA = {
    "qualified": false,
    "players": [
     {
-     "name": "Slattcjx (@SpiritualJacksonII)",
-     "pos": "PG",
-     "cap": true,
-     "co": false
-    },
-    {
      "name": "bulldawglover",
      "pos": "PF",
-     "cap": false,
+     "cap": true,
      "co": false
     }
    ]
@@ -1382,7 +1374,7 @@ window.PBL_DATA = {
    "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-9369B92960889E484D173AFF2ADCE2F2-Png/150/150/AvatarHeadshot/Png/noFilter",
    "pos": "PF",
    "team": "TWEAKERS",
-   "role": "",
+   "role": "C",
    "fa": false,
    "suspended": false,
    "build": null,
@@ -1880,20 +1872,6 @@ window.PBL_DATA = {
    "activity": null
   },
   {
-   "name": "Slattcjx (@SpiritualJacksonII)",
-   "rbx": "@SpiritualJacksonII",
-   "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1000176654414528562/db60c389bf082ebcff40474340be3d52.png?size=1024",
-   "pos": "PG",
-   "team": "TWEAKERS",
-   "role": "C",
-   "fa": false,
-   "suspended": false,
-   "build": null,
-   "ovr": null,
-   "activity": null
-  },
-  {
    "name": "slayr (@DesiredBuiId)",
    "rbx": "@DesiredBuiId",
    "rbx_id": null,
@@ -2301,11 +2279,25 @@ window.PBL_DATA = {
   "games": [],
   "recent": [
    {
+    "id": 13,
+    "head": "MAIN DRAW \u00b7 WINNERS R1 \u00b7 GAME M13",
+    "time": "2026-12-02T03:30:00+00:00",
+    "stream": null,
+    "link": null
+   },
+   {
     "id": 4,
     "head": "GROUP B \u00b7 ROUND 1 \u00b7 GAME M4",
     "time": "2026-11-23T03:00:00+00:00",
     "stream": "etomi (@kbmcd)",
     "link": "https://www.twitch.tv/etomi_i"
+   },
+   {
+    "id": 14,
+    "head": "MAIN DRAW \u00b7 WINNERS R1 \u00b7 GAME M14",
+    "time": null,
+    "stream": null,
+    "link": null
    },
    {
     "id": 6,
@@ -2348,7 +2340,7 @@ window.PBL_DATA = {
    "tz": "ET"
   },
   "agree_hours": 48,
-  "stage_end": "2026-12-02T23:33:12+00:00"
+  "stage_end": null
  },
  "rules": {
   "cards": [

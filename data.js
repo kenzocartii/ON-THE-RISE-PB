@@ -1,16 +1,15 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-07T19:29:44+00:00",
+ "updated": "2026-12-07T19:40:20+00:00",
  "teams": [
   {
    "name": "336FN",
-   "complete": true,
-   "size": 5,
+   "complete": false,
+   "size": 4,
    "logo": "logos/287415d3bfe6.png",
    "captain": "Attorney (@attorney) \u00b7 C",
    "players": [
     "BreezyVert (@BalmainSpecialist) \u00b7 SG",
-    "JusticeFor336 (@banbliqky) \u00b7 SF",
     "wazzabi \u00b7 PG",
     "chasedown (@uufaailen) \u00b7 SF"
    ],
@@ -295,7 +294,7 @@ window.PBL_DATA = {
   "336FN": {
    "logo": "logos/287415d3bfe6.png",
    "points": 0,
-   "complete": true,
+   "complete": false,
    "qualified": false,
    "players": [
     {
@@ -309,12 +308,6 @@ window.PBL_DATA = {
      "pos": "SG",
      "cap": false,
      "co": false
-    },
-    {
-     "name": "JusticeFor336 (@banbliqky)",
-     "pos": "SF",
-     "cap": false,
-     "co": true
     },
     {
      "name": "wazzabi",
@@ -1571,20 +1564,6 @@ window.PBL_DATA = {
    "pos": "PG",
    "team": "DemBoyz Elite",
    "role": "",
-   "fa": false,
-   "suspended": false,
-   "build": null,
-   "ovr": null,
-   "activity": null
-  },
-  {
-   "name": "JusticeFor336 (@banbliqky)",
-   "rbx": "@banbliqky",
-   "rbx_id": null,
-   "img": "https://cdn.discordapp.com/embed/avatars/2.png",
-   "pos": "SF",
-   "team": "336FN",
-   "role": "CC",
    "fa": false,
    "suspended": false,
    "build": null,

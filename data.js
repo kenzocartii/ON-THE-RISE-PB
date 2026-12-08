@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-07T19:56:54+00:00",
+ "updated": "2026-12-08T03:00:38+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -223,17 +223,6 @@ window.PBL_DATA = {
    "players": [
     "givemeluck (@rqpwlekfjwlwlw) \u00b7 SF"
    ],
-   "points": 0,
-   "qualified": false,
-   "registered": false
-  },
-  {
-   "name": "Toronto Grim Reapers",
-   "complete": false,
-   "size": 1,
-   "logo": "logos/b0e043e8564a.jpg",
-   "captain": "salihouposeidon7 \u00b7 SF",
-   "players": [],
    "points": 0,
    "qualified": false,
    "registered": false
@@ -738,20 +727,6 @@ window.PBL_DATA = {
     }
    ]
   },
-  "Toronto Grim Reapers": {
-   "logo": "logos/b0e043e8564a.jpg",
-   "points": 0,
-   "complete": false,
-   "qualified": false,
-   "players": [
-    {
-     "name": "salihouposeidon7",
-     "pos": "SF",
-     "cap": true,
-     "co": false
-    }
-   ]
-  },
   "TWEAKERS": {
    "logo": "logos/5c279d70c0f4.jpg",
    "points": 0,
@@ -925,11 +900,6 @@ window.PBL_DATA = {
    },
    {
     "team": "Team Ego",
-    "points": 0,
-    "qualified": false
-   },
-   {
-    "team": "Toronto Grim Reapers",
     "points": 0,
     "qualified": false
    },
@@ -1441,7 +1411,7 @@ window.PBL_DATA = {
    "name": "egoVoltic",
    "rbx": "egoVoltic",
    "rbx_id": 446503640,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-7DBF19E1E603BCD4B952EA95574D08C9-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-89DA698DF6F07EC21FFA1414D0CE5D5D-Png/150/150/AvatarHeadshot/Png/noFilter",
    "pos": "C",
    "team": "Team Ego",
    "role": "C",
@@ -1525,7 +1495,7 @@ window.PBL_DATA = {
    "name": "isoraq (@ireapgds)",
    "rbx": "@ireapgds",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1562018583867822122/934a9f656d6bbee494758c5e343f14e2.png?size=1024",
+   "img": "https://cdn.discordapp.com/embed/avatars/4.png",
    "pos": "SF",
    "team": null,
    "role": "",
@@ -1802,20 +1772,6 @@ window.PBL_DATA = {
    "activity": null
   },
   {
-   "name": "salihouposeidon7",
-   "rbx": "salihouposeidon7",
-   "rbx_id": 1557543039,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-3ACEA26E4BB511D25A9F9B8248212402-Png/150/150/AvatarHeadshot/Png/noFilter",
-   "pos": "SF",
-   "team": "Toronto Grim Reapers",
-   "role": "C",
-   "fa": false,
-   "suspended": false,
-   "build": null,
-   "ovr": null,
-   "activity": null
-  },
-  {
    "name": "shmegma (@megamav123123)",
    "rbx": "@megamav123123",
    "rbx_id": null,
@@ -1889,7 +1845,7 @@ window.PBL_DATA = {
    "name": "sunny (@dummy_fresh)",
    "rbx": "@dummy_fresh",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/301769769907126272/62643d8bb727ceb634142e5dd59475bb.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/301769769907126272/74c5e09aec27c53833f2dc317e00cace.png?size=1024",
    "pos": "PG",
    "team": "BEASTCOAST",
    "role": "",
@@ -2071,7 +2027,7 @@ window.PBL_DATA = {
    "name": "wel (@wel1of1)",
    "rbx": "@wel1of1",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/976219793399115777/454236a1c9289345cb163a5c210470ae.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/976219793399115777/46be5d7a8ba17540f898d250f0c8f844.png?size=1024",
    "pos": "PG",
    "team": "DemBoyz Elite",
    "role": "",
@@ -2099,7 +2055,7 @@ window.PBL_DATA = {
    "name": "xim (@ximishacking)",
    "rbx": "@ximishacking",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/924007246650810448/1c4cf6387247813183851acdeb801a3a.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/924007246650810448/478c2c61c9907dcd22436967e70e9bbe.png?size=1024",
    "pos": "PF",
    "team": "DEATH SQUAD",
    "role": "",

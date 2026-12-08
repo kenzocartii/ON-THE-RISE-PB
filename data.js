@@ -1,15 +1,14 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-08T03:00:38+00:00",
+ "updated": "2026-12-08T06:08:55+00:00",
  "teams": [
   {
    "name": "336FN",
    "complete": false,
-   "size": 4,
+   "size": 3,
    "logo": "logos/287415d3bfe6.png",
-   "captain": "Attorney (@attorney) \u00b7 C",
+   "captain": "BreezyVert (@BalmainSpecialist) \u00b7 SG",
    "players": [
-    "BreezyVert (@BalmainSpecialist) \u00b7 SG",
     "wazzabi \u00b7 PG",
     "chasedown (@uufaailen) \u00b7 SF"
    ],
@@ -288,15 +287,9 @@ window.PBL_DATA = {
    "qualified": false,
    "players": [
     {
-     "name": "Attorney (@attorney)",
-     "pos": "C",
-     "cap": true,
-     "co": false
-    },
-    {
      "name": "BreezyVert (@BalmainSpecialist)",
      "pos": "SG",
-     "cap": false,
+     "cap": true,
      "co": false
     },
     {
@@ -1259,8 +1252,8 @@ window.PBL_DATA = {
    "rbx_id": null,
    "img": "https://cdn.discordapp.com/avatars/967480182724255764/ea9eedde3110aa5ea7f40c6be76c11e2.png?size=1024",
    "pos": "C",
-   "team": "336FN",
-   "role": "C",
+   "team": null,
+   "role": "",
    "fa": false,
    "suspended": false,
    "build": "UNORTHODOX FIVE",
@@ -1330,7 +1323,7 @@ window.PBL_DATA = {
    "img": "https://cdn.discordapp.com/embed/avatars/0.png",
    "pos": "SG",
    "team": "336FN",
-   "role": "",
+   "role": "C",
    "fa": false,
    "suspended": false,
    "build": null,
@@ -1495,7 +1488,7 @@ window.PBL_DATA = {
    "name": "isoraq (@ireapgds)",
    "rbx": "@ireapgds",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/embed/avatars/4.png",
+   "img": "https://cdn.discordapp.com/avatars/1562018583867822122/bb38739e3b9cf11eea11c7248b7a19fc.png?size=1024",
    "pos": "SF",
    "team": null,
    "role": "",

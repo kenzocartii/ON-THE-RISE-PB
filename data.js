@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-08T23:29:02+00:00",
+ "updated": "2026-12-08T23:29:25+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -126,14 +126,15 @@ window.PBL_DATA = {
   },
   {
    "name": "Drive Nation",
-   "complete": false,
-   "size": 4,
+   "complete": true,
+   "size": 5,
    "logo": "logos/0260e54b2f8c.png",
    "captain": "shmegma (@megamav123123) \u00b7 PG",
    "players": [
     "ChunkY (@Chunkythebigboiman) \u00b7 SF",
     "AJTOCOMP11 \u00b7 SG",
-    "SoloVL (@Shadbandzzz3) \u00b7 PF"
+    "SoloVL (@Shadbandzzz3) \u00b7 PF",
+    "1lulwalkdownn \u00b7 SF"
    ],
    "points": 0,
    "qualified": false,
@@ -558,7 +559,7 @@ window.PBL_DATA = {
   "Drive Nation": {
    "logo": "logos/0260e54b2f8c.png",
    "points": 0,
-   "complete": false,
+   "complete": true,
    "qualified": false,
    "players": [
     {
@@ -582,6 +583,12 @@ window.PBL_DATA = {
     {
      "name": "SoloVL (@Shadbandzzz3)",
      "pos": "PF",
+     "cap": false,
+     "co": false
+    },
+    {
+     "name": "1lulwalkdownn",
+     "pos": "SF",
      "cap": false,
      "co": false
     }
@@ -1197,6 +1204,20 @@ window.PBL_DATA = {
  "upcoming": null,
  "byes": [],
  "players": [
+  {
+   "name": "1lulwalkdownn",
+   "rbx": "1lulwalkdownn",
+   "rbx_id": 4042952051,
+   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-ACF207E756948AC100A1C6A6DDC4A197-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "pos": "SF",
+   "team": "Drive Nation",
+   "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
   {
    "name": "22s (@ForgiveGP)",
    "rbx": "@ForgiveGP",

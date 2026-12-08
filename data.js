@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-08T06:08:55+00:00",
+ "updated": "2026-12-08T12:16:06+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -256,11 +256,10 @@ window.PBL_DATA = {
   {
    "name": "VANTA ELITE",
    "complete": false,
-   "size": 3,
+   "size": 2,
    "logo": "logos/8ebeadcf56c2.png",
    "captain": "Mula (@mickbryan03) \u00b7 SF",
    "players": [
-    "m \u00b7 PG",
     "MDG_CLIPZ \u00b7 PG"
    ],
    "points": 0,
@@ -782,12 +781,6 @@ window.PBL_DATA = {
      "name": "Mula (@mickbryan03)",
      "pos": "SF",
      "cap": true,
-     "co": false
-    },
-    {
-     "name": "m",
-     "pos": "PG",
-     "cap": false,
      "co": false
     },
     {
@@ -1639,20 +1632,6 @@ window.PBL_DATA = {
    "activity": null
   },
   {
-   "name": "m",
-   "rbx": "m",
-   "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1317913293020463167/0a04dd2a623319d5d79ae6440dbc5917.png?size=1024",
-   "pos": "PG",
-   "team": "VANTA ELITE",
-   "role": "",
-   "fa": false,
-   "suspended": false,
-   "build": null,
-   "ovr": null,
-   "activity": null
-  },
-  {
    "name": "Madallulandrew",
    "rbx": "Madallulandrew",
    "rbx_id": null,
@@ -1838,7 +1817,7 @@ window.PBL_DATA = {
    "name": "sunny (@dummy_fresh)",
    "rbx": "@dummy_fresh",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/301769769907126272/74c5e09aec27c53833f2dc317e00cace.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/301769769907126272/f8112aeb37988456bb8b2418796641e3.png?size=1024",
    "pos": "PG",
    "team": "BEASTCOAST",
    "role": "",

@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-08T23:02:28+00:00",
+ "updated": "2026-12-08T23:02:45+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -127,12 +127,13 @@ window.PBL_DATA = {
   {
    "name": "Drive Nation",
    "complete": false,
-   "size": 3,
+   "size": 4,
    "logo": "logos/0260e54b2f8c.png",
    "captain": "shmegma (@megamav123123) \u00b7 PG",
    "players": [
     "ChunkY (@Chunkythebigboiman) \u00b7 SF",
-    "AJTOCOMP11 \u00b7 SG"
+    "AJTOCOMP11 \u00b7 SG",
+    "SoloVL (@Shadbandzzz3) \u00b7 PF"
    ],
    "points": 0,
    "qualified": false,
@@ -575,6 +576,12 @@ window.PBL_DATA = {
     {
      "name": "AJTOCOMP11",
      "pos": "SG",
+     "cap": false,
+     "co": false
+    },
+    {
+     "name": "SoloVL (@Shadbandzzz3)",
+     "pos": "PF",
      "cap": false,
      "co": false
     }
@@ -1799,6 +1806,20 @@ window.PBL_DATA = {
    "img": "https://cdn.discordapp.com/avatars/896502768775340042/9493add04f06cb6415012427411a989a.png?size=1024",
    "pos": "C",
    "team": "BallHog Elite",
+   "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "SoloVL (@Shadbandzzz3)",
+   "rbx": "@Shadbandzzz3",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/1102124509118615563/baa8187f57979991d38812e415d41191.png?size=1024",
+   "pos": "PF",
+   "team": "Drive Nation",
    "role": "",
    "fa": false,
    "suspended": false,

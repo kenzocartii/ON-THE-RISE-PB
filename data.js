@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-08T23:00:52+00:00",
+ "updated": "2026-12-08T23:01:07+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -127,11 +127,12 @@ window.PBL_DATA = {
   {
    "name": "Drive Nation",
    "complete": false,
-   "size": 2,
+   "size": 3,
    "logo": "logos/0260e54b2f8c.png",
    "captain": "shmegma (@megamav123123) \u00b7 PG",
    "players": [
-    "ChunkY (@Chunkythebigboiman) \u00b7 SF"
+    "ChunkY (@Chunkythebigboiman) \u00b7 SF",
+    "AJTOCOMP11 \u00b7 SG"
    ],
    "points": 0,
    "qualified": false,
@@ -568,6 +569,12 @@ window.PBL_DATA = {
     {
      "name": "ChunkY (@Chunkythebigboiman)",
      "pos": "SF",
+     "cap": false,
+     "co": false
+    },
+    {
+     "name": "AJTOCOMP11",
+     "pos": "SG",
      "cap": false,
      "co": false
     }
@@ -1233,6 +1240,20 @@ window.PBL_DATA = {
    "pos": "SG",
    "team": "DEATH SQUAD",
    "role": "C",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "AJTOCOMP11",
+   "rbx": "AJTOCOMP11",
+   "rbx_id": 12032065372,
+   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-0147BFED37C3CBA118C9C660A3A42B6E-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "pos": "SG",
+   "team": "Drive Nation",
+   "role": "",
    "fa": false,
    "suspended": false,
    "build": null,

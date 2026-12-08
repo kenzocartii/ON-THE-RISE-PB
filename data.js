@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-08T12:16:06+00:00",
+ "updated": "2026-12-08T23:00:52+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -1240,20 +1240,6 @@ window.PBL_DATA = {
    "activity": null
   },
   {
-   "name": "Attorney (@attorney)",
-   "rbx": "@attorney",
-   "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/967480182724255764/ea9eedde3110aa5ea7f40c6be76c11e2.png?size=1024",
-   "pos": "C",
-   "team": null,
-   "role": "",
-   "fa": false,
-   "suspended": false,
-   "build": "UNORTHODOX FIVE",
-   "ovr": 99,
-   "activity": 8
-  },
-  {
    "name": "Ayy3 (@elvis7788)",
    "rbx": "@elvis7788",
    "rbx_id": null,
@@ -1313,7 +1299,7 @@ window.PBL_DATA = {
    "name": "BreezyVert (@BalmainSpecialist)",
    "rbx": "@BalmainSpecialist",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/embed/avatars/0.png",
+   "img": "https://cdn.discordapp.com/avatars/1152798151158272020/774042860c03c7f79b1096f9c1f73805.png?size=1024",
    "pos": "SG",
    "team": "336FN",
    "role": "C",
@@ -1537,7 +1523,7 @@ window.PBL_DATA = {
    "name": "JustOneIsaiah",
    "rbx": "JustOneIsaiah",
    "rbx_id": 1650150670,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-F9E3D0ACA1D123F4854C91D0161FDFFF-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-4E48C80395FDC7A6F85E3AC3424BDB99-Png/150/150/AvatarHeadshot/Png/noFilter",
    "pos": "SF",
    "team": "BallHog Elite",
    "role": "",
@@ -1999,7 +1985,7 @@ window.PBL_DATA = {
    "name": "wel (@wel1of1)",
    "rbx": "@wel1of1",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/976219793399115777/46be5d7a8ba17540f898d250f0c8f844.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/976219793399115777/32d4efcf09d307b0689fe4d4f1e44439.png?size=1024",
    "pos": "PG",
    "team": "DemBoyz Elite",
    "role": "",

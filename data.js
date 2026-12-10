@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-10T03:21:21+00:00",
+ "updated": "2026-12-10T21:35:10+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -106,7 +106,7 @@ window.PBL_DATA = {
    ],
    "points": 0,
    "qualified": false,
-   "registered": false
+   "registered": true
   },
   {
    "name": "DemBoyz Elite",
@@ -953,7 +953,8 @@ window.PBL_DATA = {
    "BEASTCOAST",
    "BallHog Elite",
    "United Elite",
-   "Drive Nation"
+   "Drive Nation",
+   "DEATH SQUAD"
   ]
  },
  "stage": "signups",
@@ -1326,20 +1327,6 @@ window.PBL_DATA = {
    "activity": null
   },
   {
-   "name": "Black (@samuelbrogod)",
-   "rbx": "@samuelbrogod",
-   "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/927015202489245736/50697e9414cb8cbe22bfa7ec593d8c60.png?size=1024",
-   "pos": "PG",
-   "team": null,
-   "role": "",
-   "fa": true,
-   "suspended": false,
-   "build": "3-level architect",
-   "ovr": 94,
-   "activity": 6
-  },
-  {
    "name": "Bramma (@ImBramma)",
    "rbx": "@ImBramma",
    "rbx_id": null,
@@ -1357,7 +1344,7 @@ window.PBL_DATA = {
    "name": "BreezyVert (@BalmainSpecialist)",
    "rbx": "@BalmainSpecialist",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1152798151158272020/774042860c03c7f79b1096f9c1f73805.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1152798151158272020/f0f8462d87950fe63bb48ae5b0ada431.png?size=1024",
    "pos": "SG",
    "team": "336FN",
    "role": "C",
@@ -1455,7 +1442,7 @@ window.PBL_DATA = {
    "name": "Empty (@Empty1236777)",
    "rbx": "@Empty1236777",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1269863449102389299/0619e44eca88b5a55d3d63b166e93d08.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1269863449102389299/b4095163d26348047ea5adc41c4912f8.png?size=1024",
    "pos": "SG",
    "team": "DEATH SQUAD",
    "role": "",
@@ -1581,7 +1568,7 @@ window.PBL_DATA = {
    "name": "JustOneIsaiah",
    "rbx": "JustOneIsaiah",
    "rbx_id": 1650150670,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-4E48C80395FDC7A6F85E3AC3424BDB99-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "img": "https://cdn.discordapp.com/avatars/792103211770052648/f41ddf0c66faf996a216b6d69e30a1bd.png?size=1024",
    "pos": "SF",
    "team": "BallHog Elite",
    "role": "",
@@ -2155,7 +2142,7 @@ window.PBL_DATA = {
    "name": "\u2022No.1 Blitz\u2022",
    "rbx": "\u2022No.1 Blitz\u2022",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/805420087884513291/00fc618715f079364a3928129999c006.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/805420087884513291/280a6577df5bc6d133d563ddd6523173.png?size=1024",
    "pos": "PG",
    "team": "United Elite",
    "role": "",
@@ -2616,7 +2603,7 @@ window.PBL_DATA = {
    "logo": "logos/c7496de12027.png",
    "date": null,
    "champion": null,
-   "teams": 4,
+   "teams": 5,
    "current": true
   },
   {

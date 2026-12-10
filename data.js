@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-10T01:05:19+00:00",
+ "updated": "2026-12-10T02:04:54+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -255,7 +255,7 @@ window.PBL_DATA = {
    ],
    "points": 0,
    "qualified": false,
-   "registered": false
+   "registered": true
   },
   {
    "name": "VANTA ELITE",
@@ -951,7 +951,8 @@ window.PBL_DATA = {
   "points": "1st: 300 \u00b7 2nd: 210 \u00b7 3rd: 150 \u00b7 4th: 120 \u00b7 5th-6th: 75 \u00b7 7th-8th: 45 \u00b7 9th-12th: 30 \u00b7 13th-16th: 15 \u00b7 17th-24th: 10 \u00b7 25th-32nd: 5",
   "entrants": [
    "BEASTCOAST",
-   "BallHog Elite"
+   "BallHog Elite",
+   "United Elite"
   ]
  },
  "stage": "signups",
@@ -2614,7 +2615,7 @@ window.PBL_DATA = {
    "logo": "logos/c7496de12027.png",
    "date": null,
    "champion": null,
-   "teams": 2,
+   "teams": 3,
    "current": true
   },
   {

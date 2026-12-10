@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-10T02:04:54+00:00",
+ "updated": "2026-12-10T03:21:21+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -138,7 +138,7 @@ window.PBL_DATA = {
    ],
    "points": 0,
    "qualified": false,
-   "registered": false
+   "registered": true
   },
   {
    "name": "Dynamic Elite",
@@ -952,7 +952,8 @@ window.PBL_DATA = {
   "entrants": [
    "BEASTCOAST",
    "BallHog Elite",
-   "United Elite"
+   "United Elite",
+   "Drive Nation"
   ]
  },
  "stage": "signups",
@@ -2615,7 +2616,7 @@ window.PBL_DATA = {
    "logo": "logos/c7496de12027.png",
    "date": null,
    "champion": null,
-   "teams": 3,
+   "teams": 4,
    "current": true
   },
   {

@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-08T23:29:25+00:00",
+ "updated": "2026-12-10T01:05:19+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -243,14 +243,15 @@ window.PBL_DATA = {
   {
    "name": "United Elite",
    "complete": true,
-   "size": 5,
+   "size": 6,
    "logo": "logos/01635b5dee08.png",
    "captain": "Teggy (@teggyrocks1374) \u00b7 SG",
    "players": [
     "Sae (@zxjustinchzx) \u00b7 SF",
     "VIVID_BENNY (@bennytootuff) \u00b7 PF",
     "tojivictim3 (@bigbird_chicken) \u00b7 C",
-    "\u2022No.1 Blitz\u2022 \u00b7 PG"
+    "\u2022No.1 Blitz\u2022 \u00b7 PG",
+    "Xenvsp (@braebrae47321) \u00b7 SF"
    ],
    "points": 0,
    "qualified": false,
@@ -787,6 +788,12 @@ window.PBL_DATA = {
     {
      "name": "\u2022No.1 Blitz\u2022",
      "pos": "PG",
+     "cap": false,
+     "co": false
+    },
+    {
+     "name": "Xenvsp (@braebrae47321)",
+     "pos": "SF",
      "cap": false,
      "co": false
     }
@@ -1544,7 +1551,7 @@ window.PBL_DATA = {
    "name": "jacami (@JaCamii2)",
    "rbx": "@JaCamii2",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1102132964206321704/34aa5dae39512323713316f1e2e631d8.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1102132964206321704/34e0a1c33a1d005c57386c22863a9af6.png?size=1024",
    "pos": "",
    "team": "BallHog Elite",
    "role": "C",
@@ -2065,6 +2072,20 @@ window.PBL_DATA = {
    "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-9556129AD246036A743CB535AD9DCC51-Png/150/150/AvatarHeadshot/Png/noFilter",
    "pos": "SF",
    "team": "BallHog Elite",
+   "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "Xenvsp (@braebrae47321)",
+   "rbx": "@braebrae47321",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/947962042281762826/faa656580780e5b6fdcbb362dc2eea18.png?size=1024",
+   "pos": "SF",
+   "team": "United Elite",
    "role": "",
    "fa": false,
    "suspended": false,

@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-10T21:35:10+00:00",
+ "updated": "2026-12-11T23:01:49+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -189,7 +189,7 @@ window.PBL_DATA = {
    ],
    "points": 0,
    "qualified": false,
-   "registered": false
+   "registered": true
   },
   {
    "name": "Reapas",
@@ -954,7 +954,8 @@ window.PBL_DATA = {
    "BallHog Elite",
    "United Elite",
    "Drive Nation",
-   "DEATH SQUAD"
+   "DEATH SQUAD",
+   "Minnesota Huskies"
   ]
  },
  "stage": "signups",
@@ -1442,7 +1443,7 @@ window.PBL_DATA = {
    "name": "Empty (@Empty1236777)",
    "rbx": "@Empty1236777",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1269863449102389299/b4095163d26348047ea5adc41c4912f8.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1269863449102389299/261015d8bbd4c41b53f204ca5c62245e.png?size=1024",
    "pos": "SG",
    "team": "DEATH SQUAD",
    "role": "",
@@ -1568,7 +1569,7 @@ window.PBL_DATA = {
    "name": "JustOneIsaiah",
    "rbx": "JustOneIsaiah",
    "rbx_id": 1650150670,
-   "img": "https://cdn.discordapp.com/avatars/792103211770052648/f41ddf0c66faf996a216b6d69e30a1bd.png?size=1024",
+   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-6F771CCA0B8EDBAEC262EBBAE2C59972-Png/150/150/AvatarHeadshot/Png/noFilter",
    "pos": "SF",
    "team": "BallHog Elite",
    "role": "",
@@ -1666,7 +1667,7 @@ window.PBL_DATA = {
    "name": "Madallulandrew",
    "rbx": "Madallulandrew",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1069172834938662952/a208b0abd4e34e2ebe666451c304901e.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1069172834938662952/072c5cc086b674550fcad3158b5cb65c.png?size=1024",
    "pos": "C",
    "team": "BallHog Elite",
    "role": "",
@@ -1736,7 +1737,7 @@ window.PBL_DATA = {
    "name": "offyachest (@vbChief)",
    "rbx": "@vbChief",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1312324370282319903/203216795dab5928b10e48cbf79f8775.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1312324370282319903/dbc0af2c48995de77d0fdd0ddf9a0488.png?size=1024",
    "pos": "C",
    "team": "BEASTCOAST",
    "role": "",
@@ -1890,7 +1891,7 @@ window.PBL_DATA = {
    "name": "Teggy (@teggyrocks1374)",
    "rbx": "@teggyrocks1374",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/992989981918371891/1e84753179e71d96596415efe9c86ee4.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/992989981918371891/12e1dcf53a87dccf2c4ffd8c78b81dc5.png?size=1024",
    "pos": "SG",
    "team": "United Elite",
    "role": "C",
@@ -2603,7 +2604,7 @@ window.PBL_DATA = {
    "logo": "logos/c7496de12027.png",
    "date": null,
    "champion": null,
-   "teams": 5,
+   "teams": 6,
    "current": true
   },
   {

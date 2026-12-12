@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-12T00:23:36+00:00",
+ "updated": "2026-12-12T00:24:51+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -949,8 +949,8 @@ window.PBL_DATA = {
  "tourney": {
   "name": "FROSTBITE FRENZY",
   "kind": "event",
-  "open": true,
-  "closes": "12/3 5 PM EST",
+  "open": false,
+  "closes": null,
   "logo": "logos/c7496de12027.png",
   "winner_qualifies": true,
   "lcq_spots": null,
@@ -965,7 +965,7 @@ window.PBL_DATA = {
    "Minnesota Huskies"
   ]
  },
- "stage": "signups",
+ "stage": null,
  "swiss": null,
  "groups": null,
  "main": null,

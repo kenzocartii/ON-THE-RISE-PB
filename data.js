@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-12T00:26:02+00:00",
+ "updated": "2026-12-12T00:32:09+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -965,12 +965,166 @@ window.PBL_DATA = {
    "Minnesota Huskies"
   ]
  },
- "stage": "drawing",
+ "stage": "groups",
  "swiss": null,
- "groups": null,
+ "groups": {
+  "advance": 2,
+  "size": 3,
+  "list": [
+   {
+    "name": "Group A",
+    "table": [
+     {
+      "team": "Drive Nation",
+      "w": 0,
+      "l": 0,
+      "pd": 0,
+      "qualified": false
+     },
+     {
+      "team": "United Elite",
+      "w": 0,
+      "l": 0,
+      "pd": 0,
+      "qualified": false
+     },
+     {
+      "team": "BEASTCOAST",
+      "w": 0,
+      "l": 0,
+      "pd": 0,
+      "qualified": false
+     }
+    ],
+    "matches": [
+     {
+      "id": 1,
+      "round": 1,
+      "a": "BEASTCOAST",
+      "b": "Drive Nation",
+      "winner": null,
+      "score": null,
+      "box": []
+     },
+     {
+      "id": 2,
+      "round": 2,
+      "a": "United Elite",
+      "b": "Drive Nation",
+      "winner": null,
+      "score": null,
+      "box": []
+     },
+     {
+      "id": 3,
+      "round": 3,
+      "a": "United Elite",
+      "b": "BEASTCOAST",
+      "winner": null,
+      "score": null,
+      "box": []
+     }
+    ]
+   },
+   {
+    "name": "Group B",
+    "table": [
+     {
+      "team": "DEATH SQUAD",
+      "w": 0,
+      "l": 0,
+      "pd": 0,
+      "qualified": false
+     },
+     {
+      "team": "BallHog Elite",
+      "w": 0,
+      "l": 0,
+      "pd": 0,
+      "qualified": false
+     },
+     {
+      "team": "Minnesota Huskies",
+      "w": 0,
+      "l": 0,
+      "pd": 0,
+      "qualified": false
+     }
+    ],
+    "matches": [
+     {
+      "id": 4,
+      "round": 1,
+      "a": "BallHog Elite",
+      "b": "Minnesota Huskies",
+      "winner": null,
+      "score": null,
+      "box": []
+     },
+     {
+      "id": 5,
+      "round": 2,
+      "a": "DEATH SQUAD",
+      "b": "Minnesota Huskies",
+      "winner": null,
+      "score": null,
+      "box": []
+     },
+     {
+      "id": 6,
+      "round": 3,
+      "a": "DEATH SQUAD",
+      "b": "BallHog Elite",
+      "winner": null,
+      "score": null,
+      "box": []
+     }
+    ]
+   }
+  ]
+ },
  "main": null,
  "champion": null,
- "draw_at": "2026-12-12T00:30:57+00:00",
+ "draw": {
+  "seeds": [
+   "United Elite",
+   "DEATH SQUAD"
+  ],
+  "pd": {
+   "United Elite": 0,
+   "DEATH SQUAD": 0,
+   "BallHog Elite": 0,
+   "BEASTCOAST": 0,
+   "Drive Nation": 0,
+   "Minnesota Huskies": 0
+  },
+  "rec": {
+   "United Elite": [
+    0,
+    0
+   ],
+   "DEATH SQUAD": [
+    0,
+    0
+   ],
+   "BallHog Elite": [
+    0,
+    0
+   ],
+   "BEASTCOAST": [
+    0,
+    0
+   ],
+   "Drive Nation": [
+    0,
+    0
+   ],
+   "Minnesota Huskies": [
+    0,
+    0
+   ]
+  }
+ },
  "games": [],
  "stats": {
   "tournament_name": "FROSTBITE FRENZY",
@@ -2284,17 +2438,94 @@ window.PBL_DATA = {
   "analysis": [],
   "posts": []
  },
- "events": [
-  {
-   "kind": "draw",
-   "label": "Live draw \u00b7 FROSTBITE FRENZY",
-   "at": "2026-12-12T00:30:57+00:00",
-   "where": "#bracket on Discord",
-   "live": true
-  }
- ],
+ "events": [],
  "schedule": {
-  "games": [],
+  "games": [
+   {
+    "id": 4,
+    "head": "GROUP B \u00b7 ROUND 1 \u00b7 GAME M4",
+    "label": "Group B \u00b7 round 1",
+    "a": "BallHog Elite",
+    "b": "Minnesota Huskies",
+    "time": "2026-11-23T03:00:00+00:00",
+    "deadline": "2026-11-24T01:52:59+00:00",
+    "stream": "etomi (@kbmcd)",
+    "link": "https://www.twitch.tv/etomi_i",
+    "tracked": false,
+    "on_air": false,
+    "arena": "kenzocartii beastcoast"
+   },
+   {
+    "id": 3,
+    "head": "GROUP A \u00b7 ROUND 3 \u00b7 GAME M3",
+    "label": "Group A \u00b7 round 3",
+    "a": "United Elite",
+    "b": "BEASTCOAST",
+    "time": null,
+    "deadline": "2026-11-24T21:17:12+00:00",
+    "stream": null,
+    "link": null,
+    "tracked": false,
+    "on_air": false,
+    "arena": null
+   },
+   {
+    "id": 5,
+    "head": "GROUP B \u00b7 ROUND 2 \u00b7 GAME M5",
+    "label": "Group B \u00b7 round 2",
+    "a": "DEATH SQUAD",
+    "b": "Minnesota Huskies",
+    "time": null,
+    "deadline": "2026-11-24T21:31:20+00:00",
+    "stream": null,
+    "link": null,
+    "tracked": false,
+    "on_air": false,
+    "arena": null
+   },
+   {
+    "id": 6,
+    "head": "GROUP B \u00b7 ROUND 3 \u00b7 GAME M6",
+    "label": "Group B \u00b7 round 3",
+    "a": "DEATH SQUAD",
+    "b": "BallHog Elite",
+    "time": null,
+    "deadline": "2026-11-24T21:31:27+00:00",
+    "stream": null,
+    "link": null,
+    "tracked": false,
+    "on_air": false,
+    "arena": null
+   },
+   {
+    "id": 2,
+    "head": "GROUP A \u00b7 ROUND 2 \u00b7 GAME M2",
+    "label": "Group A \u00b7 round 2",
+    "a": "United Elite",
+    "b": "Drive Nation",
+    "time": null,
+    "deadline": "2026-11-26T18:38:56+00:00",
+    "stream": null,
+    "link": null,
+    "tracked": false,
+    "on_air": false,
+    "arena": null
+   },
+   {
+    "id": 1,
+    "head": "GROUP A \u00b7 ROUND 1 \u00b7 GAME M1",
+    "label": "Group A \u00b7 round 1",
+    "a": "BEASTCOAST",
+    "b": "Drive Nation",
+    "time": null,
+    "deadline": "2026-11-27T04:08:04+00:00",
+    "stream": "WFRezkin3K",
+    "link": "https://www.twitch.tv/rezkin3k",
+    "tracked": false,
+    "on_air": false,
+    "arena": "TBD"
+   }
+  ],
   "recent": [
    {
     "id": 13,

@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-11T23:01:49+00:00",
+ "updated": "2026-12-12T00:23:36+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -178,14 +178,15 @@ window.PBL_DATA = {
   },
   {
    "name": "Minnesota Huskies",
-   "complete": false,
-   "size": 4,
+   "complete": true,
+   "size": 5,
    "logo": "logos/973ec8c75a40.png",
    "captain": "vjunior (@BestBoyNugget) \u00b7 C",
    "players": [
     "drxvc \u00b7 PG",
     "2zmex \u00b7 PF",
-    "Tiq \u00b7 SG"
+    "Tiq \u00b7 SG",
+    "Splatx10 \u00b7 SF"
    ],
    "points": 0,
    "qualified": false,
@@ -652,7 +653,7 @@ window.PBL_DATA = {
   "Minnesota Huskies": {
    "logo": "logos/973ec8c75a40.png",
    "points": 0,
-   "complete": false,
+   "complete": true,
    "qualified": false,
    "players": [
     {
@@ -676,6 +677,12 @@ window.PBL_DATA = {
     {
      "name": "Tiq",
      "pos": "SG",
+     "cap": false,
+     "co": false
+    },
+    {
+     "name": "Splatx10",
+     "pos": "SF",
      "cap": false,
      "co": false
     }
@@ -1853,6 +1860,20 @@ window.PBL_DATA = {
    "pos": "C",
    "team": "DemBoyz Elite",
    "role": "C",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "Splatx10",
+   "rbx": "Splatx10",
+   "rbx_id": 5636925093,
+   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-FFFA15405D0982EA500F7A73BDFCBEF5-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "pos": "SF",
+   "team": "Minnesota Huskies",
+   "role": "",
    "fa": false,
    "suspended": false,
    "build": null,

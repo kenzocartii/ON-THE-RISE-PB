@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-12T00:24:51+00:00",
+ "updated": "2026-12-12T00:26:02+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -965,11 +965,12 @@ window.PBL_DATA = {
    "Minnesota Huskies"
   ]
  },
- "stage": null,
+ "stage": "drawing",
  "swiss": null,
  "groups": null,
  "main": null,
  "champion": null,
+ "draw_at": "2026-12-12T00:30:57+00:00",
  "games": [],
  "stats": {
   "tournament_name": "FROSTBITE FRENZY",
@@ -2283,7 +2284,15 @@ window.PBL_DATA = {
   "analysis": [],
   "posts": []
  },
- "events": [],
+ "events": [
+  {
+   "kind": "draw",
+   "label": "Live draw \u00b7 FROSTBITE FRENZY",
+   "at": "2026-12-12T00:30:57+00:00",
+   "where": "#bracket on Discord",
+   "live": true
+  }
+ ],
  "schedule": {
   "games": [],
   "recent": [

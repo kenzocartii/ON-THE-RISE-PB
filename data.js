@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-12T00:32:09+00:00",
+ "updated": "2026-12-12T01:01:08+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -226,6 +226,17 @@ window.PBL_DATA = {
    "players": [
     "givemeluck (@rqpwlekfjwlwlw) \u00b7 SF"
    ],
+   "points": 0,
+   "qualified": false,
+   "registered": false
+  },
+  {
+   "name": "Toronto Breeze",
+   "complete": false,
+   "size": 1,
+   "logo": "logos/b2593f351b51.jpg",
+   "captain": "Xdcough5678 \u00b7 C",
+   "players": [],
    "points": 0,
    "qualified": false,
    "registered": false
@@ -748,6 +759,20 @@ window.PBL_DATA = {
     }
    ]
   },
+  "Toronto Breeze": {
+   "logo": "logos/b2593f351b51.jpg",
+   "points": 0,
+   "complete": false,
+   "qualified": false,
+   "players": [
+    {
+     "name": "Xdcough5678",
+     "pos": "C",
+     "cap": true,
+     "co": false
+    }
+   ]
+  },
   "TWEAKERS": {
    "logo": "logos/5c279d70c0f4.jpg",
    "points": 0,
@@ -921,6 +946,11 @@ window.PBL_DATA = {
    },
    {
     "team": "Team Ego",
+    "points": 0,
+    "qualified": false
+   },
+   {
+    "team": "Toronto Breeze",
     "points": 0,
     "qualified": false
    },
@@ -1125,7 +1155,86 @@ window.PBL_DATA = {
    ]
   }
  },
- "games": [],
+ "games": [
+  {
+   "id": 1,
+   "head": "GROUP A \u00b7 ROUND 1 \u00b7 GAME M1",
+   "a": "BEASTCOAST",
+   "b": "Drive Nation",
+   "time": "2026-12-13T01:00:00+00:00",
+   "stream": null,
+   "link": null,
+   "host": null,
+   "tracked": false,
+   "on_air": false,
+   "arena": null
+  },
+  {
+   "id": 4,
+   "head": "GROUP B \u00b7 ROUND 1 \u00b7 GAME M4",
+   "a": "BallHog Elite",
+   "b": "Minnesota Huskies",
+   "time": "2026-12-13T01:30:00+00:00",
+   "stream": null,
+   "link": null,
+   "host": null,
+   "tracked": false,
+   "on_air": false,
+   "arena": null
+  },
+  {
+   "id": 3,
+   "head": "GROUP A \u00b7 ROUND 3 \u00b7 GAME M3",
+   "a": "United Elite",
+   "b": "BEASTCOAST",
+   "time": "2026-12-13T02:00:00+00:00",
+   "stream": null,
+   "link": null,
+   "host": null,
+   "tracked": false,
+   "on_air": false,
+   "arena": null
+  },
+  {
+   "id": 6,
+   "head": "GROUP B \u00b7 ROUND 3 \u00b7 GAME M6",
+   "a": "DEATH SQUAD",
+   "b": "BallHog Elite",
+   "time": "2026-12-13T02:30:00+00:00",
+   "stream": null,
+   "link": null,
+   "host": null,
+   "tracked": false,
+   "on_air": false,
+   "arena": null
+  },
+  {
+   "id": 2,
+   "head": "GROUP A \u00b7 ROUND 2 \u00b7 GAME M2",
+   "a": "United Elite",
+   "b": "Drive Nation",
+   "time": "2026-12-14T01:00:00+00:00",
+   "stream": null,
+   "link": null,
+   "host": null,
+   "tracked": false,
+   "on_air": false,
+   "arena": null
+  },
+  {
+   "id": 5,
+   "head": "GROUP B \u00b7 ROUND 2 \u00b7 GAME M5",
+   "a": "DEATH SQUAD",
+   "b": "Minnesota Huskies",
+   "time": "2026-12-14T01:30:00+00:00",
+   "stream": null,
+   "link": null,
+   "host": null,
+   "tracked": false,
+   "on_air": false,
+   "arena": null
+  }
+ ],
  "stats": {
   "tournament_name": "FROSTBITE FRENZY",
   "tournament": [],
@@ -2246,6 +2355,20 @@ window.PBL_DATA = {
    "activity": null
   },
   {
+   "name": "Xdcough5678",
+   "rbx": "Xdcough5678",
+   "rbx_id": 1377897223,
+   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-FDB42B63D36E9325A70236DF4FC715D6-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "pos": "C",
+   "team": "Toronto Breeze",
+   "role": "C",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
    "name": "Xenvsp (@braebrae47321)",
    "rbx": "@braebrae47321",
    "rbx_id": null,
@@ -2442,27 +2565,13 @@ window.PBL_DATA = {
  "schedule": {
   "games": [
    {
-    "id": 4,
-    "head": "GROUP B \u00b7 ROUND 1 \u00b7 GAME M4",
-    "label": "Group B \u00b7 round 1",
-    "a": "BallHog Elite",
-    "b": "Minnesota Huskies",
-    "time": "2026-11-23T03:00:00+00:00",
-    "deadline": "2026-11-24T01:52:59+00:00",
-    "stream": "etomi (@kbmcd)",
-    "link": "https://www.twitch.tv/etomi_i",
-    "tracked": false,
-    "on_air": false,
-    "arena": "kenzocartii beastcoast"
-   },
-   {
-    "id": 3,
-    "head": "GROUP A \u00b7 ROUND 3 \u00b7 GAME M3",
-    "label": "Group A \u00b7 round 3",
-    "a": "United Elite",
-    "b": "BEASTCOAST",
-    "time": null,
-    "deadline": "2026-11-24T21:17:12+00:00",
+    "id": 1,
+    "head": "GROUP A \u00b7 ROUND 1 \u00b7 GAME M1",
+    "label": "Group A \u00b7 round 1",
+    "a": "BEASTCOAST",
+    "b": "Drive Nation",
+    "time": "2026-12-13T01:00:00+00:00",
+    "deadline": "2026-12-13T00:32:07+00:00",
     "stream": null,
     "link": null,
     "tracked": false,
@@ -2470,13 +2579,27 @@ window.PBL_DATA = {
     "arena": null
    },
    {
-    "id": 5,
-    "head": "GROUP B \u00b7 ROUND 2 \u00b7 GAME M5",
-    "label": "Group B \u00b7 round 2",
-    "a": "DEATH SQUAD",
+    "id": 4,
+    "head": "GROUP B \u00b7 ROUND 1 \u00b7 GAME M4",
+    "label": "Group B \u00b7 round 1",
+    "a": "BallHog Elite",
     "b": "Minnesota Huskies",
-    "time": null,
-    "deadline": "2026-11-24T21:31:20+00:00",
+    "time": "2026-12-13T01:30:00+00:00",
+    "deadline": "2026-12-13T00:32:18+00:00",
+    "stream": null,
+    "link": null,
+    "tracked": false,
+    "on_air": false,
+    "arena": null
+   },
+   {
+    "id": 3,
+    "head": "GROUP A \u00b7 ROUND 3 \u00b7 GAME M3",
+    "label": "Group A \u00b7 round 3",
+    "a": "United Elite",
+    "b": "BEASTCOAST",
+    "time": "2026-12-13T02:00:00+00:00",
+    "deadline": "2026-12-13T00:32:16+00:00",
     "stream": null,
     "link": null,
     "tracked": false,
@@ -2489,8 +2612,8 @@ window.PBL_DATA = {
     "label": "Group B \u00b7 round 3",
     "a": "DEATH SQUAD",
     "b": "BallHog Elite",
-    "time": null,
-    "deadline": "2026-11-24T21:31:27+00:00",
+    "time": "2026-12-13T02:30:00+00:00",
+    "deadline": "2026-12-13T00:32:26+00:00",
     "stream": null,
     "link": null,
     "tracked": false,
@@ -2503,8 +2626,8 @@ window.PBL_DATA = {
     "label": "Group A \u00b7 round 2",
     "a": "United Elite",
     "b": "Drive Nation",
-    "time": null,
-    "deadline": "2026-11-26T18:38:56+00:00",
+    "time": "2026-12-14T01:00:00+00:00",
+    "deadline": "2026-12-13T00:32:13+00:00",
     "stream": null,
     "link": null,
     "tracked": false,
@@ -2512,18 +2635,18 @@ window.PBL_DATA = {
     "arena": null
    },
    {
-    "id": 1,
-    "head": "GROUP A \u00b7 ROUND 1 \u00b7 GAME M1",
-    "label": "Group A \u00b7 round 1",
-    "a": "BEASTCOAST",
-    "b": "Drive Nation",
-    "time": null,
-    "deadline": "2026-11-27T04:08:04+00:00",
-    "stream": "WFRezkin3K",
-    "link": "https://www.twitch.tv/rezkin3k",
+    "id": 5,
+    "head": "GROUP B \u00b7 ROUND 2 \u00b7 GAME M5",
+    "label": "Group B \u00b7 round 2",
+    "a": "DEATH SQUAD",
+    "b": "Minnesota Huskies",
+    "time": "2026-12-14T01:30:00+00:00",
+    "deadline": "2026-12-13T00:32:22+00:00",
+    "stream": null,
+    "link": null,
     "tracked": false,
     "on_air": false,
-    "arena": "TBD"
+    "arena": null
    }
   ],
   "recent": [
@@ -2535,53 +2658,11 @@ window.PBL_DATA = {
     "link": null
    },
    {
-    "id": 4,
-    "head": "GROUP B \u00b7 ROUND 1 \u00b7 GAME M4",
-    "time": "2026-11-23T03:00:00+00:00",
-    "stream": "etomi (@kbmcd)",
-    "link": "https://www.twitch.tv/etomi_i"
-   },
-   {
     "id": 14,
     "head": "MAIN DRAW \u00b7 WINNERS R1 \u00b7 GAME M14",
     "time": null,
     "stream": null,
     "link": null
-   },
-   {
-    "id": 6,
-    "head": "GROUP B \u00b7 ROUND 3 \u00b7 GAME M6",
-    "time": null,
-    "stream": null,
-    "link": null
-   },
-   {
-    "id": 5,
-    "head": "GROUP B \u00b7 ROUND 2 \u00b7 GAME M5",
-    "time": null,
-    "stream": null,
-    "link": null
-   },
-   {
-    "id": 3,
-    "head": "GROUP A \u00b7 ROUND 3 \u00b7 GAME M3",
-    "time": null,
-    "stream": null,
-    "link": null
-   },
-   {
-    "id": 2,
-    "head": "GROUP A \u00b7 ROUND 2 \u00b7 GAME M2",
-    "time": null,
-    "stream": null,
-    "link": null
-   },
-   {
-    "id": 1,
-    "head": "GROUP A \u00b7 ROUND 1 \u00b7 GAME M1",
-    "time": null,
-    "stream": "WFRezkin3K",
-    "link": "https://www.twitch.tv/rezkin3k"
    }
   ],
   "preset": {
@@ -2589,7 +2670,7 @@ window.PBL_DATA = {
    "tz": "ET"
   },
   "agree_hours": 48,
-  "stage_end": null
+  "stage_end": "2026-12-15T00:32:07+00:00"
  },
  "rules": {
   "cards": [

@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-13T14:58:49+00:00",
+ "updated": "2026-12-13T16:06:46+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -226,6 +226,17 @@ window.PBL_DATA = {
    "players": [
     "givemeluck (@rqpwlekfjwlwlw) \u00b7 SF"
    ],
+   "points": 0,
+   "qualified": false,
+   "registered": false
+  },
+  {
+   "name": "Texas Longhorns",
+   "complete": false,
+   "size": 1,
+   "logo": "logos/c73e877cf953.png",
+   "captain": "B2K (@B2Kfade) \u00b7 PG",
+   "players": [],
    "points": 0,
    "qualified": false,
    "registered": false
@@ -761,6 +772,20 @@ window.PBL_DATA = {
     }
    ]
   },
+  "Texas Longhorns": {
+   "logo": "logos/c73e877cf953.png",
+   "points": 0,
+   "complete": false,
+   "qualified": false,
+   "players": [
+    {
+     "name": "B2K (@B2Kfade)",
+     "pos": "PG",
+     "cap": true,
+     "co": false
+    }
+   ]
+  },
   "Toronto Breeze": {
    "logo": "logos/b2593f351b51.jpg",
    "points": 0,
@@ -954,6 +979,11 @@ window.PBL_DATA = {
    },
    {
     "team": "Team Ego",
+    "points": 0,
+    "qualified": false
+   },
+   {
+    "team": "Texas Longhorns",
     "points": 0,
     "qualified": false
    },
@@ -1586,6 +1616,20 @@ window.PBL_DATA = {
    "pos": "PF",
    "team": "DEADEND",
    "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "B2K (@B2Kfade)",
+   "rbx": "@B2Kfade",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/1218428389556228169/370aab2af9695782458322415cf89847.png?size=1024",
+   "pos": "PG",
+   "team": "Texas Longhorns",
+   "role": "C",
    "fa": false,
    "suspended": false,
    "build": null,

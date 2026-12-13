@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-13T02:30:12+00:00",
+ "updated": "2026-12-13T02:41:44+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -171,6 +171,17 @@ window.PBL_DATA = {
    "size": 1,
    "logo": "logos/a04a5a76df12.png",
    "captain": "Mari4life (@Getmosedg) \u00b7 PG",
+   "players": [],
+   "points": 0,
+   "qualified": false,
+   "registered": false
+  },
+  {
+   "name": "Minnesota Demons",
+   "complete": false,
+   "size": 1,
+   "logo": "logos/c856e9a1efe4.png",
+   "captain": "max (@ZenoIogist) \u00b7 SG",
    "players": [],
    "points": 0,
    "qualified": false,
@@ -661,6 +672,20 @@ window.PBL_DATA = {
     }
    ]
   },
+  "Minnesota Demons": {
+   "logo": "logos/c856e9a1efe4.png",
+   "points": 0,
+   "complete": false,
+   "qualified": false,
+   "players": [
+    {
+     "name": "max (@ZenoIogist)",
+     "pos": "SG",
+     "cap": true,
+     "co": false
+    }
+   ]
+  },
   "Minnesota Huskies": {
    "logo": "logos/973ec8c75a40.png",
    "points": 0,
@@ -926,6 +951,11 @@ window.PBL_DATA = {
    },
    {
     "team": "K3 PROSPECTS",
+    "points": 0,
+    "qualified": false
+   },
+   {
+    "team": "Minnesota Demons",
     "points": 0,
     "qualified": false
    },
@@ -1955,6 +1985,20 @@ window.PBL_DATA = {
    "img": "https://cdn.discordapp.com/avatars/1398709590274605200/a_9b6f4ea6e471fd210191037580da25ef.gif?size=1024",
    "pos": "PG",
    "team": "K3 PROSPECTS",
+   "role": "C",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "max (@ZenoIogist)",
+   "rbx": "@ZenoIogist",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/587889029920456714/757dab651b2b0403c3ce177dcf927260.png?size=1024",
+   "pos": "SG",
+   "team": "Minnesota Demons",
    "role": "C",
    "fa": false,
    "suspended": false,

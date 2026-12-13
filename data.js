@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-12T01:01:08+00:00",
+ "updated": "2026-12-13T01:00:51+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -1742,7 +1742,7 @@ window.PBL_DATA = {
    "name": "givemeluck (@rqpwlekfjwlwlw)",
    "rbx": "@rqpwlekfjwlwlw",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1344444661632340098/8814e1f9e0ae43f486d025e898e0948f.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1344444661632340098/21a9de00f62309df7f7bf1683dbe10d6.png?size=1024",
    "pos": "SF",
    "team": "Team Ego",
    "role": "",
@@ -1784,7 +1784,7 @@ window.PBL_DATA = {
    "name": "isoraq (@ireapgds)",
    "rbx": "@ireapgds",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1562018583867822122/bb38739e3b9cf11eea11c7248b7a19fc.png?size=1024",
+   "img": "https://cdn.discordapp.com/embed/avatars/4.png",
    "pos": "SF",
    "team": null,
    "role": "",
@@ -2036,7 +2036,7 @@ window.PBL_DATA = {
    "name": "saii (@ittlya)",
    "rbx": "@ittlya",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/254486321572085762/a5f419bc13327b8d9e3c1649fceb2d70.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/254486321572085762/505028a54eb904ecdbe6a1bf47d8fd86.png?size=1024",
    "pos": "SG",
    "team": "BEASTCOAST",
    "role": "",
@@ -2909,7 +2909,7 @@ window.PBL_DATA = {
    {
     "player": "egoVoltic",
     "pos": "C",
-    "avatar": "https://cdn.discordapp.com/avatars/725442060005539900/fa5ee7b41d75e969e7f7885f2319afc7.png?size=1024",
+    "avatar": "https://cdn.discordapp.com/avatars/725442060005539900/a_1af2c03aab889fdc10caae45756f3a06.gif?size=1024",
     "rr": 900,
     "placed": false,
     "games": 0,

@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-13T06:10:42+00:00",
+ "updated": "2026-12-13T14:58:37+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -2316,7 +2316,7 @@ window.PBL_DATA = {
    "name": "wazzabi",
    "rbx": "wazzabi",
    "rbx_id": 965664,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2BF0EAA68C1619E691F4707EE49B7CA2-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-6E3A7DFBB7BBE1B432092AB81770A1C3-Png/150/150/AvatarHeadshot/Png/noFilter",
    "pos": "PG",
    "team": "336FN",
    "role": "",
@@ -2909,7 +2909,7 @@ window.PBL_DATA = {
    {
     "player": "egoVoltic",
     "pos": "C",
-    "avatar": "https://cdn.discordapp.com/avatars/725442060005539900/a_1af2c03aab889fdc10caae45756f3a06.gif?size=1024",
+    "avatar": "https://cdn.discordapp.com/avatars/725442060005539900/fa5ee7b41d75e969e7f7885f2319afc7.png?size=1024",
     "rr": 900,
     "placed": false,
     "games": 0,

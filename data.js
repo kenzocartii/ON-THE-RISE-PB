@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-13T14:58:37+00:00",
+ "updated": "2026-12-13T14:58:49+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -233,10 +233,12 @@ window.PBL_DATA = {
   {
    "name": "Toronto Breeze",
    "complete": false,
-   "size": 1,
+   "size": 2,
    "logo": "logos/b2593f351b51.jpg",
    "captain": "Xdcough5678 \u00b7 C",
-   "players": [],
+   "players": [
+    "hiori (@x6k_mari) \u00b7 PG"
+   ],
    "points": 0,
    "qualified": false,
    "registered": false
@@ -769,6 +771,12 @@ window.PBL_DATA = {
      "name": "Xdcough5678",
      "pos": "C",
      "cap": true,
+     "co": false
+    },
+    {
+     "name": "hiori (@x6k_mari)",
+     "pos": "PG",
+     "cap": false,
      "co": false
     }
    ]
@@ -1773,6 +1781,20 @@ window.PBL_DATA = {
    "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-A4FD331E7796D73F463E5E0614CCBB83-Png/150/150/AvatarHeadshot/Png/noFilter",
    "pos": "PG",
    "team": "DEATH SQUAD",
+   "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "hiori (@x6k_mari)",
+   "rbx": "@x6k_mari",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/guilds/1570538028974215199/users/1283854951532986440/avatars/23c933b454f0e33c775872ef34c20453.png?size=1024",
+   "pos": "PG",
+   "team": "Toronto Breeze",
    "role": "",
    "fa": false,
    "suspended": false,

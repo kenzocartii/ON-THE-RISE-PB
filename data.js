@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-14T03:58:04+00:00",
+ "updated": "2026-12-14T20:40:04+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -220,12 +220,10 @@ window.PBL_DATA = {
   {
    "name": "Team Ego",
    "complete": false,
-   "size": 2,
+   "size": 1,
    "logo": "logos/f2612a455514.png",
-   "captain": "egoVoltic \u00b7 C",
-   "players": [
-    "givemeluck (@rqpwlekfjwlwlw) \u00b7 SF"
-   ],
+   "captain": "givemeluck (@rqpwlekfjwlwlw) \u00b7 SF",
+   "players": [],
    "points": 0,
    "qualified": false,
    "registered": false
@@ -764,15 +762,9 @@ window.PBL_DATA = {
    "qualified": false,
    "players": [
     {
-     "name": "egoVoltic",
-     "pos": "C",
-     "cap": true,
-     "co": false
-    },
-    {
      "name": "givemeluck (@rqpwlekfjwlwlw)",
      "pos": "SF",
-     "cap": false,
+     "cap": true,
      "co": false
     }
    ]
@@ -1798,20 +1790,6 @@ window.PBL_DATA = {
    "activity": null
   },
   {
-   "name": "cole (@Pandevox)",
-   "rbx": "@Pandevox",
-   "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/992135809278943263/661234abc863d44d9a61855b81b59525.png?size=1024",
-   "pos": "PF",
-   "team": null,
-   "role": "",
-   "fa": true,
-   "suspended": false,
-   "build": "2 way no fun build",
-   "ovr": 89,
-   "activity": 8
-  },
-  {
    "name": "drxvc",
    "rbx": "drxvc",
    "rbx_id": 890362243,
@@ -1826,24 +1804,10 @@ window.PBL_DATA = {
    "activity": null
   },
   {
-   "name": "egoVoltic",
-   "rbx": "egoVoltic",
-   "rbx_id": 446503640,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-89DA698DF6F07EC21FFA1414D0CE5D5D-Png/150/150/AvatarHeadshot/Png/noFilter",
-   "pos": "C",
-   "team": "Team Ego",
-   "role": "C",
-   "fa": false,
-   "suspended": false,
-   "build": null,
-   "ovr": null,
-   "activity": null
-  },
-  {
    "name": "Empty (@Empty1236777)",
    "rbx": "@Empty1236777",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1269863449102389299/261015d8bbd4c41b53f204ca5c62245e.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1269863449102389299/93116813a932d1077782c94f20a016fe.png?size=1024",
    "pos": "SG",
    "team": "DEATH SQUAD",
    "role": "",
@@ -1874,7 +1838,7 @@ window.PBL_DATA = {
    "img": "https://cdn.discordapp.com/avatars/1344444661632340098/21a9de00f62309df7f7bf1683dbe10d6.png?size=1024",
    "pos": "SF",
    "team": "Team Ego",
-   "role": "",
+   "role": "C",
    "fa": false,
    "suspended": false,
    "build": null,
@@ -1927,7 +1891,7 @@ window.PBL_DATA = {
    "name": "isoraq (@ireapgds)",
    "rbx": "@ireapgds",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/embed/avatars/4.png",
+   "img": "https://cdn.discordapp.com/avatars/1562018583867822122/0a5c18381e809567fbef97a8b6c682d2.png?size=1024",
    "pos": "SF",
    "team": null,
    "role": "",
@@ -1997,7 +1961,7 @@ window.PBL_DATA = {
    "name": "jvon30fps (@decipherjayven)",
    "rbx": "@decipherjayven",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/953504193757466684/f73c8d6c27840bbd7f89c91fe13125cd.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/953504193757466684/ee2c670ea991f3f4d7ba8cd3716bf10c.png?size=1024",
    "pos": "SG",
    "team": "Bullets",
    "role": "",
@@ -2557,7 +2521,7 @@ window.PBL_DATA = {
    "name": "xim (@ximishacking)",
    "rbx": "@ximishacking",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/924007246650810448/478c2c61c9907dcd22436967e70e9bbe.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/924007246650810448/9ff0fb560f056fce7bc5715effe93d64.png?size=1024",
    "pos": "PF",
    "team": "DEATH SQUAD",
    "role": "",
@@ -3078,9 +3042,9 @@ window.PBL_DATA = {
     "l": 0
    },
    {
-    "player": "egoVoltic",
+    "player": "Player",
     "pos": "C",
-    "avatar": "https://cdn.discordapp.com/avatars/725442060005539900/fa5ee7b41d75e969e7f7885f2319afc7.png?size=1024",
+    "avatar": null,
     "rr": 900,
     "placed": false,
     "games": 0,

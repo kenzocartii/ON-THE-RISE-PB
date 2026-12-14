@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-14T03:57:32+00:00",
+ "updated": "2026-12-14T03:58:04+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -244,7 +244,7 @@ window.PBL_DATA = {
   {
    "name": "Toronto Breeze",
    "complete": true,
-   "size": 6,
+   "size": 7,
    "logo": "logos/b2593f351b51.jpg",
    "captain": "Xdcough5678 \u00b7 C",
    "players": [
@@ -252,7 +252,8 @@ window.PBL_DATA = {
     "amari (@Babbytopgking) \u00b7 PF",
     "Bumpz (@BumpzOfHell) \u00b7 PG",
     "3ptchapters \u00b7 SF",
-    "kov (@3l902) \u00b7 SG"
+    "kov (@3l902) \u00b7 SG",
+    "VAMP (@B1xkz) \u00b7 SG"
    ],
    "points": 0,
    "qualified": false,
@@ -828,6 +829,12 @@ window.PBL_DATA = {
     },
     {
      "name": "kov (@3l902)",
+     "pos": "SG",
+     "cap": false,
+     "co": false
+    },
+    {
+     "name": "VAMP (@B1xkz)",
      "pos": "SG",
      "cap": false,
      "co": false
@@ -2413,6 +2420,20 @@ window.PBL_DATA = {
    "img": "https://cdn.discordapp.com/avatars/1410761302779101245/9130c1150ab1e87664974fa554fc17d5.png?size=1024",
    "pos": "SG",
    "team": "DEATH SQUAD",
+   "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "VAMP (@B1xkz)",
+   "rbx": "@B1xkz",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/1322435503152168982/f3547055c5822e0a3eda3f477f414e0c.png?size=1024",
+   "pos": "SG",
+   "team": "Toronto Breeze",
    "role": "",
    "fa": false,
    "suspended": false,

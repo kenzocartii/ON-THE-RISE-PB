@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-14T03:07:19+00:00",
+ "updated": "2026-12-14T03:10:22+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -249,7 +249,7 @@ window.PBL_DATA = {
    "captain": "Xdcough5678 \u00b7 C",
    "players": [
     "hiori (@x6k_mari) \u00b7 PG",
-    "amari (@Babbytopgking) \u00b7 C"
+    "amari (@Babbytopgking) \u00b7 PF"
    ],
    "points": 0,
    "qualified": false,
@@ -807,7 +807,7 @@ window.PBL_DATA = {
     },
     {
      "name": "amari (@Babbytopgking)",
-     "pos": "C",
+     "pos": "PF",
      "cap": false,
      "co": false
     }
@@ -1620,7 +1620,7 @@ window.PBL_DATA = {
    "rbx": "@Babbytopgking",
    "rbx_id": null,
    "img": "https://cdn.discordapp.com/avatars/1499949696020512910/84f3ff096f823d2dae0ebd2f07f3037f.png?size=1024",
-   "pos": "C",
+   "pos": "PF",
    "team": "Toronto Breeze",
    "role": "",
    "fa": false,

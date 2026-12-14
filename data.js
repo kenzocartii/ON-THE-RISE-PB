@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-14T03:07:05+00:00",
+ "updated": "2026-12-14T03:07:19+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -244,11 +244,12 @@ window.PBL_DATA = {
   {
    "name": "Toronto Breeze",
    "complete": false,
-   "size": 2,
+   "size": 3,
    "logo": "logos/b2593f351b51.jpg",
    "captain": "Xdcough5678 \u00b7 C",
    "players": [
-    "hiori (@x6k_mari) \u00b7 PG"
+    "hiori (@x6k_mari) \u00b7 PG",
+    "amari (@Babbytopgking) \u00b7 C"
    ],
    "points": 0,
    "qualified": false,
@@ -801,6 +802,12 @@ window.PBL_DATA = {
     {
      "name": "hiori (@x6k_mari)",
      "pos": "PG",
+     "cap": false,
+     "co": false
+    },
+    {
+     "name": "amari (@Babbytopgking)",
+     "pos": "C",
      "cap": false,
      "co": false
     }
@@ -1601,6 +1608,20 @@ window.PBL_DATA = {
    "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-0147BFED37C3CBA118C9C660A3A42B6E-Png/150/150/AvatarHeadshot/Png/noFilter",
    "pos": "SG",
    "team": "Drive Nation",
+   "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "amari (@Babbytopgking)",
+   "rbx": "@Babbytopgking",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/1499949696020512910/84f3ff096f823d2dae0ebd2f07f3037f.png?size=1024",
+   "pos": "C",
+   "team": "Toronto Breeze",
    "role": "",
    "fa": false,
    "suspended": false,

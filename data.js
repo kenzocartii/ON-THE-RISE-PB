@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-14T03:40:48+00:00",
+ "updated": "2026-12-14T03:41:04+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -244,14 +244,15 @@ window.PBL_DATA = {
   {
    "name": "Toronto Breeze",
    "complete": true,
-   "size": 5,
+   "size": 6,
    "logo": "logos/b2593f351b51.jpg",
    "captain": "Xdcough5678 \u00b7 C",
    "players": [
     "hiori (@x6k_mari) \u00b7 PG",
     "amari (@Babbytopgking) \u00b7 PF",
     "Bumpz (@BumpzOfHell) \u00b7 PG",
-    "3ptchapters \u00b7 SF"
+    "3ptchapters \u00b7 SF",
+    "kov (@3l902) \u00b7 SG"
    ],
    "points": 0,
    "qualified": false,
@@ -822,6 +823,12 @@ window.PBL_DATA = {
     {
      "name": "3ptchapters",
      "pos": "SF",
+     "cap": false,
+     "co": false
+    },
+    {
+     "name": "kov (@3l902)",
+     "pos": "SG",
      "cap": false,
      "co": false
     }
@@ -2015,6 +2022,20 @@ window.PBL_DATA = {
    "pos": "SF",
    "team": "Christ Hoops Elite",
    "role": "C",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "kov (@3l902)",
+   "rbx": "@3l902",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/1542725059607662607/a23cc6178cce849317a438ca5b95deb1.png?size=1024",
+   "pos": "SG",
+   "team": "Toronto Breeze",
+   "role": "",
    "fa": false,
    "suspended": false,
    "build": null,

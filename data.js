@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-14T03:17:29+00:00",
+ "updated": "2026-12-14T03:17:43+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -244,12 +244,13 @@ window.PBL_DATA = {
   {
    "name": "Toronto Breeze",
    "complete": false,
-   "size": 3,
+   "size": 4,
    "logo": "logos/b2593f351b51.jpg",
    "captain": "Xdcough5678 \u00b7 C",
    "players": [
     "hiori (@x6k_mari) \u00b7 PG",
-    "amari (@Babbytopgking) \u00b7 PF"
+    "amari (@Babbytopgking) \u00b7 PF",
+    "Bumpz (@BumpzOfHell) \u00b7 PG"
    ],
    "points": 0,
    "qualified": false,
@@ -808,6 +809,12 @@ window.PBL_DATA = {
     {
      "name": "amari (@Babbytopgking)",
      "pos": "PF",
+     "cap": false,
+     "co": false
+    },
+    {
+     "name": "Bumpz (@BumpzOfHell)",
+     "pos": "PG",
      "cap": false,
      "co": false
     }
@@ -1707,6 +1714,20 @@ window.PBL_DATA = {
    "pos": "PF",
    "team": "TWEAKERS",
    "role": "C",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "Bumpz (@BumpzOfHell)",
+   "rbx": "@BumpzOfHell",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/1213726558892597259/e5c429a9d48e2cad982d2e26eeda1e12.png?size=1024",
+   "pos": "PG",
+   "team": "Toronto Breeze",
+   "role": "",
    "fa": false,
    "suspended": false,
    "build": null,

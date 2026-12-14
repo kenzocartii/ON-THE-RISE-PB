@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-14T03:17:43+00:00",
+ "updated": "2026-12-14T03:21:27+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -243,14 +243,15 @@ window.PBL_DATA = {
   },
   {
    "name": "Toronto Breeze",
-   "complete": false,
-   "size": 4,
+   "complete": true,
+   "size": 5,
    "logo": "logos/b2593f351b51.jpg",
    "captain": "Xdcough5678 \u00b7 C",
    "players": [
     "hiori (@x6k_mari) \u00b7 PG",
     "amari (@Babbytopgking) \u00b7 PF",
-    "Bumpz (@BumpzOfHell) \u00b7 PG"
+    "Bumpz (@BumpzOfHell) \u00b7 PG",
+    "3ptchapters \u00b7 SF"
    ],
    "points": 0,
    "qualified": false,
@@ -791,7 +792,7 @@ window.PBL_DATA = {
   "Toronto Breeze": {
    "logo": "logos/b2593f351b51.jpg",
    "points": 0,
-   "complete": false,
+   "complete": true,
    "qualified": false,
    "players": [
     {
@@ -815,6 +816,12 @@ window.PBL_DATA = {
     {
      "name": "Bumpz (@BumpzOfHell)",
      "pos": "PG",
+     "cap": false,
+     "co": false
+    },
+    {
+     "name": "3ptchapters",
+     "pos": "SF",
      "cap": false,
      "co": false
     }
@@ -1587,6 +1594,20 @@ window.PBL_DATA = {
    "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-73BAA9A14B979817F7DF87A4D256E0A5-Png/150/150/AvatarHeadshot/Png/noFilter",
    "pos": "PF",
    "team": "Minnesota Huskies",
+   "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "3ptchapters",
+   "rbx": "3ptchapters",
+   "rbx_id": 11213050063,
+   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-A206AA8BF062D4FFCAB26561C3EA6344-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "pos": "SF",
+   "team": "Toronto Breeze",
    "role": "",
    "fa": false,
    "suspended": false,

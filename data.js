@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-15T23:33:15+00:00",
+ "updated": "2026-12-15T23:33:32+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -168,12 +168,13 @@ window.PBL_DATA = {
   {
    "name": "Houston Hustle",
    "complete": false,
-   "size": 3,
+   "size": 4,
    "logo": "logos/d8dfee04db02.jpg",
    "captain": "TTsiyahpurgjnn (@myah6543217) \u00b7 PG",
    "players": [
     "STGWowpow (@wowpowonnat) \u00b7 PG",
-    "STB_RJ (@30royce) \u00b7 SG"
+    "STB_RJ (@30royce) \u00b7 SG",
+    "Zgetrackz \u00b7 PF"
    ],
    "points": 0,
    "qualified": false,
@@ -698,6 +699,12 @@ window.PBL_DATA = {
     {
      "name": "STB_RJ (@30royce)",
      "pos": "SG",
+     "cap": false,
+     "co": false
+    },
+    {
+     "name": "Zgetrackz",
+     "pos": "PF",
      "cap": false,
      "co": false
     }
@@ -2639,6 +2646,20 @@ window.PBL_DATA = {
    "img": "https://cdn.discordapp.com/avatars/872182943899058248/ae9adf5c9aa9dead021a49b7fce34e67.png?size=1024",
    "pos": "SF",
    "team": "Elevation",
+   "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "Zgetrackz",
+   "rbx": "Zgetrackz",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/1489741412323954759/5f3ab37cf3283c163afce6750aecc503.png?size=1024",
+   "pos": "PF",
+   "team": "Houston Hustle",
    "role": "",
    "fa": false,
    "suspended": false,

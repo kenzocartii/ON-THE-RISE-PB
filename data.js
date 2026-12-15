@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-15T23:32:54+00:00",
+ "updated": "2026-12-15T23:33:06+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -168,11 +168,12 @@ window.PBL_DATA = {
   {
    "name": "Houston Hustle",
    "complete": false,
-   "size": 2,
+   "size": 3,
    "logo": "logos/d8dfee04db02.jpg",
    "captain": "TTsiyahpurgjnn (@myah6543217) \u00b7 PG",
    "players": [
-    "STGWowpow (@wowpowonnat) \u00b7 PG"
+    "STGWowpow (@wowpowonnat) \u00b7 PG",
+    "STB_RJ (@30royce) \u00b7 SG"
    ],
    "points": 0,
    "qualified": false,
@@ -691,6 +692,12 @@ window.PBL_DATA = {
     {
      "name": "STGWowpow (@wowpowonnat)",
      "pos": "PG",
+     "cap": false,
+     "co": false
+    },
+    {
+     "name": "STB_RJ (@30royce)",
+     "pos": "SG",
      "cap": false,
      "co": false
     }
@@ -2296,6 +2303,20 @@ window.PBL_DATA = {
    "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-FFFA15405D0982EA500F7A73BDFCBEF5-Png/150/150/AvatarHeadshot/Png/noFilter",
    "pos": "SF",
    "team": "Minnesota Huskies",
+   "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "STB_RJ (@30royce)",
+   "rbx": "@30royce",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/1493411080733593742/634689fa446fcbe2f9db27d953a3b2ce.png?size=1024",
+   "pos": "SG",
+   "team": "Houston Hustle",
    "role": "",
    "fa": false,
    "suspended": false,

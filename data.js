@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-15T23:33:32+00:00",
+ "updated": "2026-12-15T23:49:15+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -167,14 +167,15 @@ window.PBL_DATA = {
   },
   {
    "name": "Houston Hustle",
-   "complete": false,
-   "size": 4,
+   "complete": true,
+   "size": 5,
    "logo": "logos/d8dfee04db02.jpg",
    "captain": "TTsiyahpurgjnn (@myah6543217) \u00b7 PG",
    "players": [
     "STGWowpow (@wowpowonnat) \u00b7 PG",
     "STB_RJ (@30royce) \u00b7 SG",
-    "Zgetrackz \u00b7 PF"
+    "Zgetrackz \u00b7 PF",
+    "Guyareuhere55 \u00b7 PF"
    ],
    "points": 0,
    "qualified": false,
@@ -681,7 +682,7 @@ window.PBL_DATA = {
   "Houston Hustle": {
    "logo": "logos/d8dfee04db02.jpg",
    "points": 0,
-   "complete": false,
+   "complete": true,
    "qualified": false,
    "players": [
     {
@@ -704,6 +705,12 @@ window.PBL_DATA = {
     },
     {
      "name": "Zgetrackz",
+     "pos": "PF",
+     "cap": false,
+     "co": false
+    },
+    {
+     "name": "Guyareuhere55",
      "pos": "PF",
      "cap": false,
      "co": false
@@ -1918,6 +1925,20 @@ window.PBL_DATA = {
    "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-A4FD331E7796D73F463E5E0614CCBB83-Png/150/150/AvatarHeadshot/Png/noFilter",
    "pos": "PG",
    "team": "DEATH SQUAD",
+   "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "Guyareuhere55",
+   "rbx": "Guyareuhere55",
+   "rbx_id": 6197995900,
+   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2F78DF0B230C5CA751B3EBB86DEDD58B-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "pos": "PF",
+   "team": "Houston Hustle",
    "role": "",
    "fa": false,
    "suspended": false,

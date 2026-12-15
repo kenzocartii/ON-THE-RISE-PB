@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-14T20:40:04+00:00",
+ "updated": "2026-12-15T23:24:08+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -161,6 +161,17 @@ window.PBL_DATA = {
     "sigredeye (@Disvanti) \u00b7 PF",
     "yuzoo (@SevereDamagess) \u00b7 SF"
    ],
+   "points": 0,
+   "qualified": false,
+   "registered": false
+  },
+  {
+   "name": "Houston Hustle",
+   "complete": false,
+   "size": 1,
+   "logo": "logos/d8dfee04db02.jpg",
+   "captain": "TTsiyahpurgjnn (@myah6543217) \u00b7 PG",
+   "players": [],
    "points": 0,
    "qualified": false,
    "registered": false
@@ -663,6 +674,20 @@ window.PBL_DATA = {
     }
    ]
   },
+  "Houston Hustle": {
+   "logo": "logos/d8dfee04db02.jpg",
+   "points": 0,
+   "complete": false,
+   "qualified": false,
+   "players": [
+    {
+     "name": "TTsiyahpurgjnn (@myah6543217)",
+     "pos": "PG",
+     "cap": true,
+     "co": false
+    }
+   ]
+  },
   "K3 PROSPECTS": {
    "logo": "logos/a04a5a76df12.png",
    "points": 0,
@@ -981,6 +1006,11 @@ window.PBL_DATA = {
    },
    {
     "team": "Elevation",
+    "points": 0,
+    "qualified": false
+   },
+   {
+    "team": "Houston Hustle",
     "points": 0,
     "qualified": false
    },
@@ -1891,7 +1921,7 @@ window.PBL_DATA = {
    "name": "isoraq (@ireapgds)",
    "rbx": "@ireapgds",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1562018583867822122/0a5c18381e809567fbef97a8b6c682d2.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1562018583867822122/d003e7c51acd459ad5629c2a551a5225.png?size=1024",
    "pos": "SF",
    "team": null,
    "role": "",
@@ -2003,7 +2033,7 @@ window.PBL_DATA = {
    "name": "kov (@3l902)",
    "rbx": "@3l902",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1542725059607662607/a23cc6178cce849317a438ca5b95deb1.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1542725059607662607/eb38e0a02d435c8ef7e4c8a241a5b394.png?size=1024",
    "pos": "SG",
    "team": "Toronto Breeze",
    "role": "",
@@ -2129,7 +2159,7 @@ window.PBL_DATA = {
    "name": "offyachest (@vbChief)",
    "rbx": "@vbChief",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1312324370282319903/dbc0af2c48995de77d0fdd0ddf9a0488.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1312324370282319903/6a0a7cd073c592ba0565f37eb49b793f.png?size=1024",
    "pos": "C",
    "team": "BEASTCOAST",
    "role": "",
@@ -2385,6 +2415,20 @@ window.PBL_DATA = {
    "pos": "SG",
    "team": "DEATH SQUAD",
    "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
+   "name": "TTsiyahpurgjnn (@myah6543217)",
+   "rbx": "@myah6543217",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/983933709365416038/4cf8f0cb61531f6f4644505dc7171ae4.png?size=1024",
+   "pos": "PG",
+   "team": "Houston Hustle",
+   "role": "C",
    "fa": false,
    "suspended": false,
    "build": null,

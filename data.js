@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-16T22:47:48+00:00",
+ "updated": "2026-12-16T22:48:46+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -1977,9 +1977,9 @@ window.PBL_DATA = {
    "role": "",
    "fa": true,
    "suspended": false,
-   "build": null,
-   "ovr": null,
-   "activity": null
+   "build": "offensive specialist",
+   "ovr": 99,
+   "activity": 10
   },
   {
    "name": "isoraq (@ireapgds)",

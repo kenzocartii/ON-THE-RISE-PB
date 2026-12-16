@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-15T23:49:28+00:00",
+ "updated": "2026-12-16T02:06:05+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -2692,7 +2692,7 @@ window.PBL_DATA = {
    "name": "zlo (@maybakks)",
    "rbx": "@maybakks",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/558505939913670666/4baf2768d359b7309d6907146ed49cef.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/558505939913670666/9cadef98b91408c3b166d2e1ea99383a.png?size=1024",
    "pos": "SG",
    "team": "BEASTCOAST",
    "role": "",

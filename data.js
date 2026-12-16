@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-16T03:45:58+00:00",
+ "updated": "2026-12-16T04:13:38+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -259,11 +259,10 @@ window.PBL_DATA = {
   {
    "name": "Toronto Breeze",
    "complete": true,
-   "size": 8,
+   "size": 7,
    "logo": "logos/b2593f351b51.jpg",
    "captain": "Xdcough5678 \u00b7 C",
    "players": [
-    "hiori (@x6k_mari) \u00b7 PG",
     "amari (@Babbytopgking) \u00b7 PF",
     "Bumpz (@BumpzOfHell) \u00b7 PG",
     "3ptchapters \u00b7 SF",
@@ -855,12 +854,6 @@ window.PBL_DATA = {
      "name": "Xdcough5678",
      "pos": "C",
      "cap": true,
-     "co": false
-    },
-    {
-     "name": "hiori (@x6k_mari)",
-     "pos": "PG",
-     "cap": false,
      "co": false
     },
     {
@@ -1967,20 +1960,6 @@ window.PBL_DATA = {
    "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2F78DF0B230C5CA751B3EBB86DEDD58B-Png/150/150/AvatarHeadshot/Png/noFilter",
    "pos": "PF",
    "team": "Houston Hustle",
-   "role": "",
-   "fa": false,
-   "suspended": false,
-   "build": null,
-   "ovr": null,
-   "activity": null
-  },
-  {
-   "name": "hiori (@x6k_mari)",
-   "rbx": "@x6k_mari",
-   "rbx_id": null,
-   "img": "https://cdn.discordapp.com/guilds/1570538028974215199/users/1283854951532986440/avatars/23c933b454f0e33c775872ef34c20453.png?size=1024",
-   "pos": "PG",
-   "team": "Toronto Breeze",
    "role": "",
    "fa": false,
    "suspended": false,

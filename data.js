@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-16T04:13:38+00:00",
+ "updated": "2026-12-16T22:47:48+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -1635,7 +1635,7 @@ window.PBL_DATA = {
    "name": "22s (@ForgiveGP)",
    "rbx": "@ForgiveGP",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/574076925379870742/a_3e48cba72ac6c49489fe05cb972395d6.gif?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/574076925379870742/a_92a7162bdc5b7beaa7f80920f5c445a5.gif?size=1024",
    "pos": "PG",
    "team": "Bullets",
    "role": "C",
@@ -1968,6 +1968,20 @@ window.PBL_DATA = {
    "activity": null
   },
   {
+   "name": "hiori (@x6k_mari)",
+   "rbx": "@x6k_mari",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/guilds/1570538028974215199/users/1283854951532986440/avatars/23c933b454f0e33c775872ef34c20453.png?size=1024",
+   "pos": "PG",
+   "team": null,
+   "role": "",
+   "fa": true,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
+  },
+  {
    "name": "isoraq (@ireapgds)",
    "rbx": "@ireapgds",
    "rbx_id": null,
@@ -2125,7 +2139,7 @@ window.PBL_DATA = {
    "name": "Madallulandrew",
    "rbx": "Madallulandrew",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1069172834938662952/072c5cc086b674550fcad3158b5cb65c.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1069172834938662952/266926d556eb6e9dce7c706de2af05ad.png?size=1024",
    "pos": "C",
    "team": "BallHog Elite",
    "role": "",
@@ -2405,7 +2419,7 @@ window.PBL_DATA = {
    "name": "Teggy (@teggyrocks1374)",
    "rbx": "@teggyrocks1374",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/992989981918371891/12e1dcf53a87dccf2c4ffd8c78b81dc5.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/992989981918371891/0a951649278fe814c4fc41106e243032.png?size=1024",
    "pos": "SG",
    "team": "United Elite",
    "role": "C",

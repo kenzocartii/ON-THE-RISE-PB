@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-17T18:09:24+00:00",
+ "updated": "2026-12-17T18:09:43+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -258,7 +258,7 @@ window.PBL_DATA = {
   {
    "name": "Toronto Breeze",
    "complete": true,
-   "size": 7,
+   "size": 8,
    "logo": "logos/b2593f351b51.jpg",
    "captain": "Xdcough5678 \u00b7 C",
    "players": [
@@ -267,7 +267,8 @@ window.PBL_DATA = {
     "3ptchapters \u00b7 SF",
     "kov (@3l902) \u00b7 SG",
     "VAMP (@B1xkz) \u00b7 SG",
-    "TurboAndTaz (@Jeremiah0118) \u00b7 SF"
+    "TurboAndTaz (@Jeremiah0118) \u00b7 SF",
+    "Imreallynew (@greedsbuddy) \u00b7 PG"
    ],
    "points": 0,
    "qualified": false,
@@ -883,6 +884,12 @@ window.PBL_DATA = {
     {
      "name": "TurboAndTaz (@Jeremiah0118)",
      "pos": "SF",
+     "cap": false,
+     "co": false
+    },
+    {
+     "name": "Imreallynew (@greedsbuddy)",
+     "pos": "PG",
      "cap": false,
      "co": false
     }
@@ -1742,6 +1749,20 @@ window.PBL_DATA = {
    "build": "offensive specialist",
    "ovr": 99,
    "activity": 10
+  },
+  {
+   "name": "Imreallynew (@greedsbuddy)",
+   "rbx": "@greedsbuddy",
+   "rbx_id": null,
+   "img": "https://cdn.discordapp.com/avatars/1581489187377516664/0d1587ca5cef3f82327a8270f8afd141.png?size=1024",
+   "pos": "PG",
+   "team": "Toronto Breeze",
+   "role": "",
+   "fa": false,
+   "suspended": false,
+   "build": null,
+   "ovr": null,
+   "activity": null
   },
   {
    "name": "isoraq (@ireapgds)",

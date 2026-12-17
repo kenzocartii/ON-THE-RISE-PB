@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-17T16:12:44+00:00",
+ "updated": "2026-12-17T16:53:39+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -31,7 +31,7 @@ window.PBL_DATA = {
    ],
    "points": 0,
    "qualified": false,
-   "registered": true
+   "registered": false
   },
   {
    "name": "BEASTCOAST",
@@ -50,7 +50,7 @@ window.PBL_DATA = {
    ],
    "points": 0,
    "qualified": false,
-   "registered": true
+   "registered": false
   },
   {
    "name": "Bullets",
@@ -105,7 +105,7 @@ window.PBL_DATA = {
    ],
    "points": 0,
    "qualified": false,
-   "registered": true
+   "registered": false
   },
   {
    "name": "DemBoyz Elite",
@@ -137,7 +137,7 @@ window.PBL_DATA = {
    ],
    "points": 0,
    "qualified": false,
-   "registered": true
+   "registered": false
   },
   {
    "name": "Dynamic Elite",
@@ -217,7 +217,7 @@ window.PBL_DATA = {
    ],
    "points": 0,
    "qualified": false,
-   "registered": true
+   "registered": false
   },
   {
    "name": "Reapas",
@@ -300,7 +300,7 @@ window.PBL_DATA = {
    ],
    "points": 0,
    "qualified": false,
-   "registered": true
+   "registered": false
   },
   {
    "name": "VANTA ELITE",
@@ -1108,187 +1108,25 @@ window.PBL_DATA = {
   ]
  },
  "tourney": {
-  "name": "FROSTBITE FRENZY",
+  "name": "THE CHRISTMAS MIRACLE",
   "kind": "event",
-  "open": false,
-  "closes": null,
-  "logo": "logos/c7496de12027.png",
+  "open": true,
+  "closes": "SATURDAY AT 3 PM",
+  "logo": "logos/78485eb67a73.png",
   "winner_qualifies": true,
   "lcq_spots": null,
   "lcq": null,
   "points": "1st: 300 \u00b7 2nd: 210 \u00b7 3rd: 150 \u00b7 4th: 120 \u00b7 5th-6th: 75 \u00b7 7th-8th: 45 \u00b7 9th-12th: 30 \u00b7 13th-16th: 15 \u00b7 17th-24th: 10 \u00b7 25th-32nd: 5",
-  "entrants": [
-   "BEASTCOAST",
-   "BallHog Elite",
-   "United Elite",
-   "Drive Nation",
-   "DEATH SQUAD",
-   "Minnesota Huskies"
-  ]
+  "entrants": []
  },
- "stage": "done",
+ "stage": "signups",
  "swiss": null,
- "groups": {
-  "advance": 2,
-  "size": 3,
-  "list": [
-   {
-    "name": "Group A",
-    "table": [
-     {
-      "team": "Drive Nation",
-      "w": 0,
-      "l": 0,
-      "pd": 0,
-      "qualified": false
-     },
-     {
-      "team": "United Elite",
-      "w": 0,
-      "l": 0,
-      "pd": 0,
-      "qualified": false
-     },
-     {
-      "team": "BEASTCOAST",
-      "w": 0,
-      "l": 0,
-      "pd": 0,
-      "qualified": false
-     }
-    ],
-    "matches": [
-     {
-      "id": 1,
-      "round": 1,
-      "a": "BEASTCOAST",
-      "b": "Drive Nation",
-      "winner": null,
-      "score": null,
-      "box": []
-     },
-     {
-      "id": 2,
-      "round": 2,
-      "a": "United Elite",
-      "b": "Drive Nation",
-      "winner": null,
-      "score": null,
-      "box": []
-     },
-     {
-      "id": 3,
-      "round": 3,
-      "a": "United Elite",
-      "b": "BEASTCOAST",
-      "winner": null,
-      "score": null,
-      "box": []
-     }
-    ]
-   },
-   {
-    "name": "Group B",
-    "table": [
-     {
-      "team": "DEATH SQUAD",
-      "w": 0,
-      "l": 0,
-      "pd": 0,
-      "qualified": false
-     },
-     {
-      "team": "BallHog Elite",
-      "w": 0,
-      "l": 0,
-      "pd": 0,
-      "qualified": false
-     },
-     {
-      "team": "Minnesota Huskies",
-      "w": 0,
-      "l": 0,
-      "pd": 0,
-      "qualified": false
-     }
-    ],
-    "matches": [
-     {
-      "id": 4,
-      "round": 1,
-      "a": "BallHog Elite",
-      "b": "Minnesota Huskies",
-      "winner": null,
-      "score": null,
-      "box": []
-     },
-     {
-      "id": 5,
-      "round": 2,
-      "a": "DEATH SQUAD",
-      "b": "Minnesota Huskies",
-      "winner": null,
-      "score": null,
-      "box": []
-     },
-     {
-      "id": 6,
-      "round": 3,
-      "a": "DEATH SQUAD",
-      "b": "BallHog Elite",
-      "winner": null,
-      "score": null,
-      "box": []
-     }
-    ]
-   }
-  ]
- },
+ "groups": null,
  "main": null,
  "champion": null,
- "draw": {
-  "seeds": [
-   "United Elite",
-   "DEATH SQUAD"
-  ],
-  "pd": {
-   "United Elite": 0,
-   "DEATH SQUAD": 0,
-   "BallHog Elite": 0,
-   "BEASTCOAST": 0,
-   "Drive Nation": 0,
-   "Minnesota Huskies": 0
-  },
-  "rec": {
-   "United Elite": [
-    0,
-    0
-   ],
-   "DEATH SQUAD": [
-    0,
-    0
-   ],
-   "BallHog Elite": [
-    0,
-    0
-   ],
-   "BEASTCOAST": [
-    0,
-    0
-   ],
-   "Drive Nation": [
-    0,
-    0
-   ],
-   "Minnesota Huskies": [
-    0,
-    0
-   ]
-  }
- },
  "games": [],
  "stats": {
-  "tournament_name": "FROSTBITE FRENZY",
+  "tournament_name": "THE CHRISTMAS MIRACLE",
   "tournament": [],
   "year_label": "2026",
   "year": [
@@ -2767,7 +2605,14 @@ window.PBL_DATA = {
   "analysis": [],
   "posts": []
  },
- "events": [],
+ "events": [
+  {
+   "kind": "signups",
+   "label": "Entries close \u00b7 THE CHRISTMAS MIRACLE",
+   "at": "2026-12-19T20:00:00+00:00",
+   "where": "/register in Discord"
+  }
+ ],
  "schedule": {
   "games": [],
   "recent": [
@@ -2819,7 +2664,7 @@ window.PBL_DATA = {
    {
     "title": "\ud83c\udfc6 Tournament formats",
     "items": [
-     "Every tournament needs at least **6 teams**. The top teams by RISER POINTS are seeded (one per group), the rest are drawn at random. Invite-only events (LCQ, Majors) are fully random.",
+     "Every tournament needs at least **4 teams**. The top teams by RISER POINTS are seeded (one per group), the rest are drawn at random. Invite-only events (LCQ, Majors) are fully random.",
      "**Swiss qualifier:** you play a team with the same record each round. **3 wins** = into the main draw, **3 losses** = eliminated. Byes count as a win.",
      "**Group stage:** teams are drawn into groups (size set by staff), everyone plays everyone in their group once. The top teams in each group advance (staff announce how many). Tiebreakers: wins, then head-to-head, then point difference. A forfeit counts as a 50-point win for the other team. If a team that advanced has to be replaced, its spot goes to the best team from any group that didn't advance and has no forfeits.",
      "**Main draw:** always double elimination. Lose once and you drop to the losers bracket; lose twice and you're out. If the losers-bracket team wins the Grand Final, it **resets** for one deciding game.",
@@ -3061,14 +2906,25 @@ window.PBL_DATA = {
  "tournaments": [
   {
    "id": "current",
+   "name": "THE CHRISTMAS MIRACLE",
+   "kind": "event",
+   "year": 2026,
+   "logo": "logos/78485eb67a73.png",
+   "date": null,
+   "champion": null,
+   "teams": 0,
+   "current": true
+  },
+  {
+   "id": "2026-2-frostbite-frenzy",
    "name": "FROSTBITE FRENZY",
    "kind": "event",
    "year": 2026,
    "logo": "logos/c7496de12027.png",
-   "date": null,
+   "date": "2026-12-17",
    "champion": null,
    "teams": 6,
-   "current": true
+   "current": false
   },
   {
    "id": "2026-1-otr-turkey-takeover",

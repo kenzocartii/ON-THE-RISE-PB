@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-17T20:38:16+00:00",
+ "updated": "2026-12-17T23:22:31+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -93,11 +93,10 @@ window.PBL_DATA = {
   {
    "name": "DEATH SQUAD",
    "complete": true,
-   "size": 6,
+   "size": 5,
    "logo": "logos/740a4fdde84f.png",
-   "captain": "731Phantomz (@kdout12) \u00b7 SG",
+   "captain": "Treytoofunny (@David_thegoat05) \u00b7 SG",
    "players": [
-    "Treytoofunny (@David_thegoat05) \u00b7 SG",
     "Empty (@Empty1236777) \u00b7 SG",
     "green12345113 \u00b7 PG",
     "Mell (@J1nx3x) \u00b7 PG",
@@ -522,15 +521,9 @@ window.PBL_DATA = {
    "qualified": false,
    "players": [
     {
-     "name": "731Phantomz (@kdout12)",
-     "pos": "SG",
-     "cap": true,
-     "co": false
-    },
-    {
      "name": "Treytoofunny (@David_thegoat05)",
      "pos": "SG",
-     "cap": false,
+     "cap": true,
      "co": false
     },
     {
@@ -1458,20 +1451,6 @@ window.PBL_DATA = {
    "activity": null
   },
   {
-   "name": "731Phantomz (@kdout12)",
-   "rbx": "@kdout12",
-   "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1535688013219233875/8a01ea01645a171057a7bf998df500aa.png?size=1024",
-   "pos": "SG",
-   "team": "DEATH SQUAD",
-   "role": "C",
-   "fa": false,
-   "suspended": false,
-   "build": null,
-   "ovr": null,
-   "activity": null
-  },
-  {
    "name": "ACE",
    "rbx": "ACE",
    "rbx_id": 1070,
@@ -2007,7 +1986,7 @@ window.PBL_DATA = {
    "name": "offyachest (@vbChief)",
    "rbx": "@vbChief",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1312324370282319903/6a0a7cd073c592ba0565f37eb49b793f.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1312324370282319903/9ffb4e27ed033dc2a6d6c001332f21ba.png?size=1024",
    "pos": "C",
    "team": "BEASTCOAST",
    "role": "",
@@ -2290,7 +2269,7 @@ window.PBL_DATA = {
    "img": "https://cdn.discordapp.com/avatars/1410761302779101245/9130c1150ab1e87664974fa554fc17d5.png?size=1024",
    "pos": "SG",
    "team": "DEATH SQUAD",
-   "role": "",
+   "role": "C",
    "fa": false,
    "suspended": false,
    "build": null,
@@ -2912,9 +2891,9 @@ window.PBL_DATA = {
     "l": 0
    },
    {
-    "player": "731Phantomz (@kdout12)",
+    "player": "Player",
     "pos": "SG",
-    "avatar": "https://cdn.discordapp.com/avatars/1535688013219233875/8a01ea01645a171057a7bf998df500aa.png?size=1024",
+    "avatar": null,
     "rr": 900,
     "placed": false,
     "games": 0,

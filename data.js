@@ -1,15 +1,14 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-17T03:09:01+00:00",
+ "updated": "2026-12-17T15:59:58+00:00",
  "teams": [
   {
    "name": "336FN",
    "complete": false,
-   "size": 3,
+   "size": 2,
    "logo": "logos/287415d3bfe6.png",
    "captain": "BreezyVert (@BalmainSpecialist) \u00b7 SG",
    "players": [
-    "wazzabi \u00b7 PG",
     "chasedown (@uufaailen) \u00b7 SF"
    ],
    "points": 0,
@@ -339,12 +338,6 @@ window.PBL_DATA = {
      "name": "BreezyVert (@BalmainSpecialist)",
      "pos": "SG",
      "cap": true,
-     "co": false
-    },
-    {
-     "name": "wazzabi",
-     "pos": "PG",
-     "cap": false,
      "co": false
     },
     {
@@ -1133,7 +1126,7 @@ window.PBL_DATA = {
    "Minnesota Huskies"
   ]
  },
- "stage": "groups",
+ "stage": "done",
  "swiss": null,
  "groups": {
   "advance": 2,
@@ -1293,86 +1286,7 @@ window.PBL_DATA = {
    ]
   }
  },
- "games": [
-  {
-   "id": 1,
-   "head": "GROUP A \u00b7 ROUND 1 \u00b7 GAME M1",
-   "a": "BEASTCOAST",
-   "b": "Drive Nation",
-   "time": "2026-12-13T01:00:00+00:00",
-   "stream": null,
-   "link": null,
-   "host": null,
-   "tracked": false,
-   "on_air": false,
-   "arena": null
-  },
-  {
-   "id": 4,
-   "head": "GROUP B \u00b7 ROUND 1 \u00b7 GAME M4",
-   "a": "BallHog Elite",
-   "b": "Minnesota Huskies",
-   "time": "2026-12-13T01:30:00+00:00",
-   "stream": null,
-   "link": null,
-   "host": null,
-   "tracked": false,
-   "on_air": false,
-   "arena": null
-  },
-  {
-   "id": 3,
-   "head": "GROUP A \u00b7 ROUND 3 \u00b7 GAME M3",
-   "a": "United Elite",
-   "b": "BEASTCOAST",
-   "time": "2026-12-13T02:00:00+00:00",
-   "stream": null,
-   "link": null,
-   "host": null,
-   "tracked": false,
-   "on_air": false,
-   "arena": null
-  },
-  {
-   "id": 6,
-   "head": "GROUP B \u00b7 ROUND 3 \u00b7 GAME M6",
-   "a": "DEATH SQUAD",
-   "b": "BallHog Elite",
-   "time": "2026-12-13T02:30:00+00:00",
-   "stream": null,
-   "link": null,
-   "host": null,
-   "tracked": false,
-   "on_air": false,
-   "arena": null
-  },
-  {
-   "id": 2,
-   "head": "GROUP A \u00b7 ROUND 2 \u00b7 GAME M2",
-   "a": "United Elite",
-   "b": "Drive Nation",
-   "time": "2026-12-14T01:00:00+00:00",
-   "stream": null,
-   "link": null,
-   "host": null,
-   "tracked": false,
-   "on_air": false,
-   "arena": null
-  },
-  {
-   "id": 5,
-   "head": "GROUP B \u00b7 ROUND 2 \u00b7 GAME M5",
-   "a": "DEATH SQUAD",
-   "b": "Minnesota Huskies",
-   "time": "2026-12-14T01:30:00+00:00",
-   "stream": null,
-   "link": null,
-   "host": null,
-   "tracked": false,
-   "on_air": false,
-   "arena": null
-  }
- ],
+ "games": [],
  "stats": {
   "tournament_name": "FROSTBITE FRENZY",
   "tournament": [],
@@ -1628,7 +1542,7 @@ window.PBL_DATA = {
    "name": "1lulwalkdownn",
    "rbx": "1lulwalkdownn",
    "rbx_id": 4042952051,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-ACF207E756948AC100A1C6A6DDC4A197-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-D632EEFF26D77369CC732DB765A0753D-Png/150/150/AvatarHeadshot/Png/noFilter",
    "pos": "SF",
    "team": "Drive Nation",
    "role": "",
@@ -1992,7 +1906,7 @@ window.PBL_DATA = {
    "name": "isoraq (@ireapgds)",
    "rbx": "@ireapgds",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1562018583867822122/d003e7c51acd459ad5629c2a551a5225.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1562018583867822122/bafc2086a7da906e1af3b9c561eda8c2.png?size=1024",
    "pos": "SF",
    "team": null,
    "role": "",
@@ -2146,7 +2060,7 @@ window.PBL_DATA = {
    "name": "Madallulandrew",
    "rbx": "Madallulandrew",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1069172834938662952/266926d556eb6e9dce7c706de2af05ad.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1069172834938662952/072c5cc086b674550fcad3158b5cb65c.png?size=1024",
    "pos": "C",
    "team": "BallHog Elite",
    "role": "",
@@ -2605,20 +2519,6 @@ window.PBL_DATA = {
    "activity": null
   },
   {
-   "name": "wazzabi",
-   "rbx": "wazzabi",
-   "rbx_id": 965664,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-6E3A7DFBB7BBE1B432092AB81770A1C3-Png/150/150/AvatarHeadshot/Png/noFilter",
-   "pos": "PG",
-   "team": "336FN",
-   "role": "",
-   "fa": false,
-   "suspended": false,
-   "build": null,
-   "ovr": null,
-   "activity": null
-  },
-  {
    "name": "wel (@wel1of1)",
    "rbx": "@wel1of1",
    "rbx_id": null,
@@ -2869,92 +2769,7 @@ window.PBL_DATA = {
  },
  "events": [],
  "schedule": {
-  "games": [
-   {
-    "id": 1,
-    "head": "GROUP A \u00b7 ROUND 1 \u00b7 GAME M1",
-    "label": "Group A \u00b7 round 1",
-    "a": "BEASTCOAST",
-    "b": "Drive Nation",
-    "time": "2026-12-13T01:00:00+00:00",
-    "deadline": "2026-12-13T00:32:07+00:00",
-    "stream": null,
-    "link": null,
-    "tracked": false,
-    "on_air": false,
-    "arena": null
-   },
-   {
-    "id": 4,
-    "head": "GROUP B \u00b7 ROUND 1 \u00b7 GAME M4",
-    "label": "Group B \u00b7 round 1",
-    "a": "BallHog Elite",
-    "b": "Minnesota Huskies",
-    "time": "2026-12-13T01:30:00+00:00",
-    "deadline": "2026-12-13T00:32:18+00:00",
-    "stream": null,
-    "link": null,
-    "tracked": false,
-    "on_air": false,
-    "arena": null
-   },
-   {
-    "id": 3,
-    "head": "GROUP A \u00b7 ROUND 3 \u00b7 GAME M3",
-    "label": "Group A \u00b7 round 3",
-    "a": "United Elite",
-    "b": "BEASTCOAST",
-    "time": "2026-12-13T02:00:00+00:00",
-    "deadline": "2026-12-13T00:32:16+00:00",
-    "stream": null,
-    "link": null,
-    "tracked": false,
-    "on_air": false,
-    "arena": null
-   },
-   {
-    "id": 6,
-    "head": "GROUP B \u00b7 ROUND 3 \u00b7 GAME M6",
-    "label": "Group B \u00b7 round 3",
-    "a": "DEATH SQUAD",
-    "b": "BallHog Elite",
-    "time": "2026-12-13T02:30:00+00:00",
-    "deadline": "2026-12-13T00:32:26+00:00",
-    "stream": null,
-    "link": null,
-    "tracked": false,
-    "on_air": false,
-    "arena": null
-   },
-   {
-    "id": 2,
-    "head": "GROUP A \u00b7 ROUND 2 \u00b7 GAME M2",
-    "label": "Group A \u00b7 round 2",
-    "a": "United Elite",
-    "b": "Drive Nation",
-    "time": "2026-12-14T01:00:00+00:00",
-    "deadline": "2026-12-13T00:32:13+00:00",
-    "stream": null,
-    "link": null,
-    "tracked": false,
-    "on_air": false,
-    "arena": null
-   },
-   {
-    "id": 5,
-    "head": "GROUP B \u00b7 ROUND 2 \u00b7 GAME M5",
-    "label": "Group B \u00b7 round 2",
-    "a": "DEATH SQUAD",
-    "b": "Minnesota Huskies",
-    "time": "2026-12-14T01:30:00+00:00",
-    "deadline": "2026-12-13T00:32:22+00:00",
-    "stream": null,
-    "link": null,
-    "tracked": false,
-    "on_air": false,
-    "arena": null
-   }
-  ],
+  "games": [],
   "recent": [
    {
     "id": 13,

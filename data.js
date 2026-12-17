@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-16T22:48:46+00:00",
+ "updated": "2026-12-17T03:09:01+00:00",
  "teams": [
   {
    "name": "336FN",
@@ -288,7 +288,7 @@ window.PBL_DATA = {
   {
    "name": "United Elite",
    "complete": true,
-   "size": 6,
+   "size": 7,
    "logo": "logos/01635b5dee08.png",
    "captain": "Teggy (@teggyrocks1374) \u00b7 SG",
    "players": [
@@ -296,7 +296,8 @@ window.PBL_DATA = {
     "VIVID_BENNY (@bennytootuff) \u00b7 PF",
     "tojivictim3 (@bigbird_chicken) \u00b7 C",
     "\u2022No.1 Blitz\u2022 \u00b7 PG",
-    "Xenvsp (@braebrae47321) \u00b7 SF"
+    "Xenvsp (@braebrae47321) \u00b7 SF",
+    "hiori (@x6k_mari) \u00b7 PG"
    ],
    "points": 0,
    "qualified": false,
@@ -947,6 +948,12 @@ window.PBL_DATA = {
     {
      "name": "Xenvsp (@braebrae47321)",
      "pos": "SF",
+     "cap": false,
+     "co": false
+    },
+    {
+     "name": "hiori (@x6k_mari)",
+     "pos": "PG",
      "cap": false,
      "co": false
     }
@@ -1973,9 +1980,9 @@ window.PBL_DATA = {
    "rbx_id": null,
    "img": "https://cdn.discordapp.com/guilds/1570538028974215199/users/1283854951532986440/avatars/23c933b454f0e33c775872ef34c20453.png?size=1024",
    "pos": "PG",
-   "team": null,
+   "team": "United Elite",
    "role": "",
-   "fa": true,
+   "fa": false,
    "suspended": false,
    "build": "offensive specialist",
    "ovr": 99,

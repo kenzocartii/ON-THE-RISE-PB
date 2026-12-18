@@ -1,18 +1,7 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-18T22:17:39+00:00",
+ "updated": "2026-12-18T23:10:54+00:00",
  "teams": [
-  {
-   "name": "336FN",
-   "complete": false,
-   "size": 1,
-   "logo": "logos/287415d3bfe6.png",
-   "captain": "chasedown (@uufaailen) \u00b7 SF",
-   "players": [],
-   "points": 0,
-   "qualified": false,
-   "registered": false
-  },
   {
    "name": "BallHog Elite",
    "complete": true,
@@ -326,20 +315,6 @@ window.PBL_DATA = {
   }
  ],
  "rosters": {
-  "336FN": {
-   "logo": "logos/287415d3bfe6.png",
-   "points": 0,
-   "complete": false,
-   "qualified": false,
-   "players": [
-    {
-     "name": "chasedown (@uufaailen)",
-     "pos": "SF",
-     "cap": true,
-     "co": false
-    }
-   ]
-  },
   "BallHog Elite": {
    "logo": "logos/a513cffb73ec.jpg",
    "points": 0,
@@ -983,11 +958,6 @@ window.PBL_DATA = {
   "needed": 600,
   "standings": [
    {
-    "team": "336FN",
-    "points": 0,
-    "qualified": false
-   },
-   {
     "team": "BallHog Elite",
     "points": 0,
     "qualified": false
@@ -1562,20 +1532,6 @@ window.PBL_DATA = {
    "pos": "PG",
    "team": "Toronto Breeze",
    "role": "",
-   "fa": false,
-   "suspended": false,
-   "build": null,
-   "ovr": null,
-   "activity": null
-  },
-  {
-   "name": "chasedown (@uufaailen)",
-   "rbx": "@uufaailen",
-   "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1323088433874473063/5da9efb1adbd4e3089cbc10b1a2475b6.png?size=1024",
-   "pos": "SF",
-   "team": "336FN",
-   "role": "C",
    "fa": false,
    "suspended": false,
    "build": null,

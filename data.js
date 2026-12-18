@@ -1,16 +1,14 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-17T23:22:31+00:00",
+ "updated": "2026-12-18T22:17:39+00:00",
  "teams": [
   {
    "name": "336FN",
    "complete": false,
-   "size": 2,
+   "size": 1,
    "logo": "logos/287415d3bfe6.png",
-   "captain": "BreezyVert (@BalmainSpecialist) \u00b7 SG",
-   "players": [
-    "chasedown (@uufaailen) \u00b7 SF"
-   ],
+   "captain": "chasedown (@uufaailen) \u00b7 SF",
+   "players": [],
    "points": 0,
    "qualified": false,
    "registered": false
@@ -335,15 +333,9 @@ window.PBL_DATA = {
    "qualified": false,
    "players": [
     {
-     "name": "BreezyVert (@BalmainSpecialist)",
-     "pos": "SG",
-     "cap": true,
-     "co": false
-    },
-    {
      "name": "chasedown (@uufaailen)",
      "pos": "SF",
-     "cap": false,
+     "cap": true,
      "co": false
     }
    ]
@@ -1384,7 +1376,7 @@ window.PBL_DATA = {
    "name": "1lulwalkdownn",
    "rbx": "1lulwalkdownn",
    "rbx_id": 4042952051,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-D632EEFF26D77369CC732DB765A0753D-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2F4B4A5F01C3D1A0E9150978188E62CB-Png/150/150/AvatarHeadshot/Png/noFilter",
    "pos": "SF",
    "team": "Drive Nation",
    "role": "",
@@ -1398,7 +1390,7 @@ window.PBL_DATA = {
    "name": "22s (@ForgiveGP)",
    "rbx": "@ForgiveGP",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/574076925379870742/a_92a7162bdc5b7beaa7f80920f5c445a5.gif?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/574076925379870742/a_003902b925244261e52e5ff3980de338.gif?size=1024",
    "pos": "PG",
    "team": "Bullets",
    "role": "C",
@@ -1549,20 +1541,6 @@ window.PBL_DATA = {
    "activity": null
   },
   {
-   "name": "BreezyVert (@BalmainSpecialist)",
-   "rbx": "@BalmainSpecialist",
-   "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1152798151158272020/f0f8462d87950fe63bb48ae5b0ada431.png?size=1024",
-   "pos": "SG",
-   "team": "336FN",
-   "role": "C",
-   "fa": false,
-   "suspended": false,
-   "build": null,
-   "ovr": null,
-   "activity": null
-  },
-  {
    "name": "bulldawglover",
    "rbx": "bulldawglover",
    "rbx_id": 5506518,
@@ -1597,7 +1575,7 @@ window.PBL_DATA = {
    "img": "https://cdn.discordapp.com/avatars/1323088433874473063/5da9efb1adbd4e3089cbc10b1a2475b6.png?size=1024",
    "pos": "SF",
    "team": "336FN",
-   "role": "",
+   "role": "C",
    "fa": false,
    "suspended": false,
    "build": null,
@@ -1636,7 +1614,7 @@ window.PBL_DATA = {
    "name": "Empty (@Empty1236777)",
    "rbx": "@Empty1236777",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1269863449102389299/93116813a932d1077782c94f20a016fe.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1269863449102389299/a1273144009b5a140b4465cf651aa06e.png?size=1024",
    "pos": "SG",
    "team": "DEATH SQUAD",
    "role": "",
@@ -1762,7 +1740,7 @@ window.PBL_DATA = {
    "name": "j_shbrady (@JoshBradyIV)",
    "rbx": "@JoshBradyIV",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/165207077134925825/3ead544cbb0a705401b11b3a1f5f3907.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/165207077134925825/f77f43e2844a6c1a370b8dc0d849a038.png?size=1024",
    "pos": "C",
    "team": "Reapas",
    "role": "C",
@@ -1860,7 +1838,7 @@ window.PBL_DATA = {
    "name": "kov (@3l902)",
    "rbx": "@3l902",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1542725059607662607/eb38e0a02d435c8ef7e4c8a241a5b394.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1542725059607662607/3e8502054a4f09d950605cec6bbca07a.png?size=1024",
    "pos": "SG",
    "team": "Toronto Breeze",
    "role": "",
@@ -2154,7 +2132,7 @@ window.PBL_DATA = {
    "name": "sunny (@dummy_fresh)",
    "rbx": "@dummy_fresh",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/301769769907126272/f8112aeb37988456bb8b2418796641e3.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/301769769907126272/74c5e09aec27c53833f2dc317e00cace.png?size=1024",
    "pos": "PG",
    "team": "BEASTCOAST",
    "role": "",

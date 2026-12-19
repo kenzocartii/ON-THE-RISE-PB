@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-18T23:10:54+00:00",
+ "updated": "2026-12-19T19:24:35+00:00",
  "teams": [
   {
    "name": "BallHog Elite",
@@ -153,11 +153,10 @@ window.PBL_DATA = {
   {
    "name": "Houston Hustle",
    "complete": true,
-   "size": 6,
+   "size": 5,
    "logo": "logos/d8dfee04db02.jpg",
    "captain": "TTsiyahpurgjnn (@myah6543217) \u00b7 PG",
    "players": [
-    "STGWowpow (@wowpowonnat) \u00b7 PG",
     "STB_RJ (@30royce) \u00b7 SG",
     "Zgetrackz \u00b7 PF",
     "Guyareuhere55 \u00b7 PF",
@@ -645,12 +644,6 @@ window.PBL_DATA = {
      "name": "TTsiyahpurgjnn (@myah6543217)",
      "pos": "PG",
      "cap": true,
-     "co": false
-    },
-    {
-     "name": "STGWowpow (@wowpowonnat)",
-     "pos": "PG",
-     "cap": false,
      "co": false
     },
     {
@@ -1346,7 +1339,7 @@ window.PBL_DATA = {
    "name": "1lulwalkdownn",
    "rbx": "1lulwalkdownn",
    "rbx_id": 4042952051,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2F4B4A5F01C3D1A0E9150978188E62CB-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-6BF99FA9E3960DA6EFC89ED042005605-Png/150/150/AvatarHeadshot/Png/noFilter",
    "pos": "SF",
    "team": "Drive Nation",
    "role": "",
@@ -1402,7 +1395,7 @@ window.PBL_DATA = {
    "name": "3ptchapters",
    "rbx": "3ptchapters",
    "rbx_id": 11213050063,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-A206AA8BF062D4FFCAB26561C3EA6344-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-196B36353B3ECE3B398728636790CA85-Png/150/150/AvatarHeadshot/Png/noFilter",
    "pos": "SF",
    "team": "Toronto Breeze",
    "role": "",
@@ -1570,7 +1563,7 @@ window.PBL_DATA = {
    "name": "Empty (@Empty1236777)",
    "rbx": "@Empty1236777",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1269863449102389299/a1273144009b5a140b4465cf651aa06e.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1269863449102389299/6527c583bf540c6fe3f1c0b8d0f20f97.png?size=1024",
    "pos": "SG",
    "team": "DEATH SQUAD",
    "role": "",
@@ -1766,7 +1759,7 @@ window.PBL_DATA = {
    "name": "kenzocartii",
    "rbx": "kenzocartii",
    "rbx_id": 70087751,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-6CFB67A83390BEC78733502BDA42CE58-Png/150/150/AvatarHeadshot/Png/noFilter",
+   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-D8BDE8B452414C23621DB4CE6AFDDF1B-Png/150/150/AvatarHeadshot/Png/noFilter",
    "pos": "PG",
    "team": "BEASTCOAST",
    "role": "C",
@@ -2071,20 +2064,6 @@ window.PBL_DATA = {
    "activity": null
   },
   {
-   "name": "STGWowpow (@wowpowonnat)",
-   "rbx": "@wowpowonnat",
-   "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1325191240689389620/da74caa69fcd35111752650bb6e73cb7.png?size=1024",
-   "pos": "PG",
-   "team": "Houston Hustle",
-   "role": "",
-   "fa": false,
-   "suspended": false,
-   "build": null,
-   "ovr": null,
-   "activity": null
-  },
-  {
    "name": "sunny (@dummy_fresh)",
    "rbx": "@dummy_fresh",
    "rbx_id": null,
@@ -2284,7 +2263,7 @@ window.PBL_DATA = {
    "name": "vjunior (@BestBoyNugget)",
    "rbx": "@BestBoyNugget",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1556870874941095976/ba3804a7bbc2399cc7967b884e069803.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1556870874941095976/ef07269221db959f85c44dcf754d22f0.png?size=1024",
    "pos": "C",
    "team": "Minnesota Huskies",
    "role": "C",

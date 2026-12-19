@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-19T19:24:35+00:00",
+ "updated": "2026-12-19T20:53:48+00:00",
  "teams": [
   {
    "name": "BallHog Elite",
@@ -18,7 +18,7 @@ window.PBL_DATA = {
    ],
    "points": 0,
    "qualified": false,
-   "registered": false
+   "registered": true
   },
   {
    "name": "BEASTCOAST",
@@ -1075,7 +1075,8 @@ window.PBL_DATA = {
   "entrants": [
    "BEASTCOAST",
    "Toronto Breeze",
-   "United Elite"
+   "United Elite",
+   "BallHog Elite"
   ]
  },
  "stage": "signups",
@@ -2522,14 +2523,7 @@ window.PBL_DATA = {
   "analysis": [],
   "posts": []
  },
- "events": [
-  {
-   "kind": "signups",
-   "label": "Entries close \u00b7 THE CHRISTMAS MIRACLE",
-   "at": "2026-12-19T20:00:00+00:00",
-   "where": "/register in Discord"
-  }
- ],
+ "events": [],
  "schedule": {
   "games": [],
   "recent": [
@@ -2829,7 +2823,7 @@ window.PBL_DATA = {
    "logo": "logos/78485eb67a73.png",
    "date": null,
    "champion": null,
-   "teams": 3,
+   "teams": 4,
    "current": true
   },
   {

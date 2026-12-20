@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-19T20:53:48+00:00",
+ "updated": "2026-12-20T00:33:06+00:00",
  "teams": [
   {
    "name": "BallHog Elite",
@@ -1065,8 +1065,8 @@ window.PBL_DATA = {
  "tourney": {
   "name": "THE CHRISTMAS MIRACLE",
   "kind": "event",
-  "open": true,
-  "closes": "SATURDAY AT 3 PM",
+  "open": false,
+  "closes": null,
   "logo": "logos/78485eb67a73.png",
   "winner_qualifies": true,
   "lcq_spots": null,
@@ -1079,7 +1079,7 @@ window.PBL_DATA = {
    "BallHog Elite"
   ]
  },
- "stage": "signups",
+ "stage": null,
  "swiss": null,
  "groups": null,
  "main": null,
@@ -1914,7 +1914,7 @@ window.PBL_DATA = {
    "name": "offyachest (@vbChief)",
    "rbx": "@vbChief",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1312324370282319903/9ffb4e27ed033dc2a6d6c001332f21ba.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1312324370282319903/ee56b30cf7303b27e2a84287ee1af720.png?size=1024",
    "pos": "C",
    "team": "BEASTCOAST",
    "role": "",

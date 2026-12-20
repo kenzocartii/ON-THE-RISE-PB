@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-20T00:33:16+00:00",
+ "updated": "2026-12-20T00:39:20+00:00",
  "teams": [
   {
    "name": "BallHog Elite",
@@ -1079,12 +1079,134 @@ window.PBL_DATA = {
    "BallHog Elite"
   ]
  },
- "stage": "drawing",
+ "stage": "groups",
  "swiss": null,
- "groups": null,
+ "groups": {
+  "advance": 3,
+  "size": 4,
+  "list": [
+   {
+    "name": "Group A",
+    "table": [
+     {
+      "team": "BEASTCOAST",
+      "w": 0,
+      "l": 0,
+      "pd": 0,
+      "qualified": false
+     },
+     {
+      "team": "United Elite",
+      "w": 0,
+      "l": 0,
+      "pd": 0,
+      "qualified": false
+     },
+     {
+      "team": "BallHog Elite",
+      "w": 0,
+      "l": 0,
+      "pd": 0,
+      "qualified": false
+     },
+     {
+      "team": "Toronto Breeze",
+      "w": 0,
+      "l": 0,
+      "pd": 0,
+      "qualified": false
+     }
+    ],
+    "matches": [
+     {
+      "id": 1,
+      "round": 1,
+      "a": "United Elite",
+      "b": "BallHog Elite",
+      "winner": null,
+      "score": null,
+      "box": []
+     },
+     {
+      "id": 2,
+      "round": 1,
+      "a": "Toronto Breeze",
+      "b": "BEASTCOAST",
+      "winner": null,
+      "score": null,
+      "box": []
+     },
+     {
+      "id": 3,
+      "round": 2,
+      "a": "United Elite",
+      "b": "BEASTCOAST",
+      "winner": null,
+      "score": null,
+      "box": []
+     },
+     {
+      "id": 4,
+      "round": 2,
+      "a": "BallHog Elite",
+      "b": "Toronto Breeze",
+      "winner": null,
+      "score": null,
+      "box": []
+     },
+     {
+      "id": 5,
+      "round": 3,
+      "a": "United Elite",
+      "b": "Toronto Breeze",
+      "winner": null,
+      "score": null,
+      "box": []
+     },
+     {
+      "id": 6,
+      "round": 3,
+      "a": "BEASTCOAST",
+      "b": "BallHog Elite",
+      "winner": null,
+      "score": null,
+      "box": []
+     }
+    ]
+   }
+  ]
+ },
  "main": null,
  "champion": null,
- "draw_at": "2026-12-20T00:38:11+00:00",
+ "draw": {
+  "seeds": [
+   "United Elite"
+  ],
+  "pd": {
+   "BEASTCOAST": 0,
+   "United Elite": 0,
+   "Toronto Breeze": 0,
+   "BallHog Elite": 0
+  },
+  "rec": {
+   "BEASTCOAST": [
+    0,
+    0
+   ],
+   "United Elite": [
+    0,
+    0
+   ],
+   "Toronto Breeze": [
+    0,
+    0
+   ],
+   "BallHog Elite": [
+    0,
+    0
+   ]
+  }
+ },
  "games": [],
  "stats": {
   "tournament_name": "THE CHRISTMAS MIRACLE",
@@ -1565,7 +1687,7 @@ window.PBL_DATA = {
    "name": "Empty (@Empty1236777)",
    "rbx": "@Empty1236777",
    "rbx_id": null,
-   "img": "https://cdn.discordapp.com/avatars/1269863449102389299/6527c583bf540c6fe3f1c0b8d0f20f97.png?size=1024",
+   "img": "https://cdn.discordapp.com/avatars/1269863449102389299/9401fd6df5e050811167c29536cc000f.png?size=1024",
    "pos": "SG",
    "team": "DEATH SQUAD",
    "role": "",
@@ -2524,17 +2646,94 @@ window.PBL_DATA = {
   "analysis": [],
   "posts": []
  },
- "events": [
-  {
-   "kind": "draw",
-   "label": "Live draw \u00b7 THE CHRISTMAS MIRACLE",
-   "at": "2026-12-20T00:38:11+00:00",
-   "where": "#bracket on Discord",
-   "live": true
-  }
- ],
+ "events": [],
  "schedule": {
-  "games": [],
+  "games": [
+   {
+    "id": 1,
+    "head": "GROUP A \u00b7 ROUND 1 \u00b7 GAME M1",
+    "label": "Group A \u00b7 round 1",
+    "a": "United Elite",
+    "b": "BallHog Elite",
+    "time": null,
+    "deadline": null,
+    "stream": null,
+    "link": null,
+    "tracked": false,
+    "on_air": false,
+    "arena": null
+   },
+   {
+    "id": 2,
+    "head": "GROUP A \u00b7 ROUND 1 \u00b7 GAME M2",
+    "label": "Group A \u00b7 round 1",
+    "a": "Toronto Breeze",
+    "b": "BEASTCOAST",
+    "time": null,
+    "deadline": null,
+    "stream": null,
+    "link": null,
+    "tracked": false,
+    "on_air": false,
+    "arena": null
+   },
+   {
+    "id": 3,
+    "head": "GROUP A \u00b7 ROUND 2 \u00b7 GAME M3",
+    "label": "Group A \u00b7 round 2",
+    "a": "United Elite",
+    "b": "BEASTCOAST",
+    "time": null,
+    "deadline": null,
+    "stream": null,
+    "link": null,
+    "tracked": false,
+    "on_air": false,
+    "arena": null
+   },
+   {
+    "id": 4,
+    "head": "GROUP A \u00b7 ROUND 2 \u00b7 GAME M4",
+    "label": "Group A \u00b7 round 2",
+    "a": "BallHog Elite",
+    "b": "Toronto Breeze",
+    "time": null,
+    "deadline": null,
+    "stream": null,
+    "link": null,
+    "tracked": false,
+    "on_air": false,
+    "arena": null
+   },
+   {
+    "id": 5,
+    "head": "GROUP A \u00b7 ROUND 3 \u00b7 GAME M5",
+    "label": "Group A \u00b7 round 3",
+    "a": "United Elite",
+    "b": "Toronto Breeze",
+    "time": null,
+    "deadline": null,
+    "stream": null,
+    "link": null,
+    "tracked": false,
+    "on_air": false,
+    "arena": null
+   },
+   {
+    "id": 6,
+    "head": "GROUP A \u00b7 ROUND 3 \u00b7 GAME M6",
+    "label": "Group A \u00b7 round 3",
+    "a": "BEASTCOAST",
+    "b": "BallHog Elite",
+    "time": null,
+    "deadline": null,
+    "stream": null,
+    "link": null,
+    "tracked": false,
+    "on_air": false,
+    "arena": null
+   }
+  ],
   "recent": [
    {
     "id": 13,

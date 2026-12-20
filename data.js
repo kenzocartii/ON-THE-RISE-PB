@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-20T00:33:06+00:00",
+ "updated": "2026-12-20T00:33:16+00:00",
  "teams": [
   {
    "name": "BallHog Elite",
@@ -1079,11 +1079,12 @@ window.PBL_DATA = {
    "BallHog Elite"
   ]
  },
- "stage": null,
+ "stage": "drawing",
  "swiss": null,
  "groups": null,
  "main": null,
  "champion": null,
+ "draw_at": "2026-12-20T00:38:11+00:00",
  "games": [],
  "stats": {
   "tournament_name": "THE CHRISTMAS MIRACLE",
@@ -2523,7 +2524,15 @@ window.PBL_DATA = {
   "analysis": [],
   "posts": []
  },
- "events": [],
+ "events": [
+  {
+   "kind": "draw",
+   "label": "Live draw \u00b7 THE CHRISTMAS MIRACLE",
+   "at": "2026-12-20T00:38:11+00:00",
+   "where": "#bracket on Discord",
+   "live": true
+  }
+ ],
  "schedule": {
   "games": [],
   "recent": [

@@ -1,6 +1,6 @@
 window.PBL_DATA = {
  "league": "ON THE RISE: PB CIRCUIT",
- "updated": "2026-12-20T00:39:20+00:00",
+ "updated": "2026-12-20T00:44:06+00:00",
  "teams": [
   {
    "name": "BallHog Elite",
@@ -111,15 +111,14 @@ window.PBL_DATA = {
   },
   {
    "name": "Drive Nation",
-   "complete": true,
-   "size": 5,
+   "complete": false,
+   "size": 4,
    "logo": "logos/0260e54b2f8c.png",
    "captain": "shmegma (@megamav123123) \u00b7 PG",
    "players": [
     "ChunkY (@Chunkythebigboiman) \u00b7 SF",
     "AJTOCOMP11 \u00b7 SG",
-    "SoloVL (@Shadbandzzz3) \u00b7 PF",
-    "1lulwalkdownn \u00b7 SF"
+    "SoloVL (@Shadbandzzz3) \u00b7 PF"
    ],
    "points": 0,
    "qualified": false,
@@ -559,7 +558,7 @@ window.PBL_DATA = {
   "Drive Nation": {
    "logo": "logos/0260e54b2f8c.png",
    "points": 0,
-   "complete": true,
+   "complete": false,
    "qualified": false,
    "players": [
     {
@@ -583,12 +582,6 @@ window.PBL_DATA = {
     {
      "name": "SoloVL (@Shadbandzzz3)",
      "pos": "PF",
-     "cap": false,
-     "co": false
-    },
-    {
-     "name": "1lulwalkdownn",
-     "pos": "SF",
      "cap": false,
      "co": false
     }
@@ -1207,7 +1200,86 @@ window.PBL_DATA = {
    ]
   }
  },
- "games": [],
+ "games": [
+  {
+   "id": 1,
+   "head": "GROUP A \u00b7 ROUND 1 \u00b7 GAME M1",
+   "a": "United Elite",
+   "b": "BallHog Elite",
+   "time": "2026-12-22T01:00:00+00:00",
+   "stream": null,
+   "link": null,
+   "host": null,
+   "tracked": false,
+   "on_air": false,
+   "arena": null
+  },
+  {
+   "id": 2,
+   "head": "GROUP A \u00b7 ROUND 1 \u00b7 GAME M2",
+   "a": "Toronto Breeze",
+   "b": "BEASTCOAST",
+   "time": "2026-12-22T01:30:00+00:00",
+   "stream": null,
+   "link": null,
+   "host": null,
+   "tracked": false,
+   "on_air": false,
+   "arena": null
+  },
+  {
+   "id": 5,
+   "head": "GROUP A \u00b7 ROUND 3 \u00b7 GAME M5",
+   "a": "United Elite",
+   "b": "Toronto Breeze",
+   "time": "2026-12-22T02:30:00+00:00",
+   "stream": null,
+   "link": null,
+   "host": null,
+   "tracked": false,
+   "on_air": false,
+   "arena": null
+  },
+  {
+   "id": 6,
+   "head": "GROUP A \u00b7 ROUND 3 \u00b7 GAME M6",
+   "a": "BEASTCOAST",
+   "b": "BallHog Elite",
+   "time": "2026-12-22T03:00:00+00:00",
+   "stream": null,
+   "link": null,
+   "host": null,
+   "tracked": false,
+   "on_air": false,
+   "arena": null
+  },
+  {
+   "id": 3,
+   "head": "GROUP A \u00b7 ROUND 2 \u00b7 GAME M3",
+   "a": "United Elite",
+   "b": "BEASTCOAST",
+   "time": "2026-12-23T01:00:00+00:00",
+   "stream": null,
+   "link": null,
+   "host": null,
+   "tracked": false,
+   "on_air": false,
+   "arena": null
+  },
+  {
+   "id": 4,
+   "head": "GROUP A \u00b7 ROUND 2 \u00b7 GAME M4",
+   "a": "BallHog Elite",
+   "b": "Toronto Breeze",
+   "time": "2026-12-23T01:30:00+00:00",
+   "stream": null,
+   "link": null,
+   "host": null,
+   "tracked": false,
+   "on_air": false,
+   "arena": null
+  }
+ ],
  "stats": {
   "tournament_name": "THE CHRISTMAS MIRACLE",
   "tournament": [],
@@ -1459,20 +1531,6 @@ window.PBL_DATA = {
  "upcoming": null,
  "byes": [],
  "players": [
-  {
-   "name": "1lulwalkdownn",
-   "rbx": "1lulwalkdownn",
-   "rbx_id": 4042952051,
-   "img": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-6BF99FA9E3960DA6EFC89ED042005605-Png/150/150/AvatarHeadshot/Png/noFilter",
-   "pos": "SF",
-   "team": "Drive Nation",
-   "role": "",
-   "fa": false,
-   "suspended": false,
-   "build": null,
-   "ovr": null,
-   "activity": null
-  },
   {
    "name": "22s (@ForgiveGP)",
    "rbx": "@ForgiveGP",
@@ -2655,8 +2713,8 @@ window.PBL_DATA = {
     "label": "Group A \u00b7 round 1",
     "a": "United Elite",
     "b": "BallHog Elite",
-    "time": null,
-    "deadline": null,
+    "time": "2026-12-22T01:00:00+00:00",
+    "deadline": "2026-12-21T00:39:20+00:00",
     "stream": null,
     "link": null,
     "tracked": false,
@@ -2669,36 +2727,8 @@ window.PBL_DATA = {
     "label": "Group A \u00b7 round 1",
     "a": "Toronto Breeze",
     "b": "BEASTCOAST",
-    "time": null,
-    "deadline": null,
-    "stream": null,
-    "link": null,
-    "tracked": false,
-    "on_air": false,
-    "arena": null
-   },
-   {
-    "id": 3,
-    "head": "GROUP A \u00b7 ROUND 2 \u00b7 GAME M3",
-    "label": "Group A \u00b7 round 2",
-    "a": "United Elite",
-    "b": "BEASTCOAST",
-    "time": null,
-    "deadline": null,
-    "stream": null,
-    "link": null,
-    "tracked": false,
-    "on_air": false,
-    "arena": null
-   },
-   {
-    "id": 4,
-    "head": "GROUP A \u00b7 ROUND 2 \u00b7 GAME M4",
-    "label": "Group A \u00b7 round 2",
-    "a": "BallHog Elite",
-    "b": "Toronto Breeze",
-    "time": null,
-    "deadline": null,
+    "time": "2026-12-22T01:30:00+00:00",
+    "deadline": "2026-12-21T00:39:24+00:00",
     "stream": null,
     "link": null,
     "tracked": false,
@@ -2711,8 +2741,8 @@ window.PBL_DATA = {
     "label": "Group A \u00b7 round 3",
     "a": "United Elite",
     "b": "Toronto Breeze",
-    "time": null,
-    "deadline": null,
+    "time": "2026-12-22T02:30:00+00:00",
+    "deadline": "2026-12-21T00:39:31+00:00",
     "stream": null,
     "link": null,
     "tracked": false,
@@ -2725,8 +2755,36 @@ window.PBL_DATA = {
     "label": "Group A \u00b7 round 3",
     "a": "BEASTCOAST",
     "b": "BallHog Elite",
-    "time": null,
-    "deadline": null,
+    "time": "2026-12-22T03:00:00+00:00",
+    "deadline": "2026-12-21T00:39:33+00:00",
+    "stream": null,
+    "link": null,
+    "tracked": false,
+    "on_air": false,
+    "arena": null
+   },
+   {
+    "id": 3,
+    "head": "GROUP A \u00b7 ROUND 2 \u00b7 GAME M3",
+    "label": "Group A \u00b7 round 2",
+    "a": "United Elite",
+    "b": "BEASTCOAST",
+    "time": "2026-12-23T01:00:00+00:00",
+    "deadline": "2026-12-21T00:39:27+00:00",
+    "stream": null,
+    "link": null,
+    "tracked": false,
+    "on_air": false,
+    "arena": null
+   },
+   {
+    "id": 4,
+    "head": "GROUP A \u00b7 ROUND 2 \u00b7 GAME M4",
+    "label": "Group A \u00b7 round 2",
+    "a": "BallHog Elite",
+    "b": "Toronto Breeze",
+    "time": "2026-12-23T01:30:00+00:00",
+    "deadline": "2026-12-21T00:39:29+00:00",
     "stream": null,
     "link": null,
     "tracked": false,
@@ -2755,7 +2813,7 @@ window.PBL_DATA = {
    "tz": "ET"
   },
   "agree_hours": 48,
-  "stage_end": null
+  "stage_end": "2026-12-24T00:39:20+00:00"
  },
  "rules": {
   "cards": [
